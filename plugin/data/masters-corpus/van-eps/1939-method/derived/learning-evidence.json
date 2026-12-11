@@ -1,0 +1,1592 @@
+{
+  "schema_version": "1.0.0",
+  "status": "editorial_draft_not_ingested",
+  "master_id": "van-eps",
+  "work_id": "1939-method",
+  "source": {
+    "title": "The George Van Eps Method for Guitar",
+    "author": "George Van Eps",
+    "publication_year": 1939,
+    "pdf_page_count": 42,
+    "printed_numbering": "instructional pages 2–40 use matching printed and PDF locators",
+    "edition_reference": "matching 42-page method scan used by corpus run 2026-05-28T15-05-20-van-eps-1939-method",
+    "instrument_scope": "6-string",
+    "coverage": "Prose and selected introductory charts/notation blocks. Engraved note sequences and fingerings are not transcribed. Pages 1 and 41–42 are excluded from instruction."
+  },
+  "pages": [
+    {
+      "id": "p001",
+      "pdf_page": 1,
+      "printed_page": null,
+      "status": "excluded",
+      "reason": "cover"
+    },
+    {
+      "id": "p002",
+      "pdf_page": 2,
+      "printed_page": 2,
+      "status": "included",
+      "summary": "The method defines coordinated musical and physical practice, key-relative transposition, and hands-free instrument balance.",
+      "blocks": [
+        {
+          "id": "p002.b01",
+          "source_locator": "Foreword, first paragraph",
+          "kind": "prose",
+          "summary": "Van Eps presents his exercises as tested practice material for developing the hands and understanding harmony together."
+        },
+        {
+          "id": "p002.b02",
+          "source_locator": "Foreword, second paragraph",
+          "kind": "prose",
+          "summary": "A printed example is a starting point for transposition: treat the tonic as the same solfège role in every key, and use a steady slow pulse even when barlines are absent."
+        },
+        {
+          "id": "p002.b03",
+          "source_locator": "Holding the Guitar, prose beside Fig. 1",
+          "kind": "prose",
+          "summary": "Set the chair and instrument so the guitar stays balanced without either playing hand supporting it. His specific posture is a historical technique prescription, not an audio verdict."
+        }
+      ],
+      "derived_from": [
+        "p002.b01",
+        "p002.b02",
+        "p002.b03"
+      ]
+    },
+    {
+      "id": "p003",
+      "pdf_page": 3,
+      "printed_page": 3,
+      "status": "included",
+      "summary": "A small pick stroke seeks precise attacks and a clear top voice without boxing in the wrist.",
+      "blocks": [
+        {
+          "id": "p003.b01",
+          "source_locator": "The Pick and Wrist Action, first paragraph",
+          "kind": "prose",
+          "summary": "Set up the picking arm with a light resting point and naturally curved fingers; the setup aims to leave the wrist free to move."
+        },
+        {
+          "id": "p003.b02",
+          "source_locator": "The Pick and Wrist Action, second paragraph",
+          "kind": "prose",
+          "summary": "Use an accurate, compact stroke for a simultaneous attack; on inner strings the next higher string can stop a downstroke. The top voice is meant to be prominent in this chord-attack setup."
+        }
+      ],
+      "derived_from": [
+        "p003.b01",
+        "p003.b02"
+      ]
+    },
+    {
+      "id": "p004",
+      "pdf_page": 4,
+      "printed_page": 4,
+      "status": "included",
+      "summary": "A fretting-hand setup limits excess motion while keeping the fingers ready to land accurately.",
+      "blocks": [
+        {
+          "id": "p004.b01",
+          "source_locator": "The Left Hand, first paragraph",
+          "kind": "prose",
+          "summary": "Start from a relaxed, curved fretting hand; the thumb and elbow travel in a way intended to keep the hand's orientation stable through a position shift."
+        },
+        {
+          "id": "p004.b02",
+          "source_locator": "The Left Hand, second paragraph, around Fig. 3",
+          "kind": "prose",
+          "summary": "Land with arched fingertips immediately behind the frets and keep unused fingers poised nearby rather than wrapping the hand around the neck."
+        },
+        {
+          "id": "p004.b03",
+          "source_locator": "The Left Hand, final paragraph",
+          "kind": "prose",
+          "summary": "Van Eps links proximity to accurate landings and advises keeping the wrist comparatively straight apart from long reaches. Do not infer posture from the sound."
+        }
+      ],
+      "derived_from": [
+        "p004.b01",
+        "p004.b02",
+        "p004.b03"
+      ]
+    },
+    {
+      "id": "p005",
+      "pdf_page": 5,
+      "printed_page": 5,
+      "status": "included",
+      "summary": "Legato needs the full value of the outgoing sound, brisk shifts at a stable tempo, and clean attacks and releases.",
+      "blocks": [
+        {
+          "id": "p005.b01",
+          "source_locator": "Legato guidance, first paragraph",
+          "kind": "prose",
+          "summary": "Give the outgoing chord its complete duration and prepare the next shape during the move. A quicker physical shift should not speed up the beat."
+        },
+        {
+          "id": "p005.b02",
+          "source_locator": "Legato guidance, second paragraph",
+          "kind": "prose",
+          "summary": "Aim for connected playing by briefly releasing and then reapplying pressure; do not drag a fully pressed shape or lift the fingers farther than needed."
+        },
+        {
+          "id": "p005.b03",
+          "source_locator": "The Attack and Exit, paragraph",
+          "kind": "prose",
+          "summary": "Coordinate pick onset and fretting pressure, and finish with a quick, clean release. Buzz or an unintended glide can motivate a retry, but the sound does not diagnose the hand motion by itself."
+        }
+      ],
+      "derived_from": [
+        "p005.b01",
+        "p005.b02",
+        "p005.b03"
+      ]
+    },
+    {
+      "id": "p006",
+      "pdf_page": 6,
+      "printed_page": 6,
+      "status": "included",
+      "summary": "String-set notation records alternate physical routes for the same musical notes.",
+      "blocks": [
+        {
+          "id": "p006.b01",
+          "source_locator": "Explanation of the String Chart, paragraph",
+          "kind": "prose",
+          "summary": "The same written tones can sit in different positions. The string-set, pick and finger markings persist until changed; an exercise may refer back to earlier fingering rather than repeat it."
+        },
+        {
+          "id": "p006.b02",
+          "source_locator": "String chart and legend",
+          "kind": "chart",
+          "summary": "The chart assigns symbols to groups of strings, including nonadjacent groups. Use the printed chart for an exact symbol lookup, not prose OCR."
+        }
+      ],
+      "derived_from": [
+        "p006.b01",
+        "p006.b02"
+      ]
+    },
+    {
+      "id": "p007",
+      "pdf_page": 7,
+      "printed_page": 7,
+      "status": "included",
+      "summary": "Slow accuracy and cumulative practice take precedence over speed or simply finishing the book.",
+      "blocks": [
+        {
+          "id": "p007.b01",
+          "source_locator": "Warnings, first paragraph",
+          "kind": "prose",
+          "summary": "Separate finding the notes from refining them. Begin slowly, work entire studies cleanly, and increase speed only when the playing is accurate enough to sustain."
+        },
+        {
+          "id": "p007.b02",
+          "source_locator": "Warnings, second paragraph",
+          "kind": "prose",
+          "summary": "The book builds practice time in stages and limits the length of any one bout to protect attention. This is historical guidance, not a default workload recommendation."
+        },
+        {
+          "id": "p007.b03",
+          "source_locator": "Warnings, third paragraph",
+          "kind": "prose",
+          "summary": "Add a small group of forms each week while retaining earlier forms in the routine; do not work through the book by dropping each study as soon as it is learned."
+        }
+      ],
+      "derived_from": [
+        "p007.b01",
+        "p007.b02",
+        "p007.b03"
+      ]
+    },
+    {
+      "id": "p008",
+      "pdf_page": 8,
+      "printed_page": 8,
+      "status": "included",
+      "summary": "The major-scale triad drill compares different fretboard routes without changing the notes.",
+      "blocks": [
+        {
+          "id": "p008.b01",
+          "source_locator": "Exercise 1, opening explanation and key-range list",
+          "kind": "prose",
+          "summary": "Harmonize a major scale with triads in six distinct fingerings. The routes vary in string-set crossings and neck span, although the written notes stay constant. Study them separately, with slow equal durations, then use their respective ranges to cover the keys.",
+          "exercise_numbers": [
+            1
+          ]
+        },
+        {
+          "id": "p008.b02",
+          "source_locator": "Exercise 1, forms 1–3",
+          "kind": "notation",
+          "summary": "Three routes through the same harmonized scale begin the comparison, including a stay-on-one-set form. Exact notes and finger markings are not encoded here.",
+          "exercise_numbers": [
+            1
+          ]
+        }
+      ],
+      "derived_from": [
+        "p008.b01",
+        "p008.b02"
+      ]
+    },
+    {
+      "id": "p009",
+      "pdf_page": 9,
+      "printed_page": 9,
+      "status": "included",
+      "summary": "The compact forms complete Exercise 1. Open strings isolate the picking problem in Exercise 2.",
+      "blocks": [
+        {
+          "id": "p009.b01",
+          "source_locator": "Exercise 1, forms 4–6",
+          "kind": "notation",
+          "summary": "The remaining forms complete the comparison; the last two make the same musical idea more compact on the fingerboard.",
+          "exercise_numbers": [
+            1
+          ]
+        },
+        {
+          "id": "p009.b02",
+          "source_locator": "Exercise 2, explanation before the staff",
+          "kind": "prose",
+          "summary": "Isolate arpeggio picking on open strings to develop steady rhythm and even attacks. A small pulse separates adjacent notes; in the prescribed downstroke, the next higher string acts as a stop.",
+          "exercise_numbers": [
+            2
+          ]
+        },
+        {
+          "id": "p009.b03",
+          "source_locator": "Exercise 2, open-string staff",
+          "kind": "notation",
+          "summary": "The open-string pattern removes fretting demands so the player can attend to pick articulation. Its note sequence is not reproduced.",
+          "exercise_numbers": [
+            2
+          ]
+        }
+      ],
+      "derived_from": [
+        "p009.b01",
+        "p009.b02",
+        "p009.b03"
+      ]
+    },
+    {
+      "id": "p010",
+      "pdf_page": 10,
+      "printed_page": 10,
+      "status": "included",
+      "summary": "Apply the same chord forms to arpeggios and sequences without losing the final note or even pulse.",
+      "blocks": [
+        {
+          "id": "p010.b01",
+          "source_locator": "Exercise 3, explanation",
+          "kind": "prose",
+          "summary": "Combine the harmonized scale with arpeggio picking in all six Exercise 1 forms. The bracketed harmonic shape is a chord grip, not an instruction to finger each note separately; keep the last note of each measure from being clipped during a shift.",
+          "exercise_numbers": [
+            3
+          ]
+        },
+        {
+          "id": "p010.b02",
+          "source_locator": "Exercise 4, explanation",
+          "kind": "prose",
+          "summary": "Turn the harmonized scale into a repeated ascending sequence and reverse the direction on descent. Keep the pulse even across fingerings and keys, then add the picking variation.",
+          "exercise_numbers": [
+            4
+          ]
+        }
+      ],
+      "derived_from": [
+        "p010.b01",
+        "p010.b02"
+      ]
+    },
+    {
+      "id": "p011",
+      "pdf_page": 11,
+      "printed_page": 11,
+      "status": "included",
+      "summary": "The drills preserve tempo through changes in texture and across large jumps or string-set crossings.",
+      "blocks": [
+        {
+          "id": "p011.b01",
+          "source_locator": "Exercise 5, explanation",
+          "kind": "prose",
+          "summary": "Maintain the same beat while alternating sustained chord measures with arpeggiated measures; a sustained measure must not get shorter just because it has fewer attacks.",
+          "exercise_numbers": [
+            5
+          ]
+        },
+        {
+          "id": "p011.b02",
+          "source_locator": "Exercise 6, explanation",
+          "kind": "prose",
+          "summary": "Apply Exercise 5's pulse discipline to another combination of arpeggios and sustained triads.",
+          "exercise_numbers": [
+            6
+          ]
+        },
+        {
+          "id": "p011.b03",
+          "source_locator": "Exercise 7, explanation",
+          "kind": "prose",
+          "summary": "Use an octave jump to learn the feel of a longer move. In a compact form the shift becomes a string-set crossing instead; judge the cleanliness of the arrival in both.",
+          "exercise_numbers": [
+            7
+          ]
+        }
+      ],
+      "derived_from": [
+        "p011.b01",
+        "p011.b02",
+        "p011.b03"
+      ]
+    },
+    {
+      "id": "p012",
+      "pdf_page": 12,
+      "printed_page": 12,
+      "status": "included",
+      "summary": "Variation in density, sequence and fingering trains rhythmic steadiness and alternative routes.",
+      "blocks": [
+        {
+          "id": "p012.b01",
+          "source_locator": "Exercise 8, explanation",
+          "kind": "prose",
+          "summary": "Cycle rhythmic densities over the harmonized scale, treating the lower-density passage as part of the pulse rather than a pause; repeat with the established fingerings.",
+          "exercise_numbers": [
+            8
+          ]
+        },
+        {
+          "id": "p012.b02",
+          "source_locator": "Exercise 9, explanation",
+          "kind": "prose",
+          "summary": "Reverse Exercise 4's sequence and deliberately test alternate barre fingers and lower string sets for specified events. Preserve the note pattern while comparing the physical solutions.",
+          "exercise_numbers": [
+            9
+          ]
+        }
+      ],
+      "derived_from": [
+        "p012.b01",
+        "p012.b02"
+      ]
+    },
+    {
+      "id": "p013",
+      "pdf_page": 13,
+      "printed_page": 13,
+      "status": "included",
+      "summary": "Changing internal patterns and joining registers broaden the reach of the original scale drill.",
+      "blocks": [
+        {
+          "id": "p013.b01",
+          "source_locator": "Exercise 10, explanation",
+          "kind": "prose",
+          "summary": "Work carefully through a fingering that changes within the exercise, then transpose and introduce arpeggio picking.",
+          "exercise_numbers": [
+            10
+          ]
+        },
+        {
+          "id": "p013.b02",
+          "source_locator": "Exercise 11, explanation",
+          "kind": "prose",
+          "summary": "Read the markings closely in both forms and establish them slowly before adding the arpeggiated version.",
+          "exercise_numbers": [
+            11
+          ]
+        },
+        {
+          "id": "p013.b03",
+          "source_locator": "Exercise 12, explanation and first form",
+          "kind": "prose",
+          "summary": "Learn the low forms separately and then join them to the octave above without a break, making a continuous two-octave run.",
+          "exercise_numbers": [
+            12
+          ]
+        }
+      ],
+      "derived_from": [
+        "p013.b01",
+        "p013.b02",
+        "p013.b03"
+      ]
+    },
+    {
+      "id": "p014",
+      "pdf_page": 14,
+      "printed_page": 14,
+      "status": "included",
+      "summary": "Upper movement and key changes must leave the two lower voices intact.",
+      "blocks": [
+        {
+          "id": "p014.b01",
+          "source_locator": "Exercise 13, following forms from Exercise 12",
+          "kind": "prose",
+          "summary": "The two forms train different challenges: the weaker third and fourth fingers, then work in a higher register.",
+          "exercise_numbers": [
+            13
+          ]
+        },
+        {
+          "id": "p014.b02",
+          "source_locator": "Exercise 14, explanation",
+          "kind": "prose",
+          "summary": "Move an upper melody in half notes over longer-held lower voices. The sustained layer needs its full duration; practice each form rather than relying on the easiest route.",
+          "exercise_numbers": [
+            14
+          ]
+        },
+        {
+          "id": "p014.b03",
+          "source_locator": "Exercise 15, explanation",
+          "kind": "prose",
+          "summary": "Carry Exercise 14's sustained-voice relationship into phrase-by-phrase semitone shifts while keeping the change continuous.",
+          "exercise_numbers": [
+            15
+          ]
+        }
+      ],
+      "derived_from": [
+        "p014.b01",
+        "p014.b02",
+        "p014.b03"
+      ]
+    },
+    {
+      "id": "p015",
+      "pdf_page": 15,
+      "printed_page": 15,
+      "status": "included",
+      "summary": "One finger can add a note while sustaining another; the approach must survive an un-slid modulation.",
+      "blocks": [
+        {
+          "id": "p015.b01",
+          "source_locator": "Exercise 16, explanation",
+          "kind": "prose",
+          "summary": "In two forms, one finger changes shape to add a note while still holding another. Train the addition in time and practice the third form separately even though it does not use the same motion.",
+          "exercise_numbers": [
+            16
+          ]
+        },
+        {
+          "id": "p015.b02",
+          "source_locator": "Exercise 17, explanation",
+          "kind": "prose",
+          "summary": "Apply Exercise 16 to modulation with a clearly articulated change of key and a fast release rather than dragging the hand into the next position.",
+          "exercise_numbers": [
+            17
+          ]
+        }
+      ],
+      "derived_from": [
+        "p015.b01",
+        "p015.b02"
+      ]
+    },
+    {
+      "id": "p016",
+      "pdf_page": 16,
+      "printed_page": 16,
+      "status": "included",
+      "summary": "Sustaining lower harmony while changing upper subdivision is a separate skill from arpeggiating through all sets.",
+      "blocks": [
+        {
+          "id": "p016.b01",
+          "source_locator": "Exercise 18, explanation",
+          "kind": "prose",
+          "summary": "Combine the moving soprano of 14 with the held-note technique of 16 over tonic harmony. Keep both lower voices sounding as long as written.",
+          "exercise_numbers": [
+            18
+          ]
+        },
+        {
+          "id": "p016.b02",
+          "source_locator": "Exercise 19, explanation",
+          "kind": "prose",
+          "summary": "Traverse consecutive three-string sets with a major triad arpeggio. Preserve connection without sliding and follow each new fingering.",
+          "exercise_numbers": [
+            19
+          ]
+        },
+        {
+          "id": "p016.b03",
+          "source_locator": "Exercise 20, explanation",
+          "kind": "prose",
+          "summary": "Increase the upper line's activity to quarter notes while the lower voices remain sustained. Reuse the four Exercise 18 forms.",
+          "exercise_numbers": [
+            20
+          ]
+        }
+      ],
+      "derived_from": [
+        "p016.b01",
+        "p016.b02",
+        "p016.b03"
+      ]
+    },
+    {
+      "id": "p017",
+      "pdf_page": 17,
+      "printed_page": 17,
+      "status": "included",
+      "summary": "Lower-register tonic studies lead into fourth-finger variants in the original key and in modulation.",
+      "blocks": [
+        {
+          "id": "p017.b01",
+          "source_locator": "Exercise 21, explanation",
+          "kind": "prose",
+          "summary": "Apply the tonic-supported major-scale study in a lower register; its range constrains transposition.",
+          "exercise_numbers": [
+            21
+          ]
+        },
+        {
+          "id": "p017.b02",
+          "source_locator": "Exercise 22, explanation",
+          "kind": "prose",
+          "summary": "Use the same practice approach for a variation on Exercise 21.",
+          "exercise_numbers": [
+            22
+          ]
+        },
+        {
+          "id": "p017.b03",
+          "source_locator": "Exercise 23, explanation",
+          "kind": "prose",
+          "summary": "Use three versions of a major study to develop the fourth finger across keys.",
+          "exercise_numbers": [
+            23
+          ]
+        },
+        {
+          "id": "p017.b04",
+          "source_locator": "Exercise 24, explanation",
+          "kind": "prose",
+          "summary": "Carry the fourth-finger study into modulation with the same forms and practice principles.",
+          "exercise_numbers": [
+            24
+          ]
+        },
+        {
+          "id": "p017.b05",
+          "source_locator": "Exercise 25, explanation",
+          "kind": "prose",
+          "summary": "Keep the fingering plan used for 23 and 24 while changing the musical pattern again.",
+          "exercise_numbers": [
+            25
+          ]
+        }
+      ],
+      "derived_from": [
+        "p017.b01",
+        "p017.b02",
+        "p017.b03",
+        "p017.b04",
+        "p017.b05"
+      ]
+    },
+    {
+      "id": "p018",
+      "pdf_page": 18,
+      "printed_page": 18,
+      "status": "included",
+      "summary": "The major-scale practice framework is applied to six versions of a harmonized minor scale.",
+      "blocks": [
+        {
+          "id": "p018.b01",
+          "source_locator": "Exercise 26, explanation",
+          "kind": "prose",
+          "summary": "Begin minor harmonization with six separately marked forms. Apply the all-key and picking practice already established for Exercise 1.",
+          "exercise_numbers": [
+            26
+          ]
+        }
+      ],
+      "derived_from": [
+        "p018.b01"
+      ]
+    },
+    {
+      "id": "p019",
+      "pdf_page": 19,
+      "printed_page": 19,
+      "status": "included",
+      "summary": "A second minor harmonization gives another route for the same six-form and legato discipline.",
+      "blocks": [
+        {
+          "id": "p019.b01",
+          "source_locator": "Exercise 27, explanation",
+          "kind": "prose",
+          "summary": "Study another harmonized minor form through six fingerings, retaining the connected approach and moving across keys.",
+          "exercise_numbers": [
+            27
+          ]
+        }
+      ],
+      "derived_from": [
+        "p019.b01"
+      ]
+    },
+    {
+      "id": "p020",
+      "pdf_page": 20,
+      "printed_page": 20,
+      "status": "included",
+      "summary": "Low-register minor studies combine range constraints with different ascending and descending treatments.",
+      "blocks": [
+        {
+          "id": "p020.b01",
+          "source_locator": "Exercise 28, explanation and Form 1 caption",
+          "kind": "prose",
+          "summary": "Use three lower-register versions. The first is labeled melodic minor up and harmonic minor down; establish the unfamiliar fingering before adding the arpeggiated variant.",
+          "exercise_numbers": [
+            28
+          ]
+        },
+        {
+          "id": "p020.b02",
+          "source_locator": "Exercise 29, explanation",
+          "kind": "prose",
+          "summary": "Apply the same method to another low version of the harmonized minor scale.",
+          "exercise_numbers": [
+            29
+          ]
+        }
+      ],
+      "derived_from": [
+        "p020.b01",
+        "p020.b02"
+      ]
+    },
+    {
+      "id": "p021",
+      "pdf_page": 21,
+      "printed_page": 21,
+      "status": "included",
+      "summary": "A different minor harmonization repeats the six-form process instead of introducing a new practice rule.",
+      "blocks": [
+        {
+          "id": "p021.b01",
+          "source_locator": "Exercise 30, explanation above six forms",
+          "kind": "prose",
+          "summary": "A different minor harmonization returns to six versions and the practice process of Exercise 1.",
+          "exercise_numbers": [
+            30
+          ]
+        }
+      ],
+      "derived_from": [
+        "p021.b01"
+      ]
+    },
+    {
+      "id": "p022",
+      "pdf_page": 22,
+      "printed_page": 22,
+      "status": "included",
+      "summary": "A tonic triad can support a whole minor scale rather than following every scale step with a different root.",
+      "blocks": [
+        {
+          "id": "p022.b01",
+          "source_locator": "Exercise 31, explanation",
+          "kind": "prose",
+          "summary": "Build all six versions around the tonic triad, rather than requiring a new root with every melody step. Ascertain each form separately, then transpose.",
+          "exercise_numbers": [
+            31
+          ]
+        }
+      ],
+      "derived_from": [
+        "p022.b01"
+      ]
+    },
+    {
+      "id": "p023",
+      "pdf_page": 23,
+      "printed_page": 23,
+      "status": "included",
+      "summary": "The tonic-supported minor scale is placed lower on the instrument.",
+      "blocks": [
+        {
+          "id": "p023.b01",
+          "source_locator": "Exercise 32, explanation",
+          "kind": "prose",
+          "summary": "Move the tonic-supported minor-scale idea into a lower range using the earlier practice principles.",
+          "exercise_numbers": [
+            32
+          ]
+        }
+      ],
+      "derived_from": [
+        "p023.b01"
+      ]
+    },
+    {
+      "id": "p024",
+      "pdf_page": 24,
+      "printed_page": 24,
+      "status": "included",
+      "summary": "Seventh arpeggios build both fretboard coverage and an explicit alternate-picking task; position limits matter.",
+      "blocks": [
+        {
+          "id": "p024.b01",
+          "source_locator": "Exercises 33–34, joint explanation",
+          "kind": "prose",
+          "summary": "Explore a seventh arpeggio across the fingerboard. At register limits, omit a boundary measure instead of forcing the full printed span into an unsuitable key.",
+          "exercise_numbers": [
+            33,
+            34
+          ]
+        },
+        {
+          "id": "p024.b02",
+          "source_locator": "Exercise 35, explanation",
+          "kind": "prose",
+          "summary": "Use the shorter triad-based seventh arpeggio to introduce the exercise's specific pattern of upstrokes. Audio alone cannot prove pick direction.",
+          "exercise_numbers": [
+            35
+          ]
+        }
+      ],
+      "derived_from": [
+        "p024.b01",
+        "p024.b02"
+      ]
+    },
+    {
+      "id": "p025",
+      "pdf_page": 25,
+      "printed_page": 25,
+      "status": "included",
+      "summary": "A longer arpeggio changes picking modes, then a broken-set study moves outer lines around a fixed middle note.",
+      "blocks": [
+        {
+          "id": "p025.b01",
+          "source_locator": "Exercise 36, explanation",
+          "kind": "prose",
+          "summary": "First learn the longer arpeggio in all three physical forms, then use the previous alternate-pick pattern and practice arpeggio picking separately.",
+          "exercise_numbers": [
+            36
+          ]
+        },
+        {
+          "id": "p025.b02",
+          "source_locator": "Exercise 37, explanation",
+          "kind": "prose",
+          "summary": "Hold the middle note while the outside voices move in chromatic tenths. Practice the nonadjacent string set slowly; when arpeggiating, pass cleanly over the unused string.",
+          "exercise_numbers": [
+            37
+          ]
+        }
+      ],
+      "derived_from": [
+        "p025.b01",
+        "p025.b02"
+      ]
+    },
+    {
+      "id": "p026",
+      "pdf_page": 26,
+      "printed_page": 26,
+      "status": "included",
+      "summary": "Broken sets and contrary motion turn wide hand movements into controlled, repeatable drills.",
+      "blocks": [
+        {
+          "id": "p026.b01",
+          "source_locator": "Exercises 38–39, joint explanation",
+          "kind": "prose",
+          "summary": "Extend the previous broken-set stretching practice into additional forms and keys.",
+          "exercise_numbers": [
+            38,
+            39
+          ]
+        },
+        {
+          "id": "p026.b02",
+          "source_locator": "Exercise 40, explanation",
+          "kind": "prose",
+          "summary": "Use contrary motion in two stretching forms to develop independent movement of the fretting fingers.",
+          "exercise_numbers": [
+            40
+          ]
+        },
+        {
+          "id": "p026.b03",
+          "source_locator": "Exercise 41, explanation",
+          "kind": "prose",
+          "summary": "Apply the same stretching approach to the related two-form study.",
+          "exercise_numbers": [
+            41
+          ]
+        },
+        {
+          "id": "p026.b04",
+          "source_locator": "Exercise 42, explanation",
+          "kind": "prose",
+          "summary": "Return to contrary motion with a newly marked layout and move the exercise through the keys.",
+          "exercise_numbers": [
+            42
+          ]
+        }
+      ],
+      "derived_from": [
+        "p026.b01",
+        "p026.b02",
+        "p026.b03",
+        "p026.b04"
+      ]
+    },
+    {
+      "id": "p027",
+      "pdf_page": 27,
+      "printed_page": 27,
+      "status": "included",
+      "summary": "Register and string-set changes lead to opening the voicing while keeping a separate top voice in place.",
+      "blocks": [
+        {
+          "id": "p027.b01",
+          "source_locator": "Exercise 43, explanation",
+          "kind": "prose",
+          "summary": "Move the written pattern of Exercise 42 up an octave and retain its practice aims.",
+          "exercise_numbers": [
+            43
+          ]
+        },
+        {
+          "id": "p027.b02",
+          "source_locator": "Exercise 44, explanation",
+          "kind": "prose",
+          "summary": "Develop picking accuracy with a new string-set pattern in triplets, beginning below performance speed and consulting the set chart.",
+          "exercise_numbers": [
+            44
+          ]
+        },
+        {
+          "id": "p027.b03",
+          "source_locator": "Exercise 45, explanation",
+          "kind": "prose",
+          "summary": "Repeat the Exercise 44 note pattern an octave higher, within practical key ranges.",
+          "exercise_numbers": [
+            45
+          ]
+        },
+        {
+          "id": "p027.b04",
+          "source_locator": "Exercise 46, explanation",
+          "kind": "prose",
+          "summary": "Move from a compact seventh-related shape to a wider disposition and back, using contrary motion rather than simply shifting a grip unchanged.",
+          "exercise_numbers": [
+            46
+          ]
+        },
+        {
+          "id": "p027.b05",
+          "source_locator": "Exercise 47, explanation",
+          "kind": "prose",
+          "summary": "Add a held top note above the lower parts of Exercise 46 and treat the result as a separate coordination study.",
+          "exercise_numbers": [
+            47
+          ]
+        }
+      ],
+      "derived_from": [
+        "p027.b01",
+        "p027.b02",
+        "p027.b03",
+        "p027.b04",
+        "p027.b05"
+      ]
+    },
+    {
+      "id": "p028",
+      "pdf_page": 28,
+      "printed_page": 28,
+      "status": "included",
+      "summary": "The diminished patterns work toward a continuous handoff between fingerings without producing an extra audible pitch.",
+      "blocks": [
+        {
+          "id": "p028.b01",
+          "source_locator": "Exercise 48, explanation",
+          "kind": "prose",
+          "summary": "Build accurate, nonsliding shifts between the printed diminished shapes. Keep the finger reserved for the next form poised instead of resting on its string.",
+          "exercise_numbers": [
+            48
+          ]
+        },
+        {
+          "id": "p028.b02",
+          "source_locator": "Exercise 49, explanation",
+          "kind": "prose",
+          "summary": "Reverse the poised-finger setup from Exercise 48 while retaining the same clean-landing target.",
+          "exercise_numbers": [
+            49
+          ]
+        },
+        {
+          "id": "p028.b03",
+          "source_locator": "Exercise 50, explanation",
+          "kind": "prose",
+          "summary": "Alternate the two fingerings to connect successive triads without allowing an audible fourth pitch. Learn the changes with downstrokes before adding the stated alternate pattern.",
+          "exercise_numbers": [
+            50
+          ]
+        }
+      ],
+      "derived_from": [
+        "p028.b01",
+        "p028.b02",
+        "p028.b03"
+      ]
+    },
+    {
+      "id": "p029",
+      "pdf_page": 29,
+      "printed_page": 29,
+      "status": "included",
+      "summary": "Repeat and transpose the diminished cycles while transferring the same picking and fingering plan.",
+      "blocks": [
+        {
+          "id": "p029.b01",
+          "source_locator": "Exercise 51, explanation",
+          "kind": "prose",
+          "summary": "Carry the diminished fingerings through repeating cycles, reusing the first cycle's markings. Begin with downstrokes and later use the established alternate pattern.",
+          "exercise_numbers": [
+            51
+          ]
+        },
+        {
+          "id": "p029.b02",
+          "source_locator": "Exercise 52, explanation",
+          "kind": "prose",
+          "summary": "Reverse direction and raise successive cycles by semitone to make a chromatic diminished-arpeggio chain; practice the alternate and arpeggiated treatments once the groupings are familiar.",
+          "exercise_numbers": [
+            52
+          ]
+        }
+      ],
+      "derived_from": [
+        "p029.b01",
+        "p029.b02"
+      ]
+    },
+    {
+      "id": "p030",
+      "pdf_page": 30,
+      "printed_page": 30,
+      "status": "included",
+      "summary": "Diminished variations combine non-obvious fingering with pitch patterns that need verification from notation.",
+      "blocks": [
+        {
+          "id": "p030.b01",
+          "source_locator": "Exercise 53, explanation",
+          "kind": "prose",
+          "summary": "Train an unusual fingering, paying attention to the change of finger order at the octave. The book's historical remarks about strain are not practice advice from Ellington.",
+          "exercise_numbers": [
+            53
+          ]
+        },
+        {
+          "id": "p030.b02",
+          "source_locator": "Exercise 54, explanation",
+          "kind": "prose",
+          "summary": "Expand the preceding fingering study into chromatic motion up and down the neck.",
+          "exercise_numbers": [
+            54
+          ]
+        },
+        {
+          "id": "p030.b03",
+          "source_locator": "Exercise 55, explanation",
+          "kind": "prose",
+          "summary": "Check the contrasting ascent and descent against the notation rather than treating unfamiliar pitches as mistakes. Slow down to make the different fretting movements reliable.",
+          "exercise_numbers": [
+            55
+          ]
+        }
+      ],
+      "derived_from": [
+        "p030.b01",
+        "p030.b02",
+        "p030.b03"
+      ]
+    },
+    {
+      "id": "p031",
+      "pdf_page": 31,
+      "printed_page": 31,
+      "status": "included",
+      "summary": "Clean repeated-finger notes and sustained harmony prepare for deliberately muted strings in an open voicing.",
+      "blocks": [
+        {
+          "id": "p031.b01",
+          "source_locator": "Exercise 56, explanation",
+          "kind": "prose",
+          "summary": "Make neighboring notes played by the same finger sound independently articulated, without a connecting scrape or slide.",
+          "exercise_numbers": [
+            56
+          ]
+        },
+        {
+          "id": "p031.b02",
+          "source_locator": "Exercise 57, explanation",
+          "kind": "prose",
+          "summary": "Move the upper part in quarter notes while the lower harmony sustains. Listen to the supporting chord as well as the moving line.",
+          "exercise_numbers": [
+            57
+          ]
+        },
+        {
+          "id": "p031.b03",
+          "source_locator": "Exercise 58, explanation and continuation note",
+          "kind": "prose",
+          "summary": "Introduce an open diminished disposition by selectively muting the skipped string while sounding the intended pitches. A muted string is prescribed here, not a generic error.",
+          "exercise_numbers": [
+            58
+          ]
+        }
+      ],
+      "derived_from": [
+        "p031.b01",
+        "p031.b02",
+        "p031.b03"
+      ]
+    },
+    {
+      "id": "p032",
+      "pdf_page": 32,
+      "printed_page": 32,
+      "status": "included",
+      "summary": "Changing voicing spacing leads to a moving middle part that must not cut off either outer voice.",
+      "blocks": [
+        {
+          "id": "p032.b01",
+          "source_locator": "Exercise 59, explanation",
+          "kind": "prose",
+          "summary": "Link open and closed voicing layouts in one study, preserving the printed fingering and a manageable pace.",
+          "exercise_numbers": [
+            59
+          ]
+        },
+        {
+          "id": "p032.b02",
+          "source_locator": "Exercise 60, explanation",
+          "kind": "prose",
+          "summary": "Move the inner voice without interrupting either outer voice. Van Eps prescribes a return path for the pick to avoid striking or muting the upper string.",
+          "exercise_numbers": [
+            60
+          ]
+        },
+        {
+          "id": "p032.b03",
+          "source_locator": "Exercise 61, explanation",
+          "kind": "prose",
+          "summary": "Apply the same held-outer-voice task to a changed moving part and fingering.",
+          "exercise_numbers": [
+            61
+          ]
+        }
+      ],
+      "derived_from": [
+        "p032.b01",
+        "p032.b02",
+        "p032.b03"
+      ]
+    },
+    {
+      "id": "p033",
+      "pdf_page": 33,
+      "printed_page": 33,
+      "status": "included",
+      "summary": "Moving the inner part remains the same musical task as it crosses different broken string sets.",
+      "blocks": [
+        {
+          "id": "p033.b01",
+          "source_locator": "Exercise 62, explanation",
+          "kind": "prose",
+          "summary": "Repeat the Exercise 61 idea on a higher nonadjacent group of strings.",
+          "exercise_numbers": [
+            62
+          ]
+        },
+        {
+          "id": "p033.b02",
+          "source_locator": "Exercise 63, explanation",
+          "kind": "prose",
+          "summary": "Continue the transfer to the first broken string set without changing the underlying coordination target.",
+          "exercise_numbers": [
+            63
+          ]
+        },
+        {
+          "id": "p033.b03",
+          "source_locator": "Exercise 64, explanation",
+          "kind": "prose",
+          "summary": "Combine the previous set-specific studies across the neck. Get the middle voice clear at slow speed, then experiment with alternative crossover points.",
+          "exercise_numbers": [
+            64
+          ]
+        },
+        {
+          "id": "p033.b04",
+          "source_locator": "Exercise 65, explanation",
+          "kind": "prose",
+          "summary": "Keep using the established picking technique while the inner voice carries the motion.",
+          "exercise_numbers": [
+            65
+          ]
+        }
+      ],
+      "derived_from": [
+        "p033.b01",
+        "p033.b02",
+        "p033.b03",
+        "p033.b04"
+      ]
+    },
+    {
+      "id": "p034",
+      "pdf_page": 34,
+      "printed_page": 34,
+      "status": "included",
+      "summary": "Accurate simultaneous landings and connections between movement patterns require separate practice.",
+      "blocks": [
+        {
+          "id": "p034.b01",
+          "source_locator": "Exercise 66, explanation",
+          "kind": "prose",
+          "summary": "Prepare the next two fingers before they land, coordinate the landing with the pick, and keep the preceding notes at full value.",
+          "exercise_numbers": [
+            66
+          ]
+        },
+        {
+          "id": "p034.b02",
+          "source_locator": "Exercise 67, explanation",
+          "kind": "prose",
+          "summary": "Practice the familiar and unfamiliar halves as a new combined movement, rather than assuming the ability to play each part transfers automatically.",
+          "exercise_numbers": [
+            67
+          ]
+        }
+      ],
+      "derived_from": [
+        "p034.b01",
+        "p034.b02"
+      ]
+    },
+    {
+      "id": "p035",
+      "pdf_page": 35,
+      "printed_page": 35,
+      "status": "included",
+      "summary": "Sustained bass, contrary motion and clean triplet triads offer three distinct listening tests.",
+      "blocks": [
+        {
+          "id": "p035.b01",
+          "source_locator": "Exercise 68, explanation",
+          "kind": "prose",
+          "summary": "Retain the Exercise 67 method while attending to a bass note that must keep sounding under other finger motions.",
+          "exercise_numbers": [
+            68
+          ]
+        },
+        {
+          "id": "p035.b02",
+          "source_locator": "Exercise 69, explanation",
+          "kind": "prose",
+          "summary": "Use contrary motion to open and close a major sonority, then transpose the pattern chromatically to expose different shapes.",
+          "exercise_numbers": [
+            69
+          ]
+        },
+        {
+          "id": "p035.b03",
+          "source_locator": "Exercise 70, explanation",
+          "kind": "prose",
+          "summary": "Coordinate the triplet attacks so the specified triad speaks clearly. Alternate the assigned finger only in the form where the substitution fits.",
+          "exercise_numbers": [
+            70
+          ]
+        }
+      ],
+      "derived_from": [
+        "p035.b01",
+        "p035.b02",
+        "p035.b03"
+      ]
+    },
+    {
+      "id": "p036",
+      "pdf_page": 36,
+      "printed_page": 36,
+      "status": "included",
+      "summary": "Controlled trills, long-distance landings and connected lower thirds develop different aspects of independence.",
+      "blocks": [
+        {
+          "id": "p036.b01",
+          "source_locator": "Exercise 71, explanation",
+          "kind": "prose",
+          "summary": "Separate the third-and-fourth-finger version from the fourth-finger version; what can later become a trill starts as controlled slow movement.",
+          "exercise_numbers": [
+            71
+          ]
+        },
+        {
+          "id": "p036.b02",
+          "source_locator": "Exercise 72, explanation",
+          "kind": "prose",
+          "summary": "Invert that movement and practice longer reaches. Avoid accidentally muting a neighboring string as the pick crosses the shape.",
+          "exercise_numbers": [
+            72
+          ]
+        },
+        {
+          "id": "p036.b03",
+          "source_locator": "Exercise 73, explanation",
+          "kind": "prose",
+          "summary": "Keep the lower thirds clear and connected in this half-scale passage. One form deliberately omits use of the first finger.",
+          "exercise_numbers": [
+            73
+          ]
+        }
+      ],
+      "derived_from": [
+        "p036.b01",
+        "p036.b02",
+        "p036.b03"
+      ]
+    },
+    {
+      "id": "p037",
+      "pdf_page": 37,
+      "printed_page": 37,
+      "status": "included",
+      "summary": "Lower octaves and longer reaches retain the source exercises' aims while changing the physical problem.",
+      "blocks": [
+        {
+          "id": "p037.b01",
+          "source_locator": "Exercise 74, explanation",
+          "kind": "prose",
+          "summary": "Use a variation on Exercise 73 to train accurate longer reaches.",
+          "exercise_numbers": [
+            74
+          ]
+        },
+        {
+          "id": "p037.b02",
+          "source_locator": "Exercise 75, explanation",
+          "kind": "prose",
+          "summary": "Move Exercise 71 down an octave, attending to clarity on the lower strings.",
+          "exercise_numbers": [
+            75
+          ]
+        },
+        {
+          "id": "p037.b03",
+          "source_locator": "Exercise 76, explanation",
+          "kind": "prose",
+          "summary": "Transpose Exercise 73 down an octave and retain the slow all-key practice.",
+          "exercise_numbers": [
+            76
+          ]
+        }
+      ],
+      "derived_from": [
+        "p037.b01",
+        "p037.b02",
+        "p037.b03"
+      ]
+    },
+    {
+      "id": "p038",
+      "pdf_page": 38,
+      "printed_page": 38,
+      "status": "included",
+      "summary": "The same scale fragment can move between octaves, string sets and compatible fingering routes.",
+      "blocks": [
+        {
+          "id": "p038.b01",
+          "source_locator": "Exercise 77, explanation",
+          "kind": "prose",
+          "summary": "Compare the four forms of this partial major-scale pattern, including two that reproduce the notes an octave lower, within the specified practical range.",
+          "exercise_numbers": [
+            77
+          ]
+        },
+        {
+          "id": "p038.b02",
+          "source_locator": "Exercise 78, explanation",
+          "kind": "prose",
+          "summary": "Practice a new major-scale variation with connected phrasing within the stated key range.",
+          "exercise_numbers": [
+            78
+          ]
+        },
+        {
+          "id": "p038.b03",
+          "source_locator": "Exercise 79, explanation",
+          "kind": "prose",
+          "summary": "Swap the compatible fingerings of Exercises 76 and 79 to separate the musical pattern from its physical route.",
+          "exercise_numbers": [
+            79
+          ]
+        }
+      ],
+      "derived_from": [
+        "p038.b01",
+        "p038.b02",
+        "p038.b03"
+      ]
+    },
+    {
+      "id": "p039",
+      "pdf_page": 39,
+      "printed_page": 39,
+      "status": "included",
+      "summary": "Whole-tone and independent-voice exercises end with a requirement for continuity before speed and consistent picking across strings.",
+      "blocks": [
+        {
+          "id": "p039.b01",
+          "source_locator": "Exercise 80, explanation",
+          "kind": "prose",
+          "summary": "Combine an augmented harmony with a whole-tone melody. Compare the stationary set with a multi-set version and aim for a clean, connected crossover.",
+          "exercise_numbers": [
+            80
+          ]
+        },
+        {
+          "id": "p039.b02",
+          "source_locator": "Exercise 81, explanation",
+          "kind": "prose",
+          "summary": "Make the varied fingerings continuous before increasing speed; a slow uninterrupted pass is the immediate aim.",
+          "exercise_numbers": [
+            81
+          ]
+        },
+        {
+          "id": "p039.b03",
+          "source_locator": "Exercise 82, explanation",
+          "kind": "prose",
+          "summary": "Give moving upper voices independent control over sustained lower tones, then reverse the roles so the bass moves under held upper harmony. Retain a smooth pulse.",
+          "exercise_numbers": [
+            82
+          ]
+        },
+        {
+          "id": "p039.b04",
+          "source_locator": "Picking review and warning after Exercise 82",
+          "kind": "prose",
+          "summary": "Revisit downstroke-only exercises with upstrokes, then alternate, keeping crossing speed consistent in both directions."
+        }
+      ],
+      "derived_from": [
+        "p039.b01",
+        "p039.b02",
+        "p039.b03",
+        "p039.b04"
+      ]
+    },
+    {
+      "id": "p040",
+      "pdf_page": 40,
+      "printed_page": 40,
+      "status": "included",
+      "summary": "The book closes by turning technical exercises into short, written compositions with limits on the materials used.",
+      "blocks": [
+        {
+          "id": "p040.b01",
+          "source_locator": "Etude Study, first paragraph",
+          "kind": "prose",
+          "summary": "Van Eps uses an etude to demonstrate how earlier shapes and fingerings become musical material."
+        },
+        {
+          "id": "p040.b02",
+          "source_locator": "Etude Study, second paragraph",
+          "kind": "prose",
+          "summary": "Compose small studies from a limited set of earlier exercises. Change rhythm and combine fragments while retaining the fingering constraint; start with a simple problem you can resolve."
+        },
+        {
+          "id": "p040.b03",
+          "source_locator": "Etude Study, third paragraph",
+          "kind": "prose",
+          "summary": "Aim for coherent harmony and melody. Write down and keep the resulting etudes so they can be studied and compared over time."
+        },
+        {
+          "id": "p040.b04",
+          "source_locator": "Etude Study, engraved example",
+          "kind": "notation",
+          "summary": "The printed study illustrates transfer of exercises into composition. The musical score is not transcribed by this dataset."
+        }
+      ],
+      "derived_from": [
+        "p040.b01",
+        "p040.b02",
+        "p040.b03",
+        "p040.b04"
+      ]
+    },
+    {
+      "id": "p041",
+      "pdf_page": 41,
+      "printed_page": null,
+      "status": "excluded",
+      "reason": "third-party back matter; not Van Eps instruction"
+    },
+    {
+      "id": "p042",
+      "pdf_page": 42,
+      "printed_page": null,
+      "status": "excluded",
+      "reason": "third-party back matter; not Van Eps instruction"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "general-instructions",
+      "title": "General Instructions",
+      "summary": "The opening pages teach stable posture, pick and fretting coordination, full-value legato, accurate reading of string sets, and practice below the tempo at which accuracy fails.",
+      "derived_from": [
+        "p002",
+        "p003",
+        "p004",
+        "p005",
+        "p006",
+        "p007"
+      ]
+    },
+    {
+      "id": "with-major-chords",
+      "title": "With Major Chords",
+      "summary": "The major studies hold the harmony constant while varying routes and picking, then teach short-duration melody above sustained lower voices, clean modulation, and continuity across positions.",
+      "derived_from": [
+        "p008",
+        "p009",
+        "p010",
+        "p011",
+        "p012",
+        "p013",
+        "p014",
+        "p015",
+        "p016",
+        "p017"
+      ]
+    },
+    {
+      "id": "with-minor-chords",
+      "title": "With Minor Chords and later studies",
+      "summary": "The later exercises extend the scale framework to minor, diminished and augmented material. Broken string sets, staggered voice durations and moving inner parts make independent sustain audible as a musical goal.",
+      "derived_from": [
+        "p018",
+        "p019",
+        "p020",
+        "p021",
+        "p022",
+        "p023",
+        "p024",
+        "p025",
+        "p026",
+        "p027",
+        "p028",
+        "p029",
+        "p030",
+        "p031",
+        "p032",
+        "p033",
+        "p034",
+        "p035",
+        "p036",
+        "p037",
+        "p038",
+        "p039"
+      ]
+    },
+    {
+      "id": "etude-study",
+      "title": "Etude Study",
+      "summary": "Compose and keep small etudes that combine prior techniques. Change musical rhythm without discarding the technical constraint that made the selected exercise useful.",
+      "derived_from": [
+        "p040"
+      ]
+    }
+  ],
+  "book": {
+    "id": "1939-method",
+    "summary": "A six-string course that turns chord-scale harmony into connected, balanced and independent voices, then asks the player to turn the practiced mechanics into original etudes.",
+    "derived_from": [
+      "general-instructions",
+      "with-major-chords",
+      "with-minor-chords",
+      "etude-study"
+    ]
+  },
+  "master_profile": {
+    "id": "van-eps",
+    "coverage": "1939-method only; no inference about the remaining works",
+    "derived_from": [
+      "1939-method"
+    ],
+    "triage_status": "not yet ordered or validated for audio feedback",
+    "themes": [
+      {
+        "id": "connected-changes",
+        "claim": "Retain full duration and a steady pulse across shifts before increasing speed. A poor release is a sound to investigate, not proof of a physical cause.",
+        "derived_from": [
+          "general-instructions",
+          "with-major-chords"
+        ],
+        "evidence_blocks": [
+          "p005.b01",
+          "p005.b03",
+          "p007.b01",
+          "p011.b01"
+        ],
+        "performance_evaluability": "new aligned duration and attack/release evidence required"
+      },
+      {
+        "id": "independent-voice-duration",
+        "claim": "A moving line must not cut off prescribed sustaining voices. Which part moves depends on the exercise, so the same clipped note can matter differently under different tasks.",
+        "derived_from": [
+          "with-major-chords",
+          "with-minor-chords"
+        ],
+        "evidence_blocks": [
+          "p014.b02",
+          "p016.b01",
+          "p032.b02",
+          "p039.b03"
+        ],
+        "performance_evaluability": "new reliable polyphonic voice tracking required"
+      },
+      {
+        "id": "same-notes-new-route",
+        "claim": "The method uses multiple physical routes, while holding the written pitches constant, to develop reach and transposition. Do not infer string-set choice or fingering from a pitch-class match.",
+        "derived_from": [
+          "general-instructions",
+          "with-major-chords"
+        ],
+        "evidence_blocks": [
+          "p006.b01",
+          "p008.b01",
+          "p009.b01"
+        ],
+        "performance_evaluability": "written or player-confirmed fingering evidence required for route"
+      },
+      {
+        "id": "technical-drill-to-etude",
+        "claim": "Ask the player to turn earlier technique into a small varied composition, retaining a chosen physical constraint without reproducing the original study.",
+        "derived_from": [
+          "etude-study"
+        ],
+        "evidence_blocks": [
+          "p040.b02",
+          "p040.b03"
+        ],
+        "performance_evaluability": "practice prompt; not a recording verdict"
+      }
+    ]
+  }
+}
