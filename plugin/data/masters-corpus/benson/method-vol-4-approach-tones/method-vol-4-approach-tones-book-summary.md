@@ -11,6 +11,19 @@ schema_version: 0.1
 
 _Aggregated from per-chapter summaries under `summaries/`._
 
+## Source-checked chapter map
+
+The title and credits on PDF p. 15 name George Benson and Peter Farrell. The 2019 edition has 372 PDF leaves. PDF pp. 1–19 are unnumbered front matter and reference material; PDF p. 372 is the back cover. The printed contents are on PDF pp. 17–18.
+
+| Chapter | Printed pages | PDF pages |
+| --- | ---: | ---: |
+| 1. Target Tones & Approach Tones | 1–143 | 20–162 |
+| 2. Dorian & Mixolydian Single Line Ideas | 144–234 | 163–253 |
+| 3. Harmonic Minor Single Line Ideas | 235–352 | 254–371 |
+
+This map records both sets of page numbers from the source. It does not rewrite the archived extraction map or validate all legacy citations. Outside the explicit corrections below, the distillation remains an earlier synthesis, not a new paragraph-by-paragraph review.
+
+
 ## Book Distillation: Target Tones, Approach Tones, and Single-Line Improvisation
 
 This book teaches a systematic approach to constructing single-line melodic improvisations over common jazz chord progressions, organized around three interlocking layers of knowledge: a precise taxonomy of melodic decoration (target tones and approach tones), a method for generating bebop-style lines over II–V cadences using superimposed arpeggios, and an extension of those same techniques into the harmonic minor sound for minor and major resolutions. The pedagogical arc moves from foundational vocabulary (Chapter 1) through application on the most common jazz cadence in a major-key context (Chapter 2) to a more colorful, tension-rich harmonic palette (Chapter 3), each chapter building directly on the grammar established before it.
@@ -21,7 +34,7 @@ Chapter 1 supplies the organizing taxonomy for everything that follows. Target t
 
 ### Generating Lines Over II–V: Superimposed Arpeggios and Modal Fusion (Chapter 2)
 
-Chapter 2 translates the approach-tone grammar into actual improvised lines by treating Dorian (over the IIm7 chord) and Mixolydian (over the V7 chord) as a unified melodic vocabulary, explicitly tracing this method to bebop masters Charlie Parker and Dizzy Gillespie. The operative technique is superimposition: rather than playing scales as melodies, the student constructs lines by chaining arpeggios and chord shapes — tetrads and triads drawn from the parent major scale — over minor and dominant 7th chords. A critical avoid-note rule governs the dominant side: the 4th (the note C over G7) is forbidden over a standalone G7 and must be replaced by emphasis on the 3rd (B). A signature device is adding the major 7th to the Dorian scale as a leading tone, which creates the sonic illusion of dominant resolution over a minor chord and allows the student to recycle major-7th arpeggio lines borrowed from the I and IV chords as Dorian vocabulary.
+Chapter 2 translates the approach-tone grammar into actual improvised lines by treating Dorian (over the IIm7 chord) and Mixolydian (over the V7 chord) as a unified melodic vocabulary, explicitly tracing this method to bebop masters Charlie Parker and Dizzy Gillespie. The operative technique is superimposition: rather than playing scales as melodies, the student constructs lines by chaining arpeggios and chord shapes — tetrads and triads drawn from the parent major scale — over minor and dominant 7th chords. When adapting the Dorian lines in this example to G7, change lines that end on C, the fourth of G7 (printed p. 146; PDF p. 165). The passage addresses the landing note, not a ban on every occurrence of C. A signature device is adding the major 7th to the Dorian scale as a leading tone, which creates the sonic illusion of dominant resolution over a minor chord and allows the student to recycle major-7th arpeggio lines borrowed from the I and IV chords as Dorian vocabulary.
 
 The chapter organizes the fretboard into five zones and introduces a formal eight-option connection system (Options A through H) that combines ascending and descending arpeggios with scale-tone linking passages, training horizontal rather than vertical fretboard thinking. Practice is prescribed in two modes: slow visualization followed by musical integration, with rhythmic displacement recommended as the primary tool for disguising mechanical patterns. The chapter's overriding principle is that scales are fretboard maps, not melodies — authentic lines emerge from mixing scales, superimposed arpeggios, and chromatic tones rather than from running any single scale.
 

@@ -1,36 +1,44 @@
 ---
 run_id: 2026-05-28T15-05-20-benson-vol-6-giant-lines
-stage: s3
-source_pdf: Benson, George - The George Benson Method, Vol 6 (The Secret of the Giant Lines).pdf
-model: claude-sonnet
-extracted_at: 2026-06-02T05:17:15+00:00
+stage: editorial-audit
 schema_version: 0.1
 ---
 
-# Book-level distillation — method-vol-6-giant-lines
+# The George Benson Method, Vol. 6
 
-_Aggregated from per-chapter summaries under `summaries/`._
+*The Secret of the Giant Lines*, by George Benson and Peter Farrell, copyright 2019, Jupiter Musical Group Ltd. The title and credits are on PDF p. 15 and the contents on PDF p. 17. Printed pp. 1–126 occupy PDF pp. 19–144; PDF p. 145 is the unnumbered back cover.
 
-## Overall Arc and Pedagogical Structure
+The authors call these longer single-note lines a way to combine scales and arpeggios. The opening lesson defines the practice form as at least two bars using sixteenth notes and at least two scales, but says players may cut the line short in actual use. Its purpose is to remember melodic material and study technique and articulation (printed p. 1; PDF p. 19).
 
-This book by George Benson (as pedagogue) is organized around a single master concept — the **Giant Line** — which it develops progressively across harmonic situations, chord qualities, and melodic contexts. Chapter 1 establishes the foundational premise: chord knowledge is the necessary gateway to harmonic mastery, and melodic fluency follows from understanding harmony rather than preceding it. This chord-to-harmony-to-line sequence is the book's governing pedagogical logic. Subsequent chapters (2–13) apply that logic almost entirely through notated exercises and musical examples rather than discursive prose, meaning the book is primarily a performance-based method: the student learns by playing through systematically organized musical situations rather than by reading explanations.
+## Source-checked reading map
 
-## The Core Terminology: Giant Lines, Situations, and Flux & Reflux
+The contents list headings, not numbered chapters. The opening title and first static situation share a page, so they do not form overlapping stretches of instruction.
 
-The book's proprietary vocabulary structures its taxonomy of melodic content. "Giant Lines" are the central object of study — extended single-note melodic constructions grounded in chord knowledge. These lines are organized by two primary categories: **Static Giant Lines** and **Active Giant Lines**. Static Giant Lines appear across multiple "Situations" (Chapters 2, 4, and 8 cover the 1st, 2nd, and 3rd Situations respectively), suggesting a hierarchy of harmonic contexts — likely differing by chord voicing, register, or harmonic complexity — that the student works through in order. Chapters 5 and 7 introduce the concept of **Flux and Reflux**, a term describing melodic motion that creates and releases harmonic tension over a sustained D7(9) chord, deepening the treatment of the Static domain before the book moves on. Chapter 12 labels the Active Giant Lines concept and provides its explanation, with Chapter 13 then applying it to Dm7 harmony, suggesting that Active lines involve motion across changing harmony — in particular, dominant-to-tonic cadential motion.
+| Section | Printed pages | PDF pages |
+| --- | ---: | ---: |
+| Opening and first static situation | 1–2 | 19–20 |
+| D7(9) Giant Lines | 3–13 | 21–31 |
+| Second static situation | 14 | 32 |
+| Creating flux and reflux over D7(9) | 15–25 | 33–43 |
+| First and second GB chord transitions | 26 | 44 |
+| Further flux and reflux over D7(9) | 27–37 | 45–55 |
+| Third static situation: dominant seventh vamp | 38–41 | 56–59 |
+| D7(#9) Giant Lines | 42–52 | 60–70 |
+| Minor-seventh and major-seventh Giant Lines | 53–59 | 71–77 |
+| Dm7 static examples | 60–90 | 78–108 |
+| Explanation of active Giant Lines | 91–95 | 109–113 |
+| Dm7 active examples | 96–126 | 114–144 |
 
-## The D7 Harmonic Laboratory
+## Static lines: create and release tension over one chord
 
-The book uses the D7 chord family as its primary harmonic laboratory. Chapters 3, 5, 7, 8, and 9 all center on D7 in its various forms — D7(9) and D7(#9) — making it the foundational chord situation through which the method's core techniques are demonstrated. Chapter 9 is the book's most theoretically explicit chapter: it teaches how to generate **outside effects** over D7 using substitution chords, specifically A7 and B7, and their associated scales. The mechanism given is that B7 ideas derive from the Em chord family, justified through **D Mixolydian mode derivation** — the Mixolydian mode is explained in terms of the chord family it belongs to, providing a theoretical anchor for the substitution. Chapters 10 and 11 then extend the Giant Lines framework into Minor 7th and Major 7th chord territory, with Chapter 11 explicitly offering both "inside" and "outside" ideas for Dm7, indicating the inside/outside distinction is a structural organizing principle throughout.
+The static studies combine melodic colors over a sustained harmony. The opening D7 examples mix Mixolydian, Lydian dominant and blues material, and distinguish non-leading dominants from the modal/tonal situations and vamps discussed later. The next lessons use D7 to show how brief outside material can build tension and then return. Major- and minor-seventh ideas extend this practice, followed by examples over a static Dm7 (printed pp. 1–2, 14, 38–41, 53–60; PDF pp. 19–20, 32, 56–59, 71–78).
 
-## Characteristic Moves and the GB Chord Transition Techniques
+In the named chord-transition exercise, short A7-derived lines create tension over D7; the second device works from B-dominant material that would lead to Em. The authors warn against staying on the A7 material too long. For new D7 lines built from these examples, they ask the player to end on a D7 chord tone. This advice belongs to the transition lesson, not an unconditional rule for all outside playing (printed p. 26; PDF p. 44).
 
-Benson's characteristic harmonic moves are named and systematized. Chapter 6 introduces the **First and Second GB Chord Transition Ideas** as discrete, labeled techniques — the master's own chord-transition approach codified into teachable units. Chapter 9 reactivates these same techniques in the context of D7(#9) outside playing, establishing that the GB Chord Transitions are not situational tricks but a recurring toolkit. Chapter 13 introduces **guide chord visualization** as the practical fretboard method underlying Active Giant Lines: single-note melodic fingerings are mapped onto guide chord shapes, grounding abstract melodic choices in concrete hand positions the player already knows.
+## Active lines: describe a cadence
 
-## Rules and Prescriptions
+The active studies combine ideas from the destination key with ideas from its leading dominant. The book treats the V-to-I cadence as the difference from the earlier static examples: what works over a vamp is not automatically suitable as tonic material in a cadence. The explanation asks players to sing their memorized examples and learn where they fit by ear. The following Dm7 studies put this approach into practice (printed pp. 91–96; PDF pp. 109–114).
 
-The book establishes at least two explicit prescriptive rules. The first, from Chapter 9, is the **Ending Note Rule**: all outside-effect lines — regardless of how far outside they travel harmonically — must resolve to a D7 chord tone. This rule encodes Benson's threshold discipline: outside color is permitted, even encouraged, but harmonic coherence must be restored at the line's conclusion. The second rule, also from Chapter 9, is an implicit durational constraint against staying on a substitution chord too long; the book warns that exceeding the threshold where outside color is effective tips the line into mere dissonance. Together these two prescriptions define the inside/outside aesthetic as a matter of precise timing and resolution rather than harmonic freedom alone.
+## Editorial provenance
 
-## Method Summary
-
-The book's method can be stated as follows: (1) Ground all melodic thinking in chord knowledge. (2) Learn Giant Lines first in static harmonic situations (one chord sustained) before moving to active harmonic situations (changing chords). (3) Within static situations, develop Flux and Reflux — the ability to create and release tension melodically. (4) Extend lines outside the chord using named substitution techniques (the GB Chord Transitions, dominant substitutions via A7 and B7) justified by Mixolydian mode and chord-family theory. (5) Apply the Ending Note Rule to all outside playing. (6) Translate all melodic concepts to the fretboard through guide chord visualization. Chapter 13 applies this full chain to Dm7 harmony in a cadential context, making it the culminating applied chapter, while the progression from D7(9) through D7(#9) through Minor 7th and Major 7th situations represents the book's systematic expansion of the harmonic universe the method covers.
+This corrects the book summary and source locators. It does not rewrite the archived extraction map or verify every example or legacy rule. See [#647](https://github.com/siege-analytics/musescore4-chord-library-plugin/issues/647) for the map discrepancy, and [#648](https://github.com/siege-analytics/musescore4-chord-library-plugin/issues/648) for the separate master-profile audit. The active profile, usage notes and rules are unchanged.
