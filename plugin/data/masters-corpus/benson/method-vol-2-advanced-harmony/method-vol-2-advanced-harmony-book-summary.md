@@ -11,13 +11,30 @@ schema_version: 0.1
 
 _Aggregated from per-chapter summaries under `summaries/`._
 
+## Source-checked chapter map
+
+The title and credits on PDF p. 15 name George Benson and Peter Farrell. The 2019 edition has 322 PDF leaves. PDF pp. 1–19 are unnumbered front matter and reference material; PDF p. 322 is the back cover. The printed contents are on PDF pp. 17–18.
+
+| Chapter | Printed pages | PDF pages |
+| --- | ---: | ---: |
+| 1. Harmony Knowledge & Rules | 1–34 | 20–53 |
+| 2. II/V/I Chord Substitution Possibilities | 35–62 | 54–81 |
+| 3. Turnaround Progressions | 63–90 | 82–109 |
+| 4. The Blues | 91–109 | 110–128 |
+| 5. Open String Chords | 110–200 | 129–219 |
+| 6. Quartal Harmony | 201–289 | 220–308 |
+| 7. Extended II/V/I Block Chord Ideas | 290–302 | 309–321 |
+
+This map records both sets of page numbers from the source. It does not rewrite the archived extraction map or validate all legacy citations. Outside the explicit corrections below, the distillation remains an earlier synthesis, not a new paragraph-by-paragraph review.
+
+
 ## Book-Level Distillation
 
 This book is a systematic harmony and voicing curriculum for the advanced guitarist, structured as a progressive expansion from foundational tonal principles to sophisticated substitution and coloristic techniques. The arc moves from core cadential grammar (Chapter 1) through substitution logic (Chapters 2–4), then pivots to specialized voicing architectures—open strings (Chapter 5), quartal harmony (Chapter 6), and block chord integration (Chapter 7). Each chapter adds a new layer of harmonic vocabulary while reinforcing the same underlying functional skeleton: the II/V/I cadence and its three harmonic regions (Root/Tonic, Subdominant, Dominant). The pedagogical stance throughout is practical and guitar-specific: every concept is grounded in 5th-string and 6th-string root positions, and the method repeatedly prescribes memorization of voicing shapes over analytical cataloguing.
 
 ## Foundational System: Three Harmonic Regions and the II/V/I
 
-Chapter 1 establishes the book's load-bearing theoretical frame. All harmony is organized into three functional regions—Root (tonic: Cmaj7, Em7, Am7), Subdominant (IV and IIm, major and minor variants), and Dominant (V7, VII°)—assigned the functional labels of rest, distancing, and tension respectively. The II/V/I cadence is the master organizational unit for chord progressions in both major and minor keys. Voicing palettes are exhaustively catalogued for each chord quality, and two overriding rules govern their use: same-region chords are interchangeable substitutes, and the melody always determines available harmonic choices during comping (while solo improvisation permits greater freedom). The characteristic guitar-specific move is the dual-root-position requirement: every voicing and concept must be internalized from both the 5th and 6th string.
+Chapter 1 establishes the book's load-bearing theoretical frame. All harmony is organized into three functional regions—Root (tonic: Cmaj7, Em7, Am7), Subdominant (IV and IIm, major and minor variants), and Dominant (V7, VII°)—assigned the functional labels of rest, distancing, and tension respectively. The II/V/I cadence is the master organizational unit for chord progressions in both major and minor keys. Voicing palettes are exhaustively catalogued for each chord quality, and two overriding rules govern their use: same-region substitutions are available in theory, and the altered-dominant lesson asks the accompanist to check whether the altered notes fit the song’s melody. The book contrasts that constraint with greater freedom in solo improvisation (printed pp. 3, 10; PDF pp. 22, 29). The characteristic guitar-specific move is the dual-root-position requirement: every voicing and concept must be internalized from both the 5th and 6th string.
 
 ## Substitution Logic and Symmetry Principles
 
