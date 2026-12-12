@@ -1,0 +1,645 @@
+{
+  "schema_version": 1,
+  "status": "editorial-sidecar",
+  "master_id": "ted-greene",
+  "work_id": "walking-bass-and-chords",
+  "source": {
+    "title": "Walking Bass and \"Walking Chords\" Guitar Styles",
+    "author": [
+      "Ted Greene"
+    ],
+    "pdf_url": "https://tedgreene.com/images/lessons/comping/WalkingBassAndWalkingChordsGuitarStyles_1982-1986.pdf",
+    "archive_index": "https://tedgreene.com/teaching/comping.asp",
+    "pdf_sha256": "a13f80c99a0b32186136ef863001f82f27c70f74264c583d5c4650ee2210efb3",
+    "pdf_page_count": 4,
+    "printed_numbering": "All four leaves are unnumbered.",
+    "original_material_dates": [
+      "1982-07-11",
+      "1986-03-04"
+    ],
+    "publication_year": null,
+    "edition_reference": "Official four-leaf archive PDF. Page 1 is a later typeset aid to page 2; Paul Vachon is named in PDF metadata, not separately identified on the typeset page. Pages 2 through 4 bear Greene manuscript dates. The title and contents agree with the handout identified in #440; the private queue copy was not byte-compared.",
+    "coverage": {
+      "included": 4,
+      "reference": 0,
+      "excluded": 0,
+      "missing_from_scan": [],
+      "block_counts": {
+        "reference": 10,
+        "score": 2,
+        "prose": 10,
+        "caption": 12,
+        "chart": 8
+      }
+    }
+  },
+  "pages": [
+    {
+      "id": "p001",
+      "pdf_page": 1,
+      "printed_page": null,
+      "status": "included",
+      "chapter_ids": [
+        "translation"
+      ],
+      "source_role": "editorial-aid",
+      "summary": "A clean reading aid for the 1982 manuscript presents chord-tone choices, beat placement and the first two-string assignment in a typeset layout. It documents the same teaching as the following leaf, not another example set.",
+      "blocks": [
+        {
+          "id": "p001.b01",
+          "kind": "reference",
+          "chapter_id": "translation",
+          "source_locator": "Physical p. 1 (unnumbered), Title and byline",
+          "summary": "Typed reading aid identifies the July 11, 1982 lesson for solo playing and accompaniment. It parallels the manuscript on leaf 2 and is not a second Greene lesson.",
+          "editorial_counterparts": [
+            "p002.b01"
+          ]
+        },
+        {
+          "id": "p001.b02",
+          "kind": "reference",
+          "chapter_id": "translation",
+          "source_locator": "Physical p. 1 (unnumbered), Four observations and dominant aside",
+          "summary": "Makes the handwritten distinction between chord tones and approach tones easier to read, including beat placement and the separate qualification for some dominant sounds.",
+          "editorial_counterparts": [
+            "p002.b02",
+            "p002.b03",
+            "p002.b04",
+            "p002.b05",
+            "p002.b06",
+            "p002.b07"
+          ]
+        },
+        {
+          "id": "p001.b03",
+          "kind": "score",
+          "chapter_id": "translation",
+          "source_locator": "Physical p. 1 (unnumbered), Staff below observation 4",
+          "summary": "Displays the chord-tone bass example in the typed layout; its notes are not encoded in this sidecar.",
+          "editorial_counterparts": [
+            "p002.b08"
+          ]
+        },
+        {
+          "id": "p001.b04",
+          "kind": "reference",
+          "chapter_id": "translation",
+          "source_locator": "Physical p. 1 (unnumbered), Assignment, follow-up paragraphs and closing advice",
+          "summary": "Makes the simple-tune, two-string practice, visualization, sparse chord placement and chord release directions readable. Treat the typed rendering as an aid, not independent corroboration.",
+          "editorial_counterparts": [
+            "p002.b09",
+            "p002.b10",
+            "p002.b11",
+            "p002.b12",
+            "p002.b13",
+            "p002.b14",
+            "p002.b15"
+          ]
+        }
+      ],
+      "derived_from": [
+        "p001.b01",
+        "p001.b02",
+        "p001.b03",
+        "p001.b04"
+      ]
+    },
+    {
+      "id": "p002",
+      "pdf_page": 2,
+      "printed_page": null,
+      "status": "included",
+      "chapter_ids": [
+        "bass-foundations"
+      ],
+      "source_role": "greene-manuscript",
+      "summary": "Greene gives an initial way into the style: keep time and find chord tones on the lowest strings. Add chords only after the bass flows, keeping them sparse enough to hear the walking line. The staff example, handwriting and bottom-edge caveat are separate source blocks.",
+      "blocks": [
+        {
+          "id": "p002.b01",
+          "kind": "reference",
+          "chapter_id": "bass-foundations",
+          "source_locator": "Physical p. 2 (unnumbered), Handwritten heading and 7-11-82 inscription",
+          "summary": "Greene dates the lesson July 11, 1982 and frames the technique as simultaneous bass and comping for both solo and accompanying situations."
+        },
+        {
+          "id": "p002.b02",
+          "kind": "prose",
+          "chapter_id": "bass-foundations",
+          "source_locator": "Physical p. 2 (unnumbered), Main Facts or Observations, point 1",
+          "summary": "A bass line can draw from two different sources: pitches from the current chord and pitches that approach a destination."
+        },
+        {
+          "id": "p002.b03",
+          "kind": "prose",
+          "chapter_id": "bass-foundations",
+          "source_locator": "Physical p. 2 (unnumbered), Main Facts or Observations, point 2",
+          "summary": "Chord tones normally ground beats one and three in common time, especially the first beat. Beat one also gets the chord tone in the triple-meter guideline."
+        },
+        {
+          "id": "p002.b04",
+          "kind": "prose",
+          "chapter_id": "bass-foundations",
+          "source_locator": "Physical p. 2 (unnumbered), Main Facts or Observations, point 3 lead-in",
+          "summary": "Choose stable bass pitches with the particular harmony in mind rather than treating all chord types alike."
+        },
+        {
+          "id": "p002.b05",
+          "kind": "reference",
+          "chapter_id": "bass-foundations",
+          "source_locator": "Physical p. 2 (unnumbered), Point 3, six chord-family lines",
+          "summary": "Distinguishes major, minor seventh, minor sixth, dominant seventh, diminished seventh and augmented settings. The augmented entry explicitly draws on a whole-tone collection."
+        },
+        {
+          "id": "p002.b06",
+          "kind": "caption",
+          "chapter_id": "bass-foundations",
+          "source_locator": "Physical p. 2 (unnumbered), Point 3, left-side note on dominants",
+          "summary": "Some dominant sounds need changes to the usual bass-tone choices. Hear the particular chord rather than applying the basic list mechanically."
+        },
+        {
+          "id": "p002.b07",
+          "kind": "prose",
+          "chapter_id": "bass-foundations",
+          "source_locator": "Physical p. 2 (unnumbered), Main Facts or Observations, point 4",
+          "summary": "Begin by making an entire bass line from chord tones; chromatic approaches are not required to start walking."
+        },
+        {
+          "id": "p002.b08",
+          "kind": "score",
+          "chapter_id": "bass-foundations",
+          "source_locator": "Physical p. 2 (unnumbered), Short staff after point 4",
+          "summary": "A notated bass line models the initial approach over several chord changes."
+        },
+        {
+          "id": "p002.b09",
+          "kind": "prose",
+          "chapter_id": "bass-foundations",
+          "source_locator": "Physical p. 2 (unnumbered), Assignment 1, opening paragraph",
+          "summary": "Use a familiar tune and the lowest two strings for bass. Practice the bass by itself before adding chord forms, vary each chorus and favor a good pulse over a fixed pitch order. The instruction not to write it out belongs to this exercise."
+        },
+        {
+          "id": "p002.b10",
+          "kind": "prose",
+          "chapter_id": "bass-foundations",
+          "source_locator": "Physical p. 2 (unnumbered), Assignment 1, paragraph on losing your place",
+          "summary": "Losing your place can indicate that the changes or their shapes are not yet available from memory. Aim to carry the exercise without a sheet."
+        },
+        {
+          "id": "p002.b11",
+          "kind": "prose",
+          "chapter_id": "bass-foundations",
+          "source_locator": "Physical p. 2 (unnumbered), Assignment 1, paragraph on away-from-guitar practice",
+          "summary": "Rehearse possible bass routes away from the instrument. Greene gives fretboard visualization priority in this initial chord-tone drill."
+        },
+        {
+          "id": "p002.b12",
+          "kind": "prose",
+          "chapter_id": "bass-foundations",
+          "source_locator": "Physical p. 2 (unnumbered), Assignment 1, paragraph on chord density",
+          "summary": "Use uncomplicated chords only occasionally, letting the bass retain its own motion. Add syncopation if useful rather than placing a chord on every bass beat in this drill."
+        },
+        {
+          "id": "p002.b13",
+          "kind": "prose",
+          "chapter_id": "bass-foundations",
+          "source_locator": "Physical p. 2 (unnumbered), Assignment 1, paragraph on chord release",
+          "summary": "A short chord release is common here, but sustain a chord if the fingering allows and the musical result calls for it."
+        },
+        {
+          "id": "p002.b14",
+          "kind": "prose",
+          "chapter_id": "bass-foundations",
+          "source_locator": "Physical p. 2 (unnumbered), Assignment 1, closing paragraph",
+          "summary": "The first step takes time and is meant to be repeatable rather than dependent on a lucky performance."
+        },
+        {
+          "id": "p002.b15",
+          "kind": "caption",
+          "chapter_id": "bass-foundations",
+          "source_locator": "Physical p. 2 (unnumbered), Partly clipped final line, clarified by typed aid",
+          "summary": "The companion page advises beginning with simple tunes. The clip at the foot of the manuscript makes parts of the last line harder to read.",
+          "clarified_by": [
+            "p001.b04"
+          ]
+        },
+        {
+          "id": "p002.b16",
+          "kind": "reference",
+          "chapter_id": "bass-foundations",
+          "source_locator": "Physical p. 2 (unnumbered), Rotated handwritten left margin, omitted by typesetting",
+          "summary": "Greene jots ideas to himself for possible later coverage, including ghosts, pedals, freer scale material, melodic patterns and rhythm. This is a planning note, not an assignment; some modifiers are hard to read."
+        }
+      ],
+      "derived_from": [
+        "p002.b01",
+        "p002.b02",
+        "p002.b03",
+        "p002.b04",
+        "p002.b05",
+        "p002.b06",
+        "p002.b07",
+        "p002.b08",
+        "p002.b09",
+        "p002.b10",
+        "p002.b11",
+        "p002.b12",
+        "p002.b13",
+        "p002.b14",
+        "p002.b15",
+        "p002.b16"
+      ]
+    },
+    {
+      "id": "p003",
+      "pdf_page": 3,
+      "printed_page": null,
+      "status": "included",
+      "chapter_ids": [
+        "cadence-worksheet"
+      ],
+      "source_role": "greene-manuscript",
+      "summary": "Greene moves from general walking-bass practice to grouped dominant-to-tonic forms. The oppositely ordered resolution groups, pickup annotation, key-cycle cues and unfilled practice spaces make this a worksheet, not a single continuous chord chart.",
+      "blocks": [
+        {
+          "id": "p003.b01",
+          "kind": "reference",
+          "chapter_id": "cadence-worksheet",
+          "source_locator": "Physical p. 3 (unnumbered), Handwritten heading and dated signature",
+          "summary": "Greene marks this March 4, 1986 worksheet for low-end accompaniment and walking-bass uses of the dominant-to-tonic cadence."
+        },
+        {
+          "id": "p003.b02",
+          "kind": "chart",
+          "chapter_id": "cadence-worksheet",
+          "source_locator": "Physical p. 3 (unnumbered), Top two rows, tonic and dominant form groups",
+          "summary": "Places example tonic and dominant grips in separate groups and leaves spaces for the student to fill in."
+        },
+        {
+          "id": "p003.b03",
+          "kind": "chart",
+          "chapter_id": "cadence-worksheet",
+          "source_locator": "Physical p. 3 (unnumbered), Numbered group 1",
+          "summary": "Sets out descending resolutions in ascending order so a player can compare the same direction starting at different pitches."
+        },
+        {
+          "id": "p003.b04",
+          "kind": "caption",
+          "chapter_id": "cadence-worksheet",
+          "source_locator": "Physical p. 3 (unnumbered), Group 1 right-margin note",
+          "summary": "Assigns transposition through the cycle of fifths. Some writing crosses the empty grids; the individual key sequence is not encoded."
+        },
+        {
+          "id": "p003.b05",
+          "kind": "chart",
+          "chapter_id": "cadence-worksheet",
+          "source_locator": "Physical p. 3 (unnumbered), Numbered group 2",
+          "summary": "Pairs ascending resolutions with declining order, addressing the other direction of arrival."
+        },
+        {
+          "id": "p003.b06",
+          "kind": "caption",
+          "chapter_id": "cadence-worksheet",
+          "source_locator": "Physical p. 3 (unnumbered), Group 2 right-margin note",
+          "summary": "Assigns another key cycle, by fourths. Exact overlapping key-list markings are left out."
+        },
+        {
+          "id": "p003.b07",
+          "kind": "caption",
+          "chapter_id": "cadence-worksheet",
+          "source_locator": "Physical p. 3 (unnumbered), Left margin alongside groups 1 and 2",
+          "summary": "Hear the marked dominant entries starting on a weak beat as pickups rather than as downbeat starts."
+        },
+        {
+          "id": "p003.b08",
+          "kind": "chart",
+          "chapter_id": "cadence-worksheet",
+          "source_locator": "Physical p. 3 (unnumbered), Optional extra practice, numbered groups 3 and 4",
+          "summary": "Offers further dominant-to-tonic layouts and leaves more blank spaces for independent work."
+        },
+        {
+          "id": "p003.b09",
+          "kind": "caption",
+          "chapter_id": "cadence-worksheet",
+          "source_locator": "Physical p. 3 (unnumbered), Bracket beside optional groups",
+          "summary": "Prompts cycling the optional material in either direction."
+        },
+        {
+          "id": "p003.b10",
+          "kind": "reference",
+          "chapter_id": "cadence-worksheet",
+          "source_locator": "Physical p. 3 (unnumbered), Blank rows around numbered groups and at foot",
+          "summary": "Unused diagram templates are exercise space, not missing or implied chords."
+        }
+      ],
+      "derived_from": [
+        "p003.b01",
+        "p003.b02",
+        "p003.b03",
+        "p003.b04",
+        "p003.b05",
+        "p003.b06",
+        "p003.b07",
+        "p003.b08",
+        "p003.b09",
+        "p003.b10"
+      ]
+    },
+    {
+      "id": "p004",
+      "pdf_page": 4,
+      "printed_page": null,
+      "status": "included",
+      "chapter_ids": [
+        "approach-worksheet"
+      ],
+      "source_role": "greene-manuscript",
+      "summary": "The second 1986 worksheet adds half-step bass approaches and explicitly folds approaches from above into later groups. Related patterns move through different positions and key cycles, while a question invites the player to distinguish a structural bass note from its approach.",
+      "blocks": [
+        {
+          "id": "p004.b01",
+          "kind": "reference",
+          "chapter_id": "approach-worksheet",
+          "source_locator": "Physical p. 4 (unnumbered), Handwritten heading and dated signature",
+          "summary": "The other March 4, 1986 worksheet explicitly adds semitone bass approach tones to dominant-to-tonic resolutions."
+        },
+        {
+          "id": "p004.b02",
+          "kind": "chart",
+          "chapter_id": "approach-worksheet",
+          "source_locator": "Physical p. 4 (unnumbered), Numbered group 1",
+          "summary": "Moves through descending resolutions in ascending order with marked approach tones on the grids."
+        },
+        {
+          "id": "p004.b03",
+          "kind": "caption",
+          "chapter_id": "approach-worksheet",
+          "source_locator": "Physical p. 4 (unnumbered), Instructions and question below or beside group 1",
+          "summary": "Takes the group through fifths and asks why a chord-tone bass is used in that example."
+        },
+        {
+          "id": "p004.b04",
+          "kind": "chart",
+          "chapter_id": "approach-worksheet",
+          "source_locator": "Physical p. 4 (unnumbered), Numbered group 2",
+          "summary": "Reverses the resolution direction and ordering, setting a complementary practice group."
+        },
+        {
+          "id": "p004.b05",
+          "kind": "caption",
+          "chapter_id": "approach-worksheet",
+          "source_locator": "Physical p. 4 (unnumbered), Instruction below group 2",
+          "summary": "Practices that ascending-resolution group by moving through fourths."
+        },
+        {
+          "id": "p004.b06",
+          "kind": "caption",
+          "chapter_id": "approach-worksheet",
+          "source_locator": "Physical p. 4 (unnumbered), Handwritten transition above group 3",
+          "summary": "Adds some approaches from a semitone above to the subsequent examples."
+        },
+        {
+          "id": "p004.b07",
+          "kind": "chart",
+          "chapter_id": "approach-worksheet",
+          "source_locator": "Physical p. 4 (unnumbered), Numbered group 3",
+          "summary": "Uses a new region and mixes the above-neighbor choice into the cadence material."
+        },
+        {
+          "id": "p004.b08",
+          "kind": "caption",
+          "chapter_id": "approach-worksheet",
+          "source_locator": "Physical p. 4 (unnumbered), Instruction below group 3",
+          "summary": "Takes the third group through fifths. A small local note beside one grid is not needed for the exercise summary."
+        },
+        {
+          "id": "p004.b09",
+          "kind": "chart",
+          "chapter_id": "approach-worksheet",
+          "source_locator": "Physical p. 4 (unnumbered), Numbered group 4",
+          "summary": "Presents another set of the marked approach patterns in a higher fretboard area."
+        },
+        {
+          "id": "p004.b10",
+          "kind": "caption",
+          "chapter_id": "approach-worksheet",
+          "source_locator": "Physical p. 4 (unnumbered), Instruction below group 4",
+          "summary": "Takes the fourth group through fourths."
+        },
+        {
+          "id": "p004.b11",
+          "kind": "reference",
+          "chapter_id": "approach-worksheet",
+          "source_locator": "Physical p. 4 (unnumbered), Blank bottom grids and staff",
+          "summary": "Leaves room for more work; no worked examples appear in the blank templates."
+        },
+        {
+          "id": "p004.b12",
+          "kind": "caption",
+          "chapter_id": "approach-worksheet",
+          "source_locator": "Physical p. 4 (unnumbered), Tiny note beside blank staff at bottom left",
+          "summary": "A short label appears to refer to chord syncopation. It has no corresponding worked example or explicit instruction on this leaf."
+        }
+      ],
+      "derived_from": [
+        "p004.b01",
+        "p004.b02",
+        "p004.b03",
+        "p004.b04",
+        "p004.b05",
+        "p004.b06",
+        "p004.b07",
+        "p004.b08",
+        "p004.b09",
+        "p004.b10",
+        "p004.b11",
+        "p004.b12"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "translation",
+      "title": "Editorial reading aid",
+      "summary": "The typeset first leaf presents the same observations and first assignment visible in the handwritten 1982 lesson, and aids reading the cropped closing line. Do not count it as another author lesson.",
+      "source_role": "editorial-aid",
+      "lesson_date": null,
+      "pdf_range": [
+        1,
+        1
+      ],
+      "printed_range": [
+        null,
+        null
+      ],
+      "derived_from": [
+        "p001"
+      ],
+      "block_evidence_by_page": {
+        "p001": [
+          "p001.b01",
+          "p001.b02",
+          "p001.b03",
+          "p001.b04"
+        ]
+      }
+    },
+    {
+      "id": "bass-foundations",
+      "title": "Walking bass and sparse chord accompaniment",
+      "summary": "Use chord tones to find stable points in the meter. Build a flowing bass route on the two low strings before adding modest, occasional chords. Visualize routes, try familiar simple tunes, and vary the result rather than copying a fixed line.",
+      "source_role": "greene-manuscript",
+      "lesson_date": "1982-07-11",
+      "pdf_range": [
+        2,
+        2
+      ],
+      "printed_range": [
+        null,
+        null
+      ],
+      "derived_from": [
+        "p002"
+      ],
+      "block_evidence_by_page": {
+        "p002": [
+          "p002.b01",
+          "p002.b02",
+          "p002.b03",
+          "p002.b04",
+          "p002.b05",
+          "p002.b06",
+          "p002.b07",
+          "p002.b08",
+          "p002.b09",
+          "p002.b10",
+          "p002.b11",
+          "p002.b12",
+          "p002.b13",
+          "p002.b14",
+          "p002.b15",
+          "p002.b16"
+        ]
+      }
+    },
+    {
+      "id": "cadence-worksheet",
+      "title": "Dominant-to-tonic exercises",
+      "summary": "Compare rising and falling resolutions with low-register forms and take the examples through key cycles. Hear dominant pickups from the weak beat and use the blank cells and optional groups as practice space.",
+      "source_role": "greene-manuscript",
+      "lesson_date": "1986-03-04",
+      "pdf_range": [
+        3,
+        3
+      ],
+      "printed_range": [
+        null,
+        null
+      ],
+      "derived_from": [
+        "p003"
+      ],
+      "block_evidence_by_page": {
+        "p003": [
+          "p003.b01",
+          "p003.b02",
+          "p003.b03",
+          "p003.b04",
+          "p003.b05",
+          "p003.b06",
+          "p003.b07",
+          "p003.b08",
+          "p003.b09",
+          "p003.b10"
+        ]
+      }
+    },
+    {
+      "id": "approach-worksheet",
+      "title": "Dominant-to-tonic exercises with approaches",
+      "summary": "Apply half-step approaches in the bass, compare opposite directions of resolution and try approaching from above as well. Practice groups through fourths or fifths as marked.",
+      "source_role": "greene-manuscript",
+      "lesson_date": "1986-03-04",
+      "pdf_range": [
+        4,
+        4
+      ],
+      "printed_range": [
+        null,
+        null
+      ],
+      "derived_from": [
+        "p004"
+      ],
+      "block_evidence_by_page": {
+        "p004": [
+          "p004.b01",
+          "p004.b02",
+          "p004.b03",
+          "p004.b04",
+          "p004.b05",
+          "p004.b06",
+          "p004.b07",
+          "p004.b08",
+          "p004.b09",
+          "p004.b10",
+          "p004.b11",
+          "p004.b12"
+        ]
+      }
+    }
+  ],
+  "book": {
+    "id": "book:walking-bass-and-chords",
+    "summary": "This is a short lesson set, not a traditional chaptered book. The 1982 source teaches an independent chord-tone bass, placed against the meter and first played without comping; later the player adds occasional chord attacks. Two 1986 worksheets focus on the low-end dominant-to-tonic cadence, alternate directions of resolution and add semitone approaches in the bass. The typed companion is a reading aid, not independent source evidence.",
+    "derived_from": [
+      "bass-foundations",
+      "cadence-worksheet",
+      "approach-worksheet"
+    ],
+    "editorial_reference_sections": [
+      "translation"
+    ]
+  },
+  "master_themes": [
+    {
+      "id": "establish-the-bass-before-comping",
+      "summary": "Separate learning of the bass route from adding accompaniment. Anchor the meter with chord-related pitches and let sparse chords leave room for the line.",
+      "derived_from": [
+        "book:walking-bass-and-chords"
+      ],
+      "evidence_chapter_ids": [
+        "bass-foundations"
+      ],
+      "evidence_block_ids": [
+        "p002.b03",
+        "p002.b07",
+        "p002.b09",
+        "p002.b12",
+        "p002.b13"
+      ],
+      "status": "provisional-single-work"
+    },
+    {
+      "id": "vary-cadences-through-directed-practice",
+      "summary": "Work on the same cadence in contrasting directions and key cycles. A half-step approach changes the route to a structural arrival rather than replacing the idea of a stable bass tone.",
+      "derived_from": [
+        "book:walking-bass-and-chords"
+      ],
+      "evidence_chapter_ids": [
+        "cadence-worksheet",
+        "approach-worksheet"
+      ],
+      "evidence_block_ids": [
+        "p003.b03",
+        "p003.b05",
+        "p003.b07",
+        "p004.b02",
+        "p004.b03",
+        "p004.b06",
+        "p004.b09"
+      ],
+      "status": "provisional-single-work"
+    }
+  ]
+}
