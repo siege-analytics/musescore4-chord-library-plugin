@@ -9,9 +9,10 @@
     "publication_year": 1939,
     "pdf_page_count": 42,
     "printed_numbering": "instructional pages 2–40 use matching printed and PDF locators",
-    "edition_reference": "matching 42-page method scan used by corpus run 2026-05-28T15-05-20-van-eps-1939-method",
+    "edition_reference": "42-page Epiphone scan with matching folios, opened from the Internet Archive item TheGeorgeVanEpsMethodForGuitar.documents; same pagination as the run used by this corpus.",
     "instrument_scope": "6-string",
-    "coverage": "Prose and selected introductory charts/notation blocks. Engraved note sequences and fingerings are not transcribed. Pages 1 and 41–42 are excluded from instruction."
+    "coverage": "Instructional prose is indexed by paragraph or shared exercise explanation, with selected illustrations, captions, charts and notation as context. The cover and ads are excluded from instruction. The December 2026 correction is a targeted scan-based review, not independent verification of every block.",
+    "publication_year_basis": "1939 is the cataloged attribution used by this corpus; the scanned cover identifies Epiphone Inc., New York, but does not print a year."
   },
   "pages": [
     {
@@ -38,7 +39,7 @@
           "id": "p002.b02",
           "source_locator": "Foreword, second paragraph",
           "kind": "prose",
-          "summary": "A printed example is a starting point for transposition: treat the tonic as the same solfège role in every key, and use a steady slow pulse even when barlines are absent."
+          "summary": "The examples are compressed to invite independent thought. Transpose the printed examples using a movable tonic, and play studies without barlines at a slow, even tempo. The foreword mentions future volumes but does not identify them."
         },
         {
           "id": "p002.b03",
@@ -93,21 +94,14 @@
         },
         {
           "id": "p004.b02",
-          "source_locator": "The Left Hand, second paragraph, around Fig. 3",
+          "source_locator": "The Left Hand, second paragraph, wrapping around Fig. 3 and continuing below it",
           "kind": "prose",
-          "summary": "Land with arched fingertips immediately behind the frets and keep unused fingers poised nearby rather than wrapping the hand around the neck."
-        },
-        {
-          "id": "p004.b03",
-          "source_locator": "The Left Hand, final paragraph",
-          "kind": "prose",
-          "summary": "Van Eps links proximity to accurate landings and advises keeping the wrist comparatively straight apart from long reaches. Do not infer posture from the sound."
+          "summary": "Keep the thumb behind the neck and arch the fingertips so they approach just behind the frets. Keep unused fingers near the fingerboard to aid accuracy; Van Eps generally favors a straight wrist but makes an exception for unusually long reaches. This describes the source, not a diagnosis or a practice prescription from Ellington."
         }
       ],
       "derived_from": [
         "p004.b01",
-        "p004.b02",
-        "p004.b03"
+        "p004.b02"
       ]
     },
     {
@@ -159,7 +153,7 @@
           "id": "p006.b02",
           "source_locator": "String chart and legend",
           "kind": "chart",
-          "summary": "The chart assigns symbols to groups of strings, including nonadjacent groups. Use the printed chart for an exact symbol lookup, not prose OCR."
+          "summary": "The six-string chart marks four adjacent three-string groups and includes broken groups that skip strings. This is a map of which strings are used together, not a set of chord shapes."
         }
       ],
       "derived_from": [
@@ -208,12 +202,24 @@
       "blocks": [
         {
           "id": "p008.b01",
-          "source_locator": "Exercise 1, opening explanation and key-range list",
+          "source_locator": "Exercise 1, opening paragraph above the key-range list",
           "kind": "prose",
-          "summary": "Harmonize a major scale with triads in six distinct fingerings. The routes vary in string-set crossings and neck span, although the written notes stay constant. Study them separately, with slow equal durations, then use their respective ranges to cover the keys.",
+          "summary": "Harmonize a major scale with triads in six distinct fingerings. The routes vary in string-set crossings and neck span, although the written notes stay constant. Study them separately with slow, equal durations.",
           "exercise_numbers": [
             1
           ]
+        },
+        {
+          "id": "p008.b04",
+          "source_locator": "Exercise 1, six-item key-range list",
+          "kind": "list",
+          "summary": "Each form has a stated transposition range. Across the six ranges the study can be played in all keys; no single form covers the entire set."
+        },
+        {
+          "id": "p008.b03",
+          "source_locator": "Exercise 1, sentence below the key-range list",
+          "kind": "prose",
+          "summary": "Learn all six forms because the instructions for later exercises refer back to them."
         },
         {
           "id": "p008.b02",
@@ -227,6 +233,8 @@
       ],
       "derived_from": [
         "p008.b01",
+        "p008.b04",
+        "p008.b03",
         "p008.b02"
       ]
     },
@@ -241,7 +249,7 @@
           "id": "p009.b01",
           "source_locator": "Exercise 1, forms 4–6",
           "kind": "notation",
-          "summary": "The remaining forms complete the comparison; the last two make the same musical idea more compact on the fingerboard.",
+          "summary": "The continuation prints forms 4 through 6. Form 6 visibly uses all four adjacent three-string sets, including the fourth set; individual forms can cross between sets.",
           "exercise_numbers": [
             1
           ]
@@ -250,7 +258,7 @@
           "id": "p009.b02",
           "source_locator": "Exercise 2, explanation before the staff",
           "kind": "prose",
-          "summary": "Isolate arpeggio picking on open strings to develop steady rhythm and even attacks. A small pulse separates adjacent notes; in the prescribed downstroke, the next higher string acts as a stop.",
+          "summary": "Start on open strings so the picking hand can work alone. Use a small, evenly timed pulse to separate attacks without breaking the sweep. The downstroke uses the next higher string as a stop; the returning upstroke does not.",
           "exercise_numbers": [
             2
           ]
@@ -424,9 +432,9 @@
       "blocks": [
         {
           "id": "p014.b01",
-          "source_locator": "Exercise 13, following forms from Exercise 12",
+          "source_locator": "Exercise 13, opening paragraph above Forms 1 and 2",
           "kind": "prose",
-          "summary": "The two forms train different challenges: the weaker third and fourth fingers, then work in a higher register.",
+          "summary": "The two forms train different challenges: the third and fourth fingers, then work in a higher register.",
           "exercise_numbers": [
             13
           ]
@@ -467,7 +475,7 @@
           "id": "p015.b01",
           "source_locator": "Exercise 16, explanation",
           "kind": "prose",
-          "summary": "In two forms, one finger changes shape to add a note while still holding another. Train the addition in time and practice the third form separately even though it does not use the same motion.",
+          "summary": "In the first form the second finger flattens to add a note while holding another. The third finger performs the analogous move in the second form; the third form achieves the study without flattening. Van Eps asks for a deliberate rhythmic addition and slow practice.",
           "exercise_numbers": [
             16
           ]
@@ -539,7 +547,7 @@
           "id": "p017.b01",
           "source_locator": "Exercise 21, explanation",
           "kind": "prose",
-          "summary": "Apply the tonic-supported major-scale study in a lower register; its range constrains transposition.",
+          "summary": "Practice the lower version of the tonic-supported major-scale study up to C.",
           "exercise_numbers": [
             21
           ]
@@ -640,12 +648,18 @@
       "blocks": [
         {
           "id": "p020.b01",
-          "source_locator": "Exercise 28, explanation and Form 1 caption",
+          "source_locator": "Exercise 28, opening paragraph",
           "kind": "prose",
-          "summary": "Use three lower-register versions. The first is labeled melodic minor up and harmonic minor down; establish the unfamiliar fingering before adding the arpeggiated variant.",
+          "summary": "Use three lower-register versions. Establish the unfamiliar fingerings carefully, then try arpeggio picking and transpose to all keys.",
           "exercise_numbers": [
             28
           ]
+        },
+        {
+          "id": "p020.b03",
+          "source_locator": "Exercise 28, Form 1 parenthetical label",
+          "kind": "caption",
+          "summary": "The ascending line is labeled melodic minor and the descending line harmonic minor."
         },
         {
           "id": "p020.b02",
@@ -659,6 +673,7 @@
       ],
       "derived_from": [
         "p020.b01",
+        "p020.b03",
         "p020.b02"
       ]
     },
@@ -736,7 +751,7 @@
           "id": "p024.b01",
           "source_locator": "Exercises 33–34, joint explanation",
           "kind": "prose",
-          "summary": "Explore a seventh arpeggio across the fingerboard. At register limits, omit a boundary measure instead of forcing the full printed span into an unsuitable key.",
+          "summary": "Exercises 33 and 34 use a seventh arpeggio spanning the neck. Exercise 33 gives one form and refers to the four forms in Exercise 34 for fingering. When transposition runs out of range, omit the first measure on the low end or the fifth on the high end.",
           "exercise_numbers": [
             33,
             34
@@ -746,7 +761,7 @@
           "id": "p024.b02",
           "source_locator": "Exercise 35, explanation",
           "kind": "prose",
-          "summary": "Use the shorter triad-based seventh arpeggio to introduce the exercise's specific pattern of upstrokes. Audio alone cannot prove pick direction.",
+          "summary": "Practice the short seventh arpeggio as triads, using upstrokes for the second and fourth triads in each measure. Transpose downward by semitones. The score supplies pick marks; an attack alone does not establish pick direction.",
           "exercise_numbers": [
             35
           ]
@@ -912,7 +927,7 @@
           "id": "p028.b01",
           "source_locator": "Exercise 48, explanation",
           "kind": "prose",
-          "summary": "Build accurate, nonsliding shifts between the printed diminished shapes. Keep the finger reserved for the next form poised instead of resting on its string.",
+          "summary": "Use the repeated diminished shape to practice accurate, nonsliding shifts. Keep the first finger poised above string four instead of resting on it.",
           "exercise_numbers": [
             48
           ]
@@ -930,7 +945,7 @@
           "id": "p028.b03",
           "source_locator": "Exercise 50, explanation",
           "kind": "prose",
-          "summary": "Alternate the two fingerings to connect successive triads without allowing an audible fourth pitch. Learn the changes with downstrokes before adding the stated alternate pattern.",
+          "summary": "Alternate fingers one and four like a rocker, leaving the first down until the fourth lands but never letting four notes sound together. Start with downstrokes; later put upstrokes on the second and fourth triads.",
           "exercise_numbers": [
             50
           ]
@@ -1041,18 +1056,25 @@
         },
         {
           "id": "p031.b03",
-          "source_locator": "Exercise 58, explanation and continuation note",
+          "source_locator": "Exercise 58, opening paragraph",
           "kind": "prose",
-          "summary": "Introduce an open diminished disposition by selectively muting the skipped string while sounding the intended pitches. A muted string is prescribed here, not a generic error.",
+          "summary": "The first open diminished study uses fretting-hand contact to suppress a skipped string. Practice slowly.",
           "exercise_numbers": [
             58
           ]
+        },
+        {
+          "id": "p031.b04",
+          "source_locator": "Exercise 58, bottom footnote",
+          "kind": "caption",
+          "summary": "The pick still crosses the skipped string. The fretting-hand finger keeps it from sounding clearly; this is not the same as avoiding it with the pick."
         }
       ],
       "derived_from": [
         "p031.b01",
         "p031.b02",
-        "p031.b03"
+        "p031.b03",
+        "p031.b04"
       ]
     },
     {
@@ -1371,7 +1393,7 @@
           "id": "p039.b03",
           "source_locator": "Exercise 82, explanation",
           "kind": "prose",
-          "summary": "Give moving upper voices independent control over sustained lower tones, then reverse the roles so the bass moves under held upper harmony. Retain a smooth pulse.",
+          "summary": "The first measure moves both upper voices in quarter notes while two lower voices sustain in whole notes. The second keeps an upper triad under the fourth finger while the lowest voice moves. Practice slowly, in every workable key, without losing the pulse.",
           "exercise_numbers": [
             82
           ]
@@ -1407,7 +1429,7 @@
           "id": "p040.b02",
           "source_locator": "Etude Study, second paragraph",
           "kind": "prose",
-          "summary": "Compose small studies from a limited set of earlier exercises. Change rhythm and combine fragments while retaining the fingering constraint; start with a simple problem you can resolve."
+          "summary": "Write a small study weekly using a handful of earlier exercises. Recombine fragments and vary note lengths without changing the fingering. Begin simply enough to finish the musical thought."
         },
         {
           "id": "p040.b03",
@@ -1477,19 +1499,33 @@
     },
     {
       "id": "with-minor-chords",
-      "title": "With Minor Chords and later studies",
-      "summary": "The later exercises extend the scale framework to minor, diminished and augmented material. Broken string sets, staggered voice durations and moving inner parts make independent sustain audible as a musical goal.",
+      "title": "With Minor Chords",
+      "summary": "Compare several minor-scale harmonizations, then keep the tonic triad under a moving scale line.",
       "derived_from": [
         "p018",
         "p019",
         "p020",
         "p021",
         "p022",
-        "p023",
+        "p023"
+      ]
+    },
+    {
+      "id": "with-seventh-chords",
+      "title": "With Seventh Chords",
+      "summary": "Use seventh arpeggios in triads, allow range-dependent omissions, and use contrary motion and broken string sets to explore independent voices.",
+      "derived_from": [
         "p024",
         "p025",
         "p026",
-        "p027",
+        "p027"
+      ]
+    },
+    {
+      "id": "with-diminished-chords",
+      "title": "With Diminished Chords and later studies",
+      "summary": "Develop clean diminished shifts before exploring open dispositions, independent voices, contrary motion, whole-tone melody and picking across the strings. Later exercises include material beyond diminished harmony.",
+      "derived_from": [
         "p028",
         "p029",
         "p030",
@@ -1520,6 +1556,8 @@
       "general-instructions",
       "with-major-chords",
       "with-minor-chords",
+      "with-seventh-chords",
+      "with-diminished-chords",
       "etude-study"
     ]
   },
@@ -1551,11 +1589,12 @@
         "claim": "A moving line must not cut off prescribed sustaining voices. Which part moves depends on the exercise, so the same clipped note can matter differently under different tasks.",
         "derived_from": [
           "with-major-chords",
-          "with-minor-chords"
+          "with-diminished-chords"
         ],
         "evidence_blocks": [
           "p014.b02",
           "p016.b01",
+          "p028.b03",
           "p032.b02",
           "p039.b03"
         ],
