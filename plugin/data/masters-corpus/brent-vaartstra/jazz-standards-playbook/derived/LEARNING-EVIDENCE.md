@@ -7,9 +7,9 @@ These are original notes and auditable references, not a transcription. Scores a
 ## What this changes
 
 - Adds one record for every one of the 193 pages, with included, reference, or excluded status and a visible-number decision.
-- Moves the old generic chapter boundaries onto 12 readable ranges, and gives 76 explicit sections under them.
+- Replaces the archived corpus's 12 generic chapter ranges with 13 chapter objects and 76 explicit sections. The count differs because the old front matter is split into two chapters (reader orientation pp. 6-10 and the LIST guide pp. 11-19) and the old "Wrapping Things Up" range (188-193) is trimmed to p. 188, with promotional and legal back matter marked excluded.
 - Resolves the two #634 gap leads: PDF p. 39 is the closing guide-tone guidance for **Autumn Leaves**, and PDF p. 52 is the closing practice guidance for **Blue Bossa**.
-- Adds 446 localized blocks, including separate paragraph notes for the reader guidance, the pro guide, and selected improvisation/concluding lessons. Other prose and related callouts are covered as clearly labeled page-level groups.
+- Adds 712 localized blocks. Every prose paragraph on the instructional pages has its own original summary; recording and color-key entries are typed `reference`, and score/diagram material is typed `notation` or `chart` and described without transcribing notes.
 - Rolls pages up through sections, chapters, book and four provisional author themes, each with `derived_from`/evidence links.
 - Preserves all existing corpus outputs. No rules, registry, systems, evaluator or coaching behavior changes.
 
