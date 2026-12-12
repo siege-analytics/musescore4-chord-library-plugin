@@ -1,0 +1,1415 @@
+{
+  "schema_version": 1,
+  "status": "editorial-only",
+  "master_id": "ted-greene",
+  "audited_registry_commit": "46d0e7604dff64e0dcbbce834ba9b1c5bee5c61d",
+  "audited_legacy_paths": [
+    "plugin/data/masters.json",
+    "pipelines/master-distillation/stages/master-profiles-export.json",
+    "pipelines/master-distillation/stages/master-roster-export.json",
+    "docs/research/masters/ted-greene.md"
+  ],
+  "source_works": [
+    {
+      "work_id": "chord-chemistry",
+      "book_id": "greene-chord-chemistry-book",
+      "review_url": "https://github.com/siege-analytics/musescore4-chord-library-plugin/pull/638",
+      "review_commit": "a6a460e878f0ac20bbac4be7bcf61c37e1445ea9",
+      "pages": 110,
+      "block_count": 525,
+      "snapshot_status": "open-unmerged-at-review"
+    },
+    {
+      "work_id": "modern-chord-progressions",
+      "book_id": "book:modern-chord-progressions",
+      "review_url": "https://github.com/siege-analytics/musescore4-chord-library-plugin/pull/639",
+      "review_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+      "pages": 106,
+      "block_count": 450,
+      "snapshot_status": "open-unmerged-at-review"
+    },
+    {
+      "work_id": "single-note-soloing-vol-1",
+      "book_id": "book:single-note-soloing-vol-1",
+      "review_url": "https://github.com/siege-analytics/musescore4-chord-library-plugin/pull/641",
+      "review_commit": "9f05bac927cca9db628cb0b2f2d59c2d5bac088f",
+      "pages": 137,
+      "block_count": 765,
+      "snapshot_status": "open-unmerged-at-review"
+    }
+  ],
+  "external_sources": {
+    "bio": "https://tedgreene.com/personal/biography.asp",
+    "dates": "https://tedgreene.com/personal/discopubs.asp",
+    "independent-bio": "https://www.vintageguitar.com/40073/fretprints-ted-greene/",
+    "death-year": "https://www.tedgreene.com/news/news_archive2013.asp",
+    "cc-publisher": "https://www.alfred.com/products/ted-greene-chord-chemistry-00-el02778",
+    "mc-first-edition": "http://tedgreenebookeditions.com/ModenChordProgressionsV1/FirstEdition/index.html",
+    "mc-first-title-page": "http://tedgreenebookeditions.com/ModenChordProgressionsV1/FirstEdition/ed1modernchordprogressionstitlelarge.jpg",
+    "mc-alfred-edition": "https://books.google.com/books/about/Modern_Chord_Progressions.html?id=ftQKFtLMZ3YC",
+    "mc-publisher": "https://www.alfred.com/products/ted-greene-modern-chord-progressions-00-el02779",
+    "sn-publisher": "https://www.alfred.com/products/ted-greene-jazz-guitar-single-note-soloing-volume-1-00-el02780",
+    "archive-terms": "https://tedgreene.com/site/disclaimers.asp",
+    "hober-intro": "https://www.tedgreene.com/images/lessons/v_system/01_WhoIsJamesHober.pdf",
+    "hober-v-system": "https://www.tedgreene.com/images/lessons/v_system/02_V-System_Introduction.pdf",
+    "hober-43": "https://www.tedgreene.com/images/lessons/v_system/14_The_43_Four-Note_Qualities.pdf",
+    "hober-tour": "https://www.tedgreene.com/images/lessons/v_system/24_The_Fixed_Soprano_Tour.pdf",
+    "ii7-handout": "https://www.tedgreene.com/images/lessons/harmony/ii7-V7-I_TedGreene_1974-11-28_and_29.pdf",
+    "walking-handout": "https://tedgreene.com/images/lessons/comping/WalkingBassAndWalkingChordsGuitarStyles_1982-1986.pdf"
+  },
+  "claim_audit": [
+    {
+      "id": "voice-leading-inner-motion",
+      "status": "narrow",
+      "editorial_replacement": "Hear each sounding voice and trace its line through the change. Inner motion is one option; the upper pitches can stay fixed while lower voices move. In the chord-melody method, keep the tune clearly above the accompaniment.",
+      "evidence": [
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s13",
+          "page_id": "p069",
+          "printed_page": 68,
+          "block_id": "p069.b01"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s13",
+          "page_id": "p070",
+          "printed_page": 69,
+          "block_id": "p070.b02"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s13",
+          "page_id": "p074",
+          "printed_page": 73,
+          "block_id": "p074.b03"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s14",
+          "page_id": "p076",
+          "printed_page": 75,
+          "block_id": "p076.b07"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "stepwise",
+          "page_id": "p025",
+          "printed_page": 24,
+          "block_id": "p025.b02"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "stepwise",
+          "page_id": "p025",
+          "printed_page": 24,
+          "block_id": "p025.b04"
+        }
+      ],
+      "other_source_ids": []
+    },
+    {
+      "id": "sequential-articulation",
+      "status": "contradicted-as-default",
+      "editorial_replacement": "Greene teaches simultaneous fingerstyle as a starting point and allows a thumb strum for some six-note grips. Some diagrams prescribe later attacks, sustaining, stopping or reattacking specific notes. Plucking-hand assignments do not by themselves prescribe attack order, and these lessons do not equate delayed attacks with harp harmonics.",
+      "evidence": [
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s3",
+          "page_id": "p008",
+          "printed_page": 7,
+          "block_id": "p008.b01"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s3",
+          "page_id": "p008",
+          "printed_page": 7,
+          "block_id": "p008.b03"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "diagrams",
+          "page_id": "p006",
+          "printed_page": 5,
+          "block_id": "p006.b07"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "diagrams",
+          "page_id": "p006",
+          "printed_page": 5,
+          "block_id": "p006.b09"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "diagrams",
+          "page_id": "p007",
+          "printed_page": 6,
+          "block_id": "p007.b05"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "diagrams",
+          "page_id": "p008",
+          "printed_page": 7,
+          "block_id": "p008.b01"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "diagrams",
+          "page_id": "p009",
+          "printed_page": 8,
+          "block_id": "p009.b04"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "diagrams",
+          "page_id": "p009",
+          "printed_page": 8,
+          "block_id": "p009.b06"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "diagrams",
+          "page_id": "p009",
+          "printed_page": 8,
+          "block_id": "p009.b16"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "diagrams",
+          "page_id": "p010",
+          "printed_page": 9,
+          "block_id": "p010.b04"
+        }
+      ],
+      "other_source_ids": []
+    },
+    {
+      "id": "homonym-and-synonym-naming-foundation",
+      "status": "correct-definition",
+      "editorial_replacement": "Greene's homonyms and synonyms describe different labels for shared pitches, with context determining the useful name. A different shape or an extension used in the same harmonic role is a separate substitution concept, not the Chord Chemistry definition of synonym. Learn useful names, not every conceivable label.",
+      "evidence": [
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s7",
+          "page_id": "p017",
+          "printed_page": 16,
+          "block_id": "p017.b01"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s7",
+          "page_id": "p017",
+          "printed_page": 16,
+          "block_id": "p017.b02"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "homonyms",
+          "page_id": "p013",
+          "printed_page": 12,
+          "block_id": "p013.b06"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "homonyms",
+          "page_id": "p013",
+          "printed_page": 12,
+          "block_id": "p013.b08"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "homonyms",
+          "page_id": "p013",
+          "printed_page": 12,
+          "block_id": "p013.b09"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "homonyms",
+          "page_id": "p013",
+          "printed_page": 12,
+          "block_id": "p013.b10"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "homonyms",
+          "page_id": "p013",
+          "printed_page": 12,
+          "block_id": "p013.b11"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "homonyms",
+          "page_id": "p013",
+          "printed_page": 12,
+          "block_id": "p013.b13"
+        }
+      ],
+      "other_source_ids": []
+    },
+    {
+      "id": "formula-over-pattern-reasoning",
+      "status": "contradicted-as-universal",
+      "editorial_replacement": "Use root-relative degree formulas to understand chord content and Roman numerals to track function. Memorize useful shapes and examples as well. The specific same-string exercise cycles three triad or four four-note forms; Greene finds it less suitable for five- and six-note chords.",
+      "evidence": [
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s5",
+          "page_id": "p010",
+          "printed_page": 9,
+          "block_id": "p010.b01"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s5",
+          "page_id": "p010",
+          "printed_page": 9,
+          "block_id": "p010.b05"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s5",
+          "page_id": "p011",
+          "printed_page": 10,
+          "block_id": "p011.b02"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s5",
+          "page_id": "p011",
+          "printed_page": 10,
+          "block_id": "p011.b03"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s5",
+          "page_id": "p011",
+          "printed_page": 10,
+          "block_id": "p011.b04"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s7",
+          "page_id": "p014",
+          "printed_page": 13,
+          "block_id": "p014.b05"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "intro",
+          "page_id": "p005",
+          "printed_page": 4,
+          "block_id": "p005.b04"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "memorize",
+          "page_id": "p011",
+          "printed_page": 10,
+          "block_id": "p011.b03"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "memorize",
+          "page_id": "p011",
+          "printed_page": 10,
+          "block_id": "p011.b06"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "i-iii",
+          "page_id": "p018",
+          "printed_page": 17,
+          "block_id": "p018.b04"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "fundamentals",
+          "page_id": "p008",
+          "printed_page": 5,
+          "block_id": "p008.b04"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "major",
+          "page_id": "p013",
+          "printed_page": 10,
+          "block_id": "p013.b02"
+        }
+      ],
+      "other_source_ids": []
+    },
+    {
+      "id": "ear-veto-over-theory",
+      "status": "narrow",
+      "editorial_replacement": "Use the ear to check written guidelines against context; register, chord top, note duration and playability can change a decision. Chord Chemistry proposes identifying a heard chord by broad family where possible as an ear-training exercise, not a mandatory first step for every voicing.",
+      "evidence": [
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s9",
+          "page_id": "p056",
+          "printed_page": 55,
+          "block_id": "p056.b10"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s11",
+          "page_id": "p059",
+          "printed_page": 58,
+          "block_id": "p059.b01"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s11",
+          "page_id": "p059",
+          "printed_page": 58,
+          "block_id": "p059.b02"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s11",
+          "page_id": "p059",
+          "printed_page": 58,
+          "block_id": "p059.b07"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "diatonic-prep",
+          "page_id": "p015",
+          "printed_page": 14,
+          "block_id": "p015.b01"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "i-iii",
+          "page_id": "p016",
+          "printed_page": 15,
+          "block_id": "p016.b01"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "major",
+          "page_id": "p036",
+          "printed_page": 33,
+          "block_id": "p036.b03"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "dominant",
+          "page_id": "p062",
+          "printed_page": 59,
+          "block_id": "p062.b08"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "altered",
+          "page_id": "p098",
+          "printed_page": 95,
+          "block_id": "p098.b03"
+        }
+      ],
+      "other_source_ids": []
+    },
+    {
+      "id": "ii7-over-ivmaj7-substitution",
+      "status": "correct-attribution",
+      "editorial_replacement": "Modern gives ii7 as an alternative to a IV-family chord and explains a shared pitch set with IV6. The separately dated 1974 handout discusses why ii7 became customary instead of IVmaj7. It treats IVmaj7 as equally pleasing to modern ears, not as Greene's personal ban or a universal evaluator preference.",
+      "evidence": [
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "i-iii",
+          "page_id": "p017",
+          "printed_page": 16,
+          "block_id": "p017.b03"
+        }
+      ],
+      "other_source_ids": [
+        "ii7-handout"
+      ]
+    },
+    {
+      "id": "v-system-voicing-groups",
+      "status": "outside-three-books",
+      "editorial_replacement": "Hober documents 14 spacing groups and a separate count of 43 qualities under specific counting conventions. Compactness is a general trend, not a strict order; V-13 and V-14 are less spread than V-11 and V-12. Do not treat the groups as a complete catalog of playable fingerings or claim one playable instance per quality and group.",
+      "evidence": [],
+      "other_source_ids": [
+        "hober-intro",
+        "hober-v-system",
+        "hober-43"
+      ]
+    },
+    {
+      "id": "fixed-soprano-tour",
+      "status": "outside-three-books",
+      "editorial_replacement": "James Hober's name for a lesson example keeping one chord type and soprano fixed while varying spacing. His G7 example holds the flat seventh and uses all 14 groups; he also documents shorter tours. This is an exercise, not a prescription to harmonize every melody note or an engine setting.",
+      "evidence": [],
+      "other_source_ids": [
+        "hober-tour"
+      ]
+    },
+    {
+      "id": "master.chord-scale-equivalence",
+      "status": "narrow",
+      "editorial_replacement": "Distinguish a chord built from scale members, a diatonic chord scale made by moving voices, and a different-root chord functioning as a substitute in a particular progression. Shared scale membership alone does not make all diatonic chords interchangeable.",
+      "evidence": [
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s14",
+          "page_id": "p078",
+          "printed_page": 77,
+          "block_id": "p078.b09"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s17",
+          "page_id": "p092",
+          "printed_page": 91,
+          "block_id": "p092.b01"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s17",
+          "page_id": "p092",
+          "printed_page": 91,
+          "block_id": "p092.b02"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "chord-scales",
+          "page_id": "p018",
+          "printed_page": 17,
+          "block_id": "p018.b06"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "chord-scales",
+          "page_id": "p018",
+          "printed_page": 17,
+          "block_id": "p018.b07"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "minor",
+          "page_id": "p070",
+          "printed_page": 67,
+          "block_id": "p070.b04"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "minor",
+          "page_id": "p070",
+          "printed_page": 67,
+          "block_id": "p070.b05"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "overtone",
+          "page_id": "p086",
+          "printed_page": 83,
+          "block_id": "p086.b03"
+        }
+      ],
+      "other_source_ids": []
+    },
+    {
+      "id": "master.diatonic-substitution-lattice",
+      "status": "narrow",
+      "editorial_replacement": "Modern documents short and extended turnarounds and a major-key diatonic fourths cycle: roots can fall by fifth as well as rise by fourth, but its F-to-B link is not a perfect fourth. It compares VI7, II7 and all-dominant variants. Do not attribute a general minor-key, mixed-mode and tritone lattice to that chapter; Chord Chemistry discusses separate tritone and tonicization examples.",
+      "evidence": [
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s11",
+          "page_id": "p061",
+          "printed_page": 60,
+          "block_id": "p061.b02"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s13",
+          "page_id": "p071",
+          "printed_page": 70,
+          "block_id": "p071.b02"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s19",
+          "page_id": "p107",
+          "printed_page": 106,
+          "block_id": "p107.b01"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "turnaround-repeat",
+          "page_id": "p049",
+          "printed_page": 48,
+          "block_id": "p049.b01"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "cycle",
+          "page_id": "p050",
+          "printed_page": 49,
+          "block_id": "p050.b01"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "cycle",
+          "page_id": "p050",
+          "printed_page": 49,
+          "block_id": "p050.b02"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "major-vi",
+          "page_id": "p060",
+          "printed_page": 59,
+          "block_id": "p060.b02"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "major-ii",
+          "page_id": "p075",
+          "printed_page": 74,
+          "block_id": "p075.b01"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "all-dominants",
+          "page_id": "p079",
+          "printed_page": 78,
+          "block_id": "p079.b01"
+        }
+      ],
+      "other_source_ids": []
+    },
+    {
+      "id": "master.inner-voice-counterpoint",
+      "status": "narrow",
+      "editorial_replacement": "Voice-leading study and a clear chord-melody soprano are supported. When chord roots and the bass step independently, track them separately. No universal fixed bass, inner-stepwise-only rule, every-note harmonization preference or comparative claim about Joe Pass follows from these books.",
+      "evidence": [
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s13",
+          "page_id": "p069",
+          "printed_page": 68,
+          "block_id": "p069.b01"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s13",
+          "page_id": "p070",
+          "printed_page": 69,
+          "block_id": "p070.b02"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s13",
+          "page_id": "p074",
+          "printed_page": 73,
+          "block_id": "p074.b03"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s14",
+          "page_id": "p076",
+          "printed_page": 75,
+          "block_id": "p076.b07"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s14",
+          "page_id": "p078",
+          "printed_page": 77,
+          "block_id": "p078.b08"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "stepwise",
+          "page_id": "p025",
+          "printed_page": 24,
+          "block_id": "p025.b02"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "stepwise",
+          "page_id": "p025",
+          "printed_page": 24,
+          "block_id": "p025.b04"
+        }
+      ],
+      "other_source_ids": []
+    },
+    {
+      "id": "master.symmetric-movement",
+      "status": "partly-supported",
+      "editorial_replacement": "Chord Chemistry discusses diminished seventh repeating every three frets, augmented repeating every four and some dominant chains at minor-third intervals with a suitable resolution. Its parallel suspended example is a specific color exercise; it does not establish the profile's general four-part nonfunctional planing system.",
+      "evidence": [
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s11",
+          "page_id": "p063",
+          "printed_page": 62,
+          "block_id": "p063.b04"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s11",
+          "page_id": "p063",
+          "printed_page": 62,
+          "block_id": "p063.b05"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s11",
+          "page_id": "p065",
+          "printed_page": 64,
+          "block_id": "p065.b01"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s11",
+          "page_id": "p065",
+          "printed_page": 64,
+          "block_id": "p065.b02"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s11",
+          "page_id": "p065",
+          "printed_page": 64,
+          "block_id": "p065.b04"
+        }
+      ],
+      "other_source_ids": []
+    },
+    {
+      "id": "master.v-system",
+      "status": "outside-three-books",
+      "editorial_replacement": "Keep V-System separate from this three-book synthesis. Hober's Conversion moves a chord from one spacing group to another, with procedures such as moving a specific voice by an octave. That is different from a general requirement to preserve voice-leading economy.",
+      "evidence": [],
+      "other_source_ids": [
+        "hober-v-system",
+        "hober-tour"
+      ]
+    },
+    {
+      "id": "work.chord-chemistry",
+      "status": "replace-editorial-summary",
+      "editorial_replacement": "Twenty main sections move from neck and right-hand guidance through formulas and a large chord reference, then hearing, cycle motion, substitution, independent voice lines, chord melody, triads, scale harmonization, blues, miscellaneous concepts and rock. Diminished and augmented do not fit the three main families cleanly. The inversion exercise and substitution guidelines are practical studies, not universal constructors.",
+      "evidence": [
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s1",
+          "page_id": "p005",
+          "printed_page": 4,
+          "block_id": "p005.b01"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s3",
+          "page_id": "p008",
+          "printed_page": 7,
+          "block_id": "p008.b01"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s5",
+          "page_id": "p010",
+          "printed_page": 9,
+          "block_id": "p010.b01"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s5",
+          "page_id": "p011",
+          "printed_page": 10,
+          "block_id": "p011.b03"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s5",
+          "page_id": "p012",
+          "printed_page": 11,
+          "block_id": "p012.b03"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s9",
+          "page_id": "p056",
+          "printed_page": 55,
+          "block_id": "p056.b10"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s11",
+          "page_id": "p059",
+          "printed_page": 58,
+          "block_id": "p059.b01"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s13",
+          "page_id": "p069",
+          "printed_page": 68,
+          "block_id": "p069.b01"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s14",
+          "page_id": "p076",
+          "printed_page": 75,
+          "block_id": "p076.b07"
+        }
+      ],
+      "other_source_ids": [
+        "cc-publisher"
+      ]
+    },
+    {
+      "id": "work.modern-chord-progressions",
+      "status": "replace-editorial-summary",
+      "editorial_replacement": "Volume I starts with diagrams, memorization and homonyms, then develops harmonic formulas through diatonic chord scales, bass and root motion, turnarounds, a diatonic fourths cycle and dominant variants. One formula per chapter is not accurate. The bibliography listed on printed p. 106 is missing from the reviewed scan.",
+      "evidence": [
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "front",
+          "page_id": "p002",
+          "printed_page": 1,
+          "block_id": "p002.b01"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "diagrams",
+          "page_id": "p006",
+          "printed_page": 5,
+          "block_id": "p006.b07"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "memorize",
+          "page_id": "p011",
+          "printed_page": 10,
+          "block_id": "p011.b06"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "homonyms",
+          "page_id": "p013",
+          "printed_page": 12,
+          "block_id": "p013.b08"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "chord-scales",
+          "page_id": "p018",
+          "printed_page": 17,
+          "block_id": "p018.b07"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "stepwise",
+          "page_id": "p025",
+          "printed_page": 24,
+          "block_id": "p025.b01"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "cycle",
+          "page_id": "p050",
+          "printed_page": 49,
+          "block_id": "p050.b01"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "major-ii",
+          "page_id": "p075",
+          "printed_page": 74,
+          "block_id": "p075.b01"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "all-dominants",
+          "page_id": "p079",
+          "printed_page": 78,
+          "block_id": "p079.b01"
+        }
+      ],
+      "other_source_ids": [
+        "dates",
+        "mc-first-edition",
+        "mc-first-title-page",
+        "mc-alfred-edition",
+        "mc-publisher"
+      ]
+    },
+    {
+      "id": "work.single-note-soloing-vol-1",
+      "status": "replace-editorial-summary",
+      "editorial_replacement": "Seven numbered chapters trace intervals and chord formulas, major-family soloing, slurring and tempo, dominant seventh, minor seventh, overtone dominant and the three altered types. Keep compact positions, rhythmic control and listening over a progression separate from exact pitches in individual examples. The volume has substantial prose in the major chapter and the openings of multiple later chapters; software pending kinds are not an author claim.",
+      "evidence": [
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "fundamentals",
+          "page_id": "p008",
+          "printed_page": 5,
+          "block_id": "p008.b04"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "major",
+          "page_id": "p010",
+          "printed_page": 7,
+          "block_id": "p010.b04"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "slurring",
+          "page_id": "p041",
+          "printed_page": 38,
+          "block_id": "p041.b03"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "tempo",
+          "page_id": "p043",
+          "printed_page": 40,
+          "block_id": "p043.b04"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "tempo",
+          "page_id": "p043",
+          "printed_page": 40,
+          "block_id": "p043.b07"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "dominant",
+          "page_id": "p044",
+          "printed_page": 41,
+          "block_id": "p044.b04"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "minor",
+          "page_id": "p070",
+          "printed_page": 67,
+          "block_id": "p070.b02"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "overtone",
+          "page_id": "p085",
+          "printed_page": 82,
+          "block_id": "p085.b08"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "altered",
+          "page_id": "p097",
+          "printed_page": 94,
+          "block_id": "p097.b04"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "altered",
+          "page_id": "p099",
+          "printed_page": 96,
+          "block_id": "p099.b01"
+        }
+      ],
+      "other_source_ids": [
+        "dates",
+        "sn-publisher"
+      ]
+    },
+    {
+      "id": "profile.biography",
+      "status": "replace-editorial-biography",
+      "editorial_replacement": "Ted Greene (1946-2005) was a Los Angeles-area guitarist, teacher and author. His books teach how harmony works in context, how to find connected sounds on the guitar and how to hear individual voices. The three reviewed works are Chord Chemistry (first published 1971), Modern Chord Progressions, Vol. I (first published 1976) and Jazz Guitar Single Note Soloing, Vol. 1 (listed as 1978 by his archive). His lesson archive includes the separately documented V-System. Access to those materials does not establish a redistribution license.",
+      "evidence": [
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s13",
+          "page_id": "p069",
+          "printed_page": 68,
+          "block_id": "p069.b01"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "homonyms",
+          "page_id": "p013",
+          "printed_page": 12,
+          "block_id": "p013.b08"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "approach",
+          "page_id": "p006",
+          "printed_page": 3,
+          "block_id": "p006.b07"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "approach",
+          "page_id": "p006",
+          "printed_page": 3,
+          "block_id": "p006.b08"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "approach",
+          "page_id": "p006",
+          "printed_page": 3,
+          "block_id": "p006.b09"
+        }
+      ],
+      "other_source_ids": [
+        "bio",
+        "independent-bio",
+        "death-year",
+        "dates",
+        "cc-publisher",
+        "mc-first-title-page",
+        "archive-terms"
+      ]
+    },
+    {
+      "id": "work.walking-bass-and-chords",
+      "status": "verified-handout-identity-content-audit-pending",
+      "editorial_replacement": "Retain as an archive lesson set, not as a fourth audited book. The source is dated across 1982-1986; the lead lesson is dated July 11, 1982. Its full lesson and diagram content is outside this review.",
+      "evidence": [],
+      "other_source_ids": [
+        "walking-handout",
+        "death-year"
+      ]
+    },
+    {
+      "id": "profile.dates-and-editions",
+      "status": "separate-original-publication-from-reviewed-edition",
+      "editorial_replacement": "Chord Chemistry: Alfred confirms first publication in 1971; no date of the reviewed scan was verified. Modern Chord Progressions: the Greene archive chronology and Dale Zdenek first-edition title leaf support 1976; Google Books catalogs a 1985 Alfred edition, not the reviewed scan. The legacy 1973 is unsupported. Single Note Soloing Vol. 1: the Greene archive lists 1978; the reviewed Alfred title leaf has a renewed 1978 copyright, a 1981 assignment and ISBN 978-0-7692-0972-2, matching Alfred's current catalog. It does not date that printing.",
+      "evidence": [
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "front",
+          "page_id": "p002",
+          "printed_page": null,
+          "block_id": "p002.b01"
+        }
+      ],
+      "other_source_ids": [
+        "dates",
+        "cc-publisher",
+        "mc-first-title-page",
+        "mc-alfred-edition",
+        "sn-publisher"
+      ]
+    }
+  ],
+  "master_themes": [
+    {
+      "id": "name-functions-in-context",
+      "summary": "Hear what a chord or note is doing before settling its name or use. Shared pitches supply options, not interchangeable functions.",
+      "evidence": [
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s7",
+          "page_id": "p017",
+          "printed_page": 16,
+          "block_id": "p017.b01"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s11",
+          "page_id": "p059",
+          "printed_page": 58,
+          "block_id": "p059.b02"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "homonyms",
+          "page_id": "p013",
+          "printed_page": 12,
+          "block_id": "p013.b08"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "i-iii",
+          "page_id": "p017",
+          "printed_page": 16,
+          "block_id": "p017.b03"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "dominant",
+          "page_id": "p062",
+          "printed_page": 59,
+          "block_id": "p062.b08"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "minor",
+          "page_id": "p070",
+          "printed_page": 67,
+          "block_id": "p070.b05"
+        }
+      ],
+      "derived_from": [
+        "greene-chord-chemistry-book",
+        "book:modern-chord-progressions",
+        "book:single-note-soloing-vol-1"
+      ]
+    },
+    {
+      "id": "make-the-neck-a-working-map",
+      "summary": "Combine same-root formulas, familiar shapes and position anchors to get music under the fingers. Use inversions, string transference and position practice for different jobs.",
+      "evidence": [
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s1",
+          "page_id": "p005",
+          "printed_page": 4,
+          "block_id": "p005.b01"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s5",
+          "page_id": "p011",
+          "printed_page": 10,
+          "block_id": "p011.b04"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s7",
+          "page_id": "p014",
+          "printed_page": 13,
+          "block_id": "p014.b05"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "memorize",
+          "page_id": "p011",
+          "printed_page": 10,
+          "block_id": "p011.b06"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "memorize",
+          "page_id": "p013",
+          "printed_page": 12,
+          "block_id": "p013.b03"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "chord-scales",
+          "page_id": "p019",
+          "printed_page": 18,
+          "block_id": "p019.b07"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "major",
+          "page_id": "p013",
+          "printed_page": 10,
+          "block_id": "p013.b07"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "dominant",
+          "page_id": "p063",
+          "printed_page": 60,
+          "block_id": "p063.b01"
+        }
+      ],
+      "derived_from": [
+        "greene-chord-chemistry-book",
+        "book:modern-chord-progressions",
+        "book:single-note-soloing-vol-1"
+      ]
+    },
+    {
+      "id": "hear-independent-voices-and-attacks",
+      "summary": "Follow separate notes through a change. Some hold while others move or sound again; chord-melody placement and solo-line articulation are related listening skills, not one uniform attack order.",
+      "evidence": [
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s13",
+          "page_id": "p069",
+          "printed_page": 68,
+          "block_id": "p069.b01"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s13",
+          "page_id": "p070",
+          "printed_page": 69,
+          "block_id": "p070.b02"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s14",
+          "page_id": "p076",
+          "printed_page": 75,
+          "block_id": "p076.b07"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "diagrams",
+          "page_id": "p008",
+          "printed_page": 7,
+          "block_id": "p008.b01"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "diagrams",
+          "page_id": "p009",
+          "printed_page": 8,
+          "block_id": "p009.b06"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "diagrams",
+          "page_id": "p009",
+          "printed_page": 8,
+          "block_id": "p009.b16"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "slurring",
+          "page_id": "p041",
+          "printed_page": 38,
+          "block_id": "p041.b09"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "tempo",
+          "page_id": "p043",
+          "printed_page": 40,
+          "block_id": "p043.b07"
+        }
+      ],
+      "derived_from": [
+        "greene-chord-chemistry-book",
+        "book:modern-chord-progressions",
+        "book:single-note-soloing-vol-1"
+      ]
+    },
+    {
+      "id": "practice-controlled-variation",
+      "summary": "Keep a familiar progression or shape as a reference and vary just the position, register, rhythm, voice or harmonic color in order to hear the effect. Memorize useful examples and try them with accompaniment.",
+      "evidence": [
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s13",
+          "page_id": "p070",
+          "printed_page": 69,
+          "block_id": "p070.b01"
+        },
+        {
+          "work_id": "chord-chemistry",
+          "book_id": "greene-chord-chemistry-book",
+          "section_id": "s13",
+          "page_id": "p074",
+          "printed_page": 73,
+          "block_id": "p074.b06"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "intro",
+          "page_id": "p005",
+          "printed_page": 4,
+          "block_id": "p005.b04"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "cycle",
+          "page_id": "p050",
+          "printed_page": 49,
+          "block_id": "p050.b08"
+        },
+        {
+          "work_id": "modern-chord-progressions",
+          "book_id": "book:modern-chord-progressions",
+          "section_id": "major-ii",
+          "page_id": "p075",
+          "printed_page": 74,
+          "block_id": "p075.b02"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "dominant",
+          "page_id": "p063",
+          "printed_page": 60,
+          "block_id": "p063.b02"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "minor",
+          "page_id": "p070",
+          "printed_page": 67,
+          "block_id": "p070.b09"
+        },
+        {
+          "work_id": "single-note-soloing-vol-1",
+          "book_id": "book:single-note-soloing-vol-1",
+          "section_id": "altered",
+          "page_id": "p099",
+          "printed_page": 96,
+          "block_id": "p099.b01"
+        }
+      ],
+      "derived_from": [
+        "greene-chord-chemistry-book",
+        "book:modern-chord-progressions",
+        "book:single-note-soloing-vol-1"
+      ]
+    }
+  ],
+  "excluded_domains": [
+    "runtime or evaluator recommendations",
+    "199 registry usage rows and 202 roster usage rows, not individually audited here",
+    "private voicing data",
+    "all remaining books and handouts",
+    "performance practice, scene-specific biographical labels and release permissions beyond cited scope"
+  ],
+  "dependency_policy": "The three pinned source snapshots were open and unmerged at review. This proposal is not active profile data. Reconcile references if source snapshots change before integration."
+}
