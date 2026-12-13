@@ -1,0 +1,1398 @@
+{
+  "status": "editorial proposal only; not applied to shared registry or exports",
+  "target_master_id": "ted-greene",
+  "target_path": "plugin/data/masters.json",
+  "develop_baseline_commit": "46d0e7604dff64e0dcbbce834ba9b1c5bee5c61d",
+  "target_file_sha256": "cae650c65787c39db1b5c3e563fb691271f8c8b92592dcb412ad20b20a9b9d87",
+  "composes_with": [
+    "greene-master-record-proposal.json",
+    "greene-usage-and-walking-work-proposal.json"
+  ],
+  "preconditions": "Verify baseline hash, master ID, prior destination fields, and all old row hashes (SHA-256 of UTF-8 JSON, keys sorted, no whitespace, Unicode unescaped). No rule interpretation or promotion is part of this proposal.",
+  "proposals": [
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/91",
+      "old_sha256": "b2cd94ab7b6eefb95dce5256324528e2b14a71a4972f70ae3c7e2e1973dd6657",
+      "value": {
+        "chord_quality": "dom7",
+        "function_role": "altered-tone-voice-leading-rule",
+        "narrative": "Greene suggests trying altered colors on VI7 and listening for a smooth connection to its neighbors. The chapter offers examples and invites players to form their own preferences, not a universal rule for all dominants.",
+        "source_principle_ids": [],
+        "source_work_id": "modern-chord-progressions",
+        "references": [
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 59, PDF p. 60, p060.b03"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p060.b03",
+          "pdf_page": 60,
+          "printed_page": 59
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/94",
+      "old_sha256": "2bf72ed83da7a5d1b0699df5627e1930c47253d0a89daec4532f67881779c5e8",
+      "value": {
+        "chord_quality": "dom7",
+        "function_role": "ii7-to-dom7-upgrade",
+        "narrative": "Greene invites replacing a minor-seventh sound with a same-root dominant-seventh type, according to taste. Raising the third is one way to try it in the later II7 exercises, not a requirement for every substitute grip.",
+        "source_principle_ids": [],
+        "source_work_id": "modern-chord-progressions",
+        "references": [
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 59, PDF p. 60, p060.b01"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 74, PDF p. 75, p075.b01"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p060.b01",
+          "pdf_page": 60,
+          "printed_page": 59
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p075.b01",
+          "pdf_page": 75,
+          "printed_page": 74
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/97",
+      "old_sha256": "37d1c8372c56c60f440757639cc7cc8f73eeec703486e13b0aacb53f30374f0a",
+      "value": {
+        "chord_quality": "dom7#9",
+        "function_role": "raise-third-lower-voice-operation",
+        "narrative": "In the II7 exercise, if the original ii7 doubles its minor third, try raising only the lower occurrence and retaining the upper one. Greene says this often yields a sharp-ninth sound; listen before using the result.",
+        "source_principle_ids": [],
+        "source_work_id": "modern-chord-progressions",
+        "references": [
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 74, PDF p. 75, p075.b01"
+          }
+        ],
+        "provenance": "extracted",
+        "cross_ref": [
+          "dom7#9/soprano-exception"
+        ]
+      },
+      "evidence": [
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p075.b01",
+          "pdf_page": 75,
+          "printed_page": 74
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/102",
+      "old_sha256": "0aabb591fd34fa09dc16f004ae6c4d03aa06d6fe4eb888484bb70088c4af90c8",
+      "value": {
+        "chord_quality": "dom7alt",
+        "function_role": "voice-leading-smooth-connection",
+        "narrative": "Compare altered colors in the displayed VI7 setting. Greene asks the player to judge how each voicing connects to the chords on either side and offers smooth connection as a listening guide.",
+        "source_principle_ids": [],
+        "source_work_id": "modern-chord-progressions",
+        "references": [
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 59, PDF p. 60, p060.b03"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p060.b03",
+          "pdf_page": 60,
+          "printed_page": 59
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/106",
+      "old_sha256": "066877aed311d4492d8403178152b0a824e57b72efc3b8c964c5e9e1ed42c551",
+      "value": {
+        "chord_quality": "maj",
+        "function_role": "baroque-vs-modern-register",
+        "narrative": "Greene contrasts a mostly triadic Baroque example with more frequent sevenths and extensions in later examples. Triads remain available in modern progressions. Separately, listen for congestion when transposing voicings lower.",
+        "source_principle_ids": [],
+        "source_work_id": "modern-chord-progressions",
+        "references": [
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 14, PDF p. 15, p015.b05"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 14, PDF p. 15, p015.b07"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 14, PDF p. 15, p015.b08"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 15, PDF p. 16, p016.b01"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p015.b05",
+          "pdf_page": 15,
+          "printed_page": 14
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p015.b07",
+          "pdf_page": 15,
+          "printed_page": 14
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p015.b08",
+          "pdf_page": 15,
+          "printed_page": 14
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p016.b01",
+          "pdf_page": 16,
+          "printed_page": 15
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/107",
+      "old_sha256": "42e735239adf55912573e36d91705f237d74f1a1ab50bb9fa1da325397e36dff",
+      "value": {
+        "chord_quality": "maj",
+        "function_role": "chord-scale-decoration",
+        "narrative": "One way to decorate a chord scale is to delay tones and alternate two intervals from the harmony. Greene connects this to George Van Eps and notes that the team label strictly involves different groups of fretting fingers.",
+        "source_principle_ids": [],
+        "source_work_id": "modern-chord-progressions",
+        "references": [
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 21, PDF p. 22, p022.b03"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 21, PDF p. 22, p022.b04"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 21, PDF p. 22, p022.b05"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p022.b03",
+          "pdf_page": 22,
+          "printed_page": 21
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p022.b04",
+          "pdf_page": 22,
+          "printed_page": 21
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p022.b05",
+          "pdf_page": 22,
+          "printed_page": 21
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/108",
+      "old_sha256": "41966b4218235e6f0583b633b9f0eb95fc25bad9c71d34306e3b9745a802d93e",
+      "value": {
+        "chord_quality": "maj",
+        "function_role": "first-inversion-chord-scale",
+        "narrative": "Greene notices the appeal and common use of first inversion in these four-note triad chord scales. He expressly distinguishes three-note triads and seventh chords. This is neither a mandatory inversion nor a ranking of all chord scales.",
+        "source_principle_ids": [],
+        "source_work_id": "modern-chord-progressions",
+        "references": [
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 21, PDF p. 22, p022.b01"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 21, PDF p. 22, p022.b02"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p022.b01",
+          "pdf_page": 22,
+          "printed_page": 21
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p022.b02",
+          "pdf_page": 22,
+          "printed_page": 21
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/110",
+      "old_sha256": "ee904e679aa2a0904dec617c97bebabbf0427c11973d1cf893b5ec07bc935703",
+      "value": {
+        "chord_quality": "maj6",
+        "function_role": "i-chord-extension-family",
+        "narrative": "The C-major I list includes a C sixth as one tonic voicing option. The accompanying examples illustrate different ways to realize the same harmonic function; they do not make all voicings interchangeable or limit omissions to a single policy.",
+        "source_principle_ids": [],
+        "source_work_id": "modern-chord-progressions",
+        "references": [
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 14, PDF p. 15, p015.b01"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 14, PDF p. 15, p015.b04"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 14, PDF p. 15, p015.b09"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p015.b01",
+          "pdf_page": 15,
+          "printed_page": 14
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p015.b04",
+          "pdf_page": 15,
+          "printed_page": 14
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p015.b09",
+          "pdf_page": 15,
+          "printed_page": 14
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/117",
+      "old_sha256": "cf22317455b3c68a3b1653ddb48167a8110c73f1137eec39150a2a0cb59d7f2c",
+      "value": {
+        "chord_quality": "maj7",
+        "function_role": "omission-policy",
+        "narrative": "Roots and fifths are common omissions in the examples, but Greene expressly allows other tones to be absent. This passage gives no fixed priority for which pitch to omit from a major seventh.",
+        "source_principle_ids": [],
+        "source_work_id": "modern-chord-progressions",
+        "references": [
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 14, PDF p. 15, p015.b01"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p015.b01",
+          "pdf_page": 15,
+          "printed_page": 14
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/120",
+      "old_sha256": "1ac598c2b8c94992e05ee86be2d2b339a687828b468f39c7468ebc43c7c2bb87",
+      "value": {
+        "chord_quality": "maj7#11",
+        "function_role": "iv-chord-lydian-extensions",
+        "narrative": "In the C-major table the IV family includes examples with a raised eleventh, such as an F six-nine with raised eleventh and an F major seventh with raised eleventh. The diatonic table is not an exclusion rule for other harmonies or keys.",
+        "source_principle_ids": [],
+        "source_work_id": "modern-chord-progressions",
+        "references": [
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 14, PDF p. 15, p015.b03"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 14, PDF p. 15, p015.b04"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p015.b03",
+          "pdf_page": 15,
+          "printed_page": 14
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p015.b04",
+          "pdf_page": 15,
+          "printed_page": 14
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/121",
+      "old_sha256": "2edf252b00c1dd10839e1f50d0c1874b209c491349a2e5c5f34311be2c6b8c91",
+      "value": {
+        "chord_quality": "maj7#11",
+        "function_role": "omission-policy",
+        "narrative": "Greene gives general guidance on omitted tones before listing the raised-eleventh IV forms: the fifth or root is often absent, but another tone can be left out too. The passage does not rank omissions specifically for major seventh sharp eleven.",
+        "source_principle_ids": [],
+        "source_work_id": "modern-chord-progressions",
+        "references": [
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 14, PDF p. 15, p015.b01"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 14, PDF p. 15, p015.b04"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p015.b01",
+          "pdf_page": 15,
+          "printed_page": 14
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p015.b04",
+          "pdf_page": 15,
+          "printed_page": 14
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/122",
+      "old_sha256": "a01741ee5890be1dec39c6151d61da374545a84fe6c3e5f53075eb9880c1d669",
+      "value": {
+        "chord_quality": "min",
+        "function_role": "baroque-vs-modern-register",
+        "narrative": "Minor and major triads occur together in Greene’s historically oriented example. His comparison says sevenths and extensions are more frequent in later practice, not that modern players should avoid minor triads.",
+        "source_principle_ids": [],
+        "source_work_id": "modern-chord-progressions",
+        "references": [
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 14, PDF p. 15, p015.b05"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 14, PDF p. 15, p015.b06"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 14, PDF p. 15, p015.b07"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p015.b05",
+          "pdf_page": 15,
+          "printed_page": 14
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p015.b06",
+          "pdf_page": 15,
+          "printed_page": 14
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p015.b07",
+          "pdf_page": 15,
+          "printed_page": 14
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/123",
+      "old_sha256": "3275540814847308ad340827fd0084e97bd040412f9aa8ecb89146dfb9d5719a",
+      "value": {
+        "chord_quality": "min",
+        "function_role": "first-inversion-chord-scale",
+        "narrative": "First inversion is a color Greene especially likes in the four-note triad chord-scale examples, including their minor degrees. He expressly excludes three-note triads and seventh chords from the comparison.",
+        "source_principle_ids": [],
+        "source_work_id": "modern-chord-progressions",
+        "references": [
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 21, PDF p. 22, p022.b01"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 21, PDF p. 22, p022.b02"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p022.b01",
+          "pdf_page": 22,
+          "printed_page": 21
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p022.b02",
+          "pdf_page": 22,
+          "printed_page": 21
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/124",
+      "old_sha256": "2daf1c7645406cde2561b5fd5ceaa739a77c95f0a314ce3d784ae6f6886e9317",
+      "value": {
+        "chord_quality": "min7",
+        "function_role": "diatonic-chord-scale-voice-motion",
+        "narrative": "To make a diatonic seventh-chord scale, move each sounding pitch of the starting seventh chord to the next note in the key’s major scale. The first-inversion comparison on a later page concerns four-note triads, not the minor sevenths in this exercise.",
+        "source_principle_ids": [],
+        "source_work_id": "modern-chord-progressions",
+        "references": [
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 18, PDF p. 19, p019.b02"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 18, PDF p. 19, p019.b03"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 18, PDF p. 19, p019.b04"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 21, PDF p. 22, p022.b02"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p019.b02",
+          "pdf_page": 19,
+          "printed_page": 18
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p019.b03",
+          "pdf_page": 19,
+          "printed_page": 18
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p019.b04",
+          "pdf_page": 19,
+          "printed_page": 18
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p022.b02",
+          "pdf_page": 22,
+          "printed_page": 21
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/128",
+      "old_sha256": "dfa44ff308bca14fcbb1c824b6a9f7351fc8d6e8aaadaf70ae9086900bd80f45",
+      "value": {
+        "chord_quality": "min7",
+        "function_role": "min7-11-soprano-voicing-caution",
+        "narrative": "Greene says the suggested third-raising conversions often sound poor when the original ii minor-eleventh grip has its eleventh on top. This is a warning about this voicing method, not a prohibition on every resulting dominant.",
+        "source_principle_ids": [],
+        "source_work_id": "modern-chord-progressions",
+        "references": [
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 74, PDF p. 75, p075.b01"
+          }
+        ],
+        "provenance": "extracted",
+        "cross_ref": [
+          "min7/raise-third-to-dom7-rule"
+        ]
+      },
+      "evidence": [
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p075.b01",
+          "pdf_page": 75,
+          "printed_page": 74
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/130",
+      "old_sha256": "ca88c8d7c5cc5cf001c2b8c6744d9b46d5abf080dca1e7e06ae29b0ffa3ed4ac",
+      "value": {
+        "chord_quality": "min7",
+        "function_role": "substitution-for-dom7",
+        "narrative": "Greene offers a same-root dominant-seventh sound in place of a minor-seventh type as a matter of taste. The written example takes E dominant to A minor; the chapter does not require automatically rewriting all minor sevenths.",
+        "source_principle_ids": [],
+        "source_work_id": "modern-chord-progressions",
+        "references": [
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 59, PDF p. 60, p060.b01"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p060.b01",
+          "pdf_page": 60,
+          "printed_page": 59
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/131",
+      "old_sha256": "8055c7672c933acbadcfce5f12cee36f0104885dcb52e5d5d6922d2a17b3d2dd",
+      "value": {
+        "chord_quality": "min7",
+        "function_role": "substitution-for-iv-major-sixth",
+        "narrative": "In the E example, Greene relates F-sharp minor seventh to A6 to explain the second-degree minor seventh as a choice for the IV slot. Shared pitches support that comparison; it does not establish equivalence to A major seventh.",
+        "source_principle_ids": [],
+        "source_work_id": "modern-chord-progressions",
+        "references": [
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 16, PDF p. 17, p017.b02"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 16, PDF p. 17, p017.b03"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p017.b02",
+          "pdf_page": 17,
+          "printed_page": 16
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p017.b03",
+          "pdf_page": 17,
+          "printed_page": 16
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/132",
+      "old_sha256": "f11bfc40eb202eacaa91f808bcbcb6c0949d222f4502f0dbae542bf2c3b80fd7",
+      "value": {
+        "chord_quality": "min7b5",
+        "function_role": "homonym-substitution",
+        "narrative": "Greene labels one sound as E minor sixth, C-sharp minor seven flat five or A ninth according to its progression. This is a minor-sixth example, not a major-sixth identity or a rule to substitute all three labels freely.",
+        "source_principle_ids": [],
+        "source_work_id": "modern-chord-progressions",
+        "references": [
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 12, PDF p. 13, p013.b06"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 12, PDF p. 13, p013.b07"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 12, PDF p. 13, p013.b08"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 12, PDF p. 13, p013.b09"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 12, PDF p. 13, p013.b10"
+          },
+          {
+            "source": "modern-chord-progressions",
+            "citation": "printed p. 12, PDF p. 13, p013.b11"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p013.b06",
+          "pdf_page": 13,
+          "printed_page": 12
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p013.b07",
+          "pdf_page": 13,
+          "printed_page": 12
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p013.b08",
+          "pdf_page": 13,
+          "printed_page": 12
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p013.b09",
+          "pdf_page": 13,
+          "printed_page": 12
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p013.b10",
+          "pdf_page": 13,
+          "printed_page": 12
+        },
+        {
+          "work": "modern-chord-progressions",
+          "evidence_commit": "046586ad6a1cb2d54919415b011b31e67430b421",
+          "block_id": "p013.b11",
+          "pdf_page": 13,
+          "printed_page": 12
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/139",
+      "old_sha256": "08bdd5cd6776c448742db46ca913fea531f41d879df05082b8d651f7f70d398b",
+      "value": {
+        "chord_quality": "maj7",
+        "function_role": "position-based-soloing",
+        "narrative": "Build compact fretboard routes for each needed chord and scale, then try moving through the changes within one small area. This is a general exercise illustrated with major and dominant harmony, not a requirement to combine major and Lydian over a single major seventh.",
+        "source_principle_ids": [
+          "ted-greene:single-note-soloing-vol-1:fingerboard-position-system",
+          "position-stay-5-6-frets"
+        ],
+        "source_work_id": "single-note-soloing-vol-1",
+        "references": [
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 60, PDF p. 63, p063.b01"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 60, PDF p. 63, p063.b05"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 60, PDF p. 63, p063.b06"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p063.b01",
+          "pdf_page": 63,
+          "printed_page": 60
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p063.b05",
+          "pdf_page": 63,
+          "printed_page": 60
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p063.b06",
+          "pdf_page": 63,
+          "printed_page": 60
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/171",
+      "old_sha256": "f2190d64d40d1180f550373feaaef9aaa9c2c45e682ace0bcae20a0f1eaa3dc6",
+      "value": {
+        "chord_quality": "any",
+        "function_role": "practice-swing-and-straight",
+        "narrative": "Practice the eighth notes in the book’s examples with both swing and straight feels. This develops two useful ways to phrase, rather than requiring any particular performance to use both.",
+        "source_principle_ids": [
+          "ted-greene:single-note-soloing-vol-1:rhythmic-articulation-system"
+        ],
+        "source_work_id": "single-note-soloing-vol-1",
+        "references": [
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 40, PDF p. 43, p043.b01"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 40, PDF p. 43, p043.b04"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p043.b01",
+          "pdf_page": 43,
+          "printed_page": 40
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p043.b04",
+          "pdf_page": 43,
+          "printed_page": 40
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/178",
+      "old_sha256": "f2580de2f488a0850ec3c00a3c2c76b7c570f5fedeb63cbf717e80d21817fe83",
+      "value": {
+        "chord_quality": "any",
+        "function_role": "standalone-hammer-on-usage-note",
+        "narrative": "Greene describes standalone hammer-ons as uncommon among the jazz guitarists he is discussing, except for grace notes, and points to the hammer-on inside a trill. This is an observation about usage, not a ban.",
+        "source_principle_ids": [
+          "ted-greene:single-note-soloing-vol-1:rhythmic-articulation-system"
+        ],
+        "source_work_id": "single-note-soloing-vol-1",
+        "references": [
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 38, PDF p. 41, p041.b01"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 38, PDF p. 41, p041.b03"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 38, PDF p. 41, p041.b05"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p041.b01",
+          "pdf_page": 41,
+          "printed_page": 38
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p041.b03",
+          "pdf_page": 41,
+          "printed_page": 38
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p041.b05",
+          "pdf_page": 41,
+          "printed_page": 38
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/180",
+      "old_sha256": "ec75e8f5c15690115ae266f9db82db20a4924928f1f5b418ce1b4f027493cae4",
+      "value": {
+        "chord_quality": "any",
+        "function_role": "alternate-position-practice",
+        "narrative": "In the third-area altered-dominant studies, Greene suggests trying the marked E minor ninth runs in fifth position. This is a specific alternate fingering exercise, not a requirement to refinger every set of runs.",
+        "source_principle_ids": [
+          "ted-greene:single-note-soloing-vol-1:fingerboard-position-system"
+        ],
+        "source_work_id": "single-note-soloing-vol-1",
+        "references": [
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 109, PDF p. 112, p112.b02"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 109, PDF p. 112, p112.b03"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 109, PDF p. 112, p112.b04"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p112.b02",
+          "pdf_page": 112,
+          "printed_page": 109
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p112.b03",
+          "pdf_page": 112,
+          "printed_page": 109
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p112.b04",
+          "pdf_page": 112,
+          "printed_page": 109
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/193",
+      "old_sha256": "d08c10cd50fc83e05c3aa95e05937475a5ee5c412086afe36dd118044e466136",
+      "value": {
+        "chord_quality": "dom7",
+        "function_role": "arpeggio-as-soloing-material",
+        "narrative": "Chapter IV pairs dominant seventh-family arpeggios with scales and runs in multiple positions. Learn the matching forms and arpeggios as each new position is introduced.",
+        "source_principle_ids": [
+          "ted-greene:single-note-soloing-vol-1:chord-scale-pairing"
+        ],
+        "source_work_id": "single-note-soloing-vol-1",
+        "references": [
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 1, PDF p. 4, p004.b01"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 42, PDF p. 45, p045.b03"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 42, PDF p. 45, p045.b04"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p004.b01",
+          "pdf_page": 4,
+          "printed_page": 1
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p045.b03",
+          "pdf_page": 45,
+          "printed_page": 42
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p045.b04",
+          "pdf_page": 45,
+          "printed_page": 42
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/194",
+      "old_sha256": "c264bff8ee7d38d8df3d4f1ac206b69595776b6d7df39ed36589e7a4b0c1cc5f",
+      "value": {
+        "chord_quality": "min7",
+        "function_role": "arpeggio-as-soloing-material",
+        "narrative": "Chapter V introduces minor seventh-family arpeggios and runs, then puts the minor sound with dominant and major material in ii–V–I. The forms help visualize arpeggios and scales as the position changes.",
+        "source_principle_ids": [
+          "ted-greene:single-note-soloing-vol-1:chord-scale-pairing"
+        ],
+        "source_work_id": "single-note-soloing-vol-1",
+        "references": [
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 1, PDF p. 4, p004.b01"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 67, PDF p. 70, p070.b07"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 68, PDF p. 71, p071.b01"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 69, PDF p. 72, p072.b03"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p004.b01",
+          "pdf_page": 4,
+          "printed_page": 1
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p070.b07",
+          "pdf_page": 70,
+          "printed_page": 67
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p071.b01",
+          "pdf_page": 71,
+          "printed_page": 68
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p072.b03",
+          "pdf_page": 72,
+          "printed_page": 69
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/195",
+      "old_sha256": "bed580072e3c0e6a31f40e4d1794f78316740e1dfa9b83fb77fcafd6791d330c",
+      "value": {
+        "chord_quality": "dom7#11",
+        "function_role": "arpeggio-as-soloing-material",
+        "narrative": "Chapter VI develops the overtone-dominant sound through arpeggios and runs. The B diagrams compare a thirteenth with and without the raised eleventh beside a separate scale pattern.",
+        "source_principle_ids": [
+          "ted-greene:single-note-soloing-vol-1:chord-scale-pairing"
+        ],
+        "source_work_id": "single-note-soloing-vol-1",
+        "references": [
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 1, PDF p. 4, p004.b01"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 82, PDF p. 85, p085.b01"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 84, PDF p. 87, p087.b02"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 84, PDF p. 87, p087.b03"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p004.b01",
+          "pdf_page": 4,
+          "printed_page": 1
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p085.b01",
+          "pdf_page": 85,
+          "printed_page": 82
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p087.b02",
+          "pdf_page": 87,
+          "printed_page": 84
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p087.b03",
+          "pdf_page": 87,
+          "printed_page": 84
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/196",
+      "old_sha256": "fb174a20972663e1c02c621ed6a8a29804ff07af520c9561c5bea2ba120e77a6",
+      "value": {
+        "chord_quality": "dom7alt",
+        "function_role": "arpeggio-as-soloing-material",
+        "narrative": "Chapter VII develops three altered-dominant sounds through arpeggios and runs across several neck areas. Greene leaves Type 3 out of Area 4A, continues through Areas 6, 7 and 7A and includes a higher-register arpeggio supplement.",
+        "source_principle_ids": [
+          "ted-greene:single-note-soloing-vol-1:chord-scale-pairing"
+        ],
+        "source_work_id": "single-note-soloing-vol-1",
+        "references": [
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 1, PDF p. 4, p004.b01"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 94, PDF p. 97, p097.b01"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 118, PDF p. 121, p121.b03"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 126, PDF p. 129, p129.b03"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 131, PDF p. 134, p134.b01"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 132, PDF p. 135, p135.b02"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 133, PDF p. 136, p136.b03"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 134, PDF p. 137, p137.b03"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p004.b01",
+          "pdf_page": 4,
+          "printed_page": 1
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p097.b01",
+          "pdf_page": 97,
+          "printed_page": 94
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p121.b03",
+          "pdf_page": 121,
+          "printed_page": 118
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p129.b03",
+          "pdf_page": 129,
+          "printed_page": 126
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p134.b01",
+          "pdf_page": 134,
+          "printed_page": 131
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p135.b02",
+          "pdf_page": 135,
+          "printed_page": 132
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p136.b03",
+          "pdf_page": 136,
+          "printed_page": 133
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p137.b03",
+          "pdf_page": 137,
+          "printed_page": 134
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/197",
+      "old_sha256": "3178f358815969d134e0a861dfb155fbccc707cd92b8229ba28568c54f99c353",
+      "value": {
+        "chord_quality": "any",
+        "function_role": "melody-note-awareness",
+        "narrative": "The major, dominant-seventh and minor-seventh chapters discuss how a note sounds when sustained or used to end a phrase. Compare its register and the top of the backing chord. These judgments do not ban the same pitch as a passing note or impose a single targeting rule across chord families.",
+        "source_principle_ids": [
+          "ted-greene:single-note-soloing-vol-1:chord-scale-pairing"
+        ],
+        "source_work_id": "single-note-soloing-vol-1",
+        "references": [
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 33, PDF p. 36, p036.b03"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 33, PDF p. 36, p036.b06"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 59, PDF p. 62, p062.b07"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 80, PDF p. 83, p083.b02"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 80, PDF p. 83, p083.b03"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p036.b03",
+          "pdf_page": 36,
+          "printed_page": 33
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p036.b06",
+          "pdf_page": 36,
+          "printed_page": 33
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p062.b07",
+          "pdf_page": 62,
+          "printed_page": 59
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p083.b02",
+          "pdf_page": 83,
+          "printed_page": 80
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p083.b03",
+          "pdf_page": 83,
+          "printed_page": 80
+        }
+      ]
+    },
+    {
+      "op": "replace",
+      "path": "/masters/31/usage_notes/198",
+      "old_sha256": "06136bb8fd89572288fcf81c3635c408eb1507e472dafb4653e2a76fcb79b529",
+      "value": {
+        "chord_quality": "dom7",
+        "function_role": "dominant-scale-compatibility-examples",
+        "narrative": "Chapter IV offers scale membership as a way to identify chords that can take the dominant seventh scale. Its chart includes both third-bearing and suspended families. This statement does not establish which scale is uniquely right for a particular passage.",
+        "source_principle_ids": [
+          "ted-greene:single-note-soloing-vol-1:chord-scale-pairing",
+          "scale-chord-compatibility"
+        ],
+        "source_work_id": "single-note-soloing-vol-1",
+        "references": [
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 41, PDF p. 44, p044.b07"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 41, PDF p. 44, p044.b08"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 41, PDF p. 44, p044.b09"
+          },
+          {
+            "source": "single-note-soloing-vol-1",
+            "citation": "printed p. 41, PDF p. 44, p044.b10"
+          }
+        ],
+        "provenance": "extracted"
+      },
+      "evidence": [
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p044.b07",
+          "pdf_page": 44,
+          "printed_page": 41
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p044.b08",
+          "pdf_page": 44,
+          "printed_page": 41
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p044.b09",
+          "pdf_page": 44,
+          "printed_page": 41
+        },
+        {
+          "work": "single-note-soloing-vol-1",
+          "evidence_commit": "aeed5bd82b4074c874238217a672fb2639ed5016",
+          "block_id": "p044.b10",
+          "pdf_page": 44,
+          "printed_page": 41
+        }
+      ]
+    }
+  ]
+}
