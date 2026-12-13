@@ -2,23 +2,27 @@
 run_id: 2026-05-28T15-05-20-greene-single-note-soloing-vol-1
 stage: s3
 source_pdf: Greene, Ted - Jazz Guitar Single Note Soloing, Vol 1 (1992).pdf
-model: claude-sonnet
-extracted_at: 2026-05-29T06:41:16+00:00
+legacy_extraction_model: claude-sonnet
+legacy_extracted_at: 2026-05-29T06:41:16+00:00
 schema_version: 0.1
 ---
 
-# Book-level distillation — single-note-soloing-vol-1
+# Jazz Guitar Single Note Soloing, Vol. 1: Book summary
 
-_Aggregated from per-chapter summaries under `summaries/`._
+Greene joins three skills: hearing which notes fit the harmony, finding them on the guitar, and turning them into a phrase. The introduction and approach notes frame those questions before Chapter I. The major scale gives the reader a vocabulary for intervals and chord formulas. The later chapters build root-based fretboard knowledge by comparing chord forms, arpeggios and runs against real progressions.
 
-This book teaches jazz single-note soloing on guitar through a systematic chord-scale framework built from the ground up. Chapter 1 establishes the entire conceptual architecture: the major scale as the universal reference system, numeric scale-degree notation for describing both scales and chords, the chord formula system (expressing any chord as a pattern derived from the major scale, e.g., major 7th = 1, 3, 5, 7; minor 7th = 1, b3, 5, b7), and the governing operational concept that a chord "takes" a scale when that scale sounds good over it. The book's three organizing questions — what notes sound good over a chord progression, where those notes are on the instrument, and how to play them interestingly — structure the entire pedagogical arc from Chapter 1 through the final chapter.
+Right from the major-type lessons, register and the duration of a melody note affect how it sounds against the backing chord. Greene models swing with triplet subdivision and practices straight and swung eighths alongside slides, hammer-ons, pull-offs and trills. By the altered-dominant chapter he keeps the cadence familiar while comparing three dominant colors in different parts of the fretboard. Chord/scale compatibility is a listening aid, not a universal rule that a run must contain certain pitches. The marked substitutions, optional notes and octave placements are exercise-specific unless the source explicitly extends them to a named set of examples.
 
-The method is organized around named chord groups and their paired scales, introduced in a deliberate sequence. Chapter 1 establishes the first chord-scale rule: major Group 1 chords take either the major scale or the Lydian scale (the major scale with a raised 4th). Chapter 3 introduces the Dominant 7th scale (a major scale with a lowered 7th) and Chapter 4 extends this into Group-1 and Group-2 dominant families, adding the synchronization rule that runs containing the 3rd suit Group-1 dominants while runs containing the 11th suit Group-2 dominants. Chapter 4 also introduces the Overtone Dominant scale (Dominant 7th with a #4) and the Minor 7th scale (Major scale with lowered 3rd and 7th). Chapter 5 presents the Lydian Dominant / Overtone scale and the full taxonomy of Altered Dominant scales (Types 1, 2, and 3), defining altered dominants as dominant 7th scales containing one or more of b9, #9, b5, or #5/b13, and grouping any dominant chord built from those tones as GROUP 4 DOMINANT CHORDS. Chapters 6 and 7 realize these frameworks through fingerboard areas and extended register work.
+The chart below uses printed pages first. The scan has 137 physical pages; numbered pages are offset by three. The title leaf records a 1978 copyright, not a verified publication year for this scan. The Volume II contents on printed p. 1 are a preview.
 
-A critical categorical boundary runs throughout the book: the Overtone Dominant, despite its #11, is explicitly NOT an altered dominant — the raised fourth reflects the overtone series rather than chromatic alteration. Similarly, a standing rule prohibits the relative-major shortcut for both Dominant 7th and Minor 7th scales, anchoring all thinking to root-based reasoning rather than positional transposition. These are not incidental warnings but structural rules that shape how the student internalizes scales on the instrument.
+| Chapter | Printed pp. | Physical PDF pp. |
+| --- | --- | --- |
+| [1. Fundamentals](summaries/ch01-summary.md) | 4-6 | 7-9 |
+| [2. Soloing Over Major Type Chords](summaries/ch02-summary.md) | 7-35 | 10-38 |
+| [3. Slurring and Decoration, Part 1; Tempo](summaries/ch03-summary.md) | 36-40 | 39-43 |
+| [4. The Dominant 7th Scale](summaries/ch04-summary.md) | 41-66 | 44-69 |
+| [5. The Minor 7th Scale](summaries/ch05-summary.md) | 67-81 | 70-84 |
+| [6. The Overtone Dominant Scale](summaries/ch06-summary.md) | 82-93 | 85-96 |
+| [7. Altered Dominant Scales, Types 1, 2 and 3](summaries/ch07-summary.md) | 94-134 | 97-137 |
 
-Greene's characteristic pedagogical moves recur across chapters. The chord formula system abstracts all chord and scale relationships into numeric patterns derivable from the major scale, giving students a single reference system rather than memorizing each chord type independently. The "combining scales in one position" technique — explicitly named in Chapters 4 and 5 — trains the player to move through multiple chord-scale relationships within a 5-6 fret fingerboard area rather than shifting position, with fingerboard visualization called out as the most important internalization practice. Register is treated as a primary compositional variable: Chapter 4 identifies whether extensions like b7 and 9 function as weighty bass tones or "spicy lower mid-range notes" as a function of voicing context, not just note choice.
-
-Chapter 3 introduces the technical and rhythmic layer of the method. The eighth note is established as jazz's primary rhythmic unit; swing feel is defined as straight 8ths interpreted as triplet subdivisions with the middle note tied or missing; double-timing means running 16th notes at medium to fast tempos. A standing rule requires that all 8th-note patterns be practiced both swing and straight throughout the book. Slurring techniques — hammer-ons (constrained to scale tones at this stage), pull-offs, and trills — are introduced with a characteristic pedagogical reframe: the trill is decoration of a held note, not substitution of one note for another. The rule "clean playing before tempo increases" is stated explicitly.
-
-Chapter 5 introduces polytonality as a named device: the upper-structure triad formed by the 9, #11, and 13 of the Lydian Dominant scale, rooted a whole step above the chord root, with a forward reference to a full chapter on the subject in Volume II. Greene's "package deal" approach — presenting all three altered dominant types side by side in the same fingerboard position so their color differences can be absorbed comparatively — is the method's answer to the problem of closely related scale types that would blur into one another if taught in isolation. A remedial rule accompanies this: students who cannot visualize the runs should return to the chord forms first, establishing chord form visualization as the prerequisite to scalar fluency. Chapters 6 and 7 are predominantly notated exercises, with load-bearing prose limited to structural scope rules ("There won't be any Type 3 - 4A... it's just the way the instrument works out"), substitution allowances (A7+ for A7#9+, D49 for D6/9), and standing practice rules such as trying every pattern an octave higher in the same position.
+[Source audit and caveats](derived/LEARNING-EVIDENCE.md) · [Chapter and block evidence](derived/learning-evidence.json)
