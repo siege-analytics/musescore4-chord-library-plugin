@@ -91,6 +91,53 @@
       "narrative": "The book's own formula errors: Harmonic minor's VII diminished formula says augmented fifth where the scale, characteristic row and fully diminished chord support a diminished fifth (printed 225 vs 227). Locrian natural 2 and Phrygian(b4) formulas list major seventh where their scales, tetrads and characteristic rows support minor seventh (printed 251/253 and 277/278).",
       "provenance": "review",
       "references": [
-{"rule_changes": [{"system": "benson:method-vol-1-chord-construction:chord-families", "kind": "modification_rules", "rule": "no-inversions-symmetric", "before": "Diminished and augmented chords have no inversions because they are symmetric.", "after": "The no-inversion statement is about the symmetric chord classes (diminished seventh, augmented), not a claim that the triad forms cannot be shown with another note in the bass; the book's triad inversion diagram precedes the rule."}, {"system": "benson:method-vol-1-chord-construction:chord-families", "kind": "modification_rules", "rule": "sharp11-vs-natural11", "before": "Use #11 on major and dominant 7 chords to avoid clashing with the major 3rd; minor chords take the natural 11 freely.", "after": "On major and dominant 7 chords the book generally prefers #11 over natural 11 with the major 3rd, but the source has explicit exceptions, including six C7(add 11) grips that retain the major 3rd and natural 11th. Minor chords take the natural 11 freely."}, {"system": "benson:method-vol-1-chord-construction:harmonic-fields", "kind": "modification_rules", "rule": "characteristic-notes-define-mode", "before": "Each mode is identified by characteristic notes that should be present (e.g., Lydian's #11, Mixolydian's b7).", "after": "Characteristic notes identify modal color by sound; they need not appear in every voicing. The book's own Lydian maj7 example omits the #11, and later text generalizes that characteristic tones are optional in a grip."}, {"system": "benson:method-vol-1-chord-construction:chromatic-color-scales", "kind": "modification_rules", "rule": "leading-tone-as-color-source", "before": "Raising the natural minor's VII restores the leading tone and motivates the Harmonic Minor, Melodic Minor, and Harmonic Major families as color sources.", "after": "The leading-tone argument motivates the color-scale families, but the three derivations differ: raise the natural minor's 7th for harmonic minor; melodic minor also raises the 6th in the method's one-form treatment; harmonic major lowers the major scale's 6th while keeping its major 7th. Use them as color sources, not as one operation."}, {"system": "benson:method-vol-1-chord-construction:chromatic-color-scales", "kind": "modification_rules", "rule": "mode-avoid-and-characteristic", "before": "Each derived scale mode is specified by its avoid notes and characteristic notes (e.g., Am(maj7) avoids the minor 6th and features the major 7th).", "after": "Derived modes are described by avoid and characteristic notes as color descriptors, not mandatory grip tones. Example: harmonic minor's tonic min(maj7) treats the minor 6th as avoid and major 7th as characteristic."}]}
-{"usage_note_changes": [{"key": ["maj7#11", "tonic-iv-lydian"], "before": "For major chords functioning in a Lydian context, the augmented 11th (#4) is the characteristic note of the mode. 'For major chords and dominant 7th chords, most of the time we use the #11th (#4) to prevent unwanted dissonance with the major 3rd.' (Ch. 4, p. 126). Apply #11 freely on major chords to preserve Lydian modal color.", "after": "The book prefers #11 over natural 11 on major chords with the major 3rd present, but calls it a preference with specific exceptions; the printed C7(add 11) examples retain both the major 3rd and the natural 11th. Preserve #11 as the default color, not a universal prohibition. (Ch. 4, p. 126; exceptions printed p. 147)"}, {"key": ["maj7", "upper-structure-iiim-phrygian"], "before": "On the IIIm (Phrygian) degree, recast Em7 as the slash voicing Cmaj7/E or C/E. 'Em7 can be replaced by Em7(b6), Cmaj7/E or even C/E, which are the same chords.' (Ch. 6, p. 207). This slash approach reinterprets the maj7 chord as an upper structure over the phrygian bass.", "after": "On the IIIm (Phrygian) degree the book offers Em7(b6), Cmaj7/E, and C/E for the same harmonic role. These are role-level substitutions, not identical full chord formulas; the checked Em7(b6) grip captioned Cmaj7/E omits D and plain C/E does not require B. (Ch. 6, p. 207)"}, {"key": ["dom7b9", "viim-locrian-9th-forbidden"], "before": "'The VII degree cannot use the 9th in the chord, because it would be flat 9th, which does not work properly for this type of chord. Remember that the flat 9th is an avoid note on locrian chord.' (Ch. 6, p. 221). Never add the 9th to the half-diminished VII chord when reinterpreted as a dominant-7 slash voicing over the leading tone.", "after": "The book cautions against the Locrian chord's diatonic flat 9th (C over B) as a chord tone because of the b9 clash; it is not a universal ban on ninths in this context, and the same lesson later shows a B half-diminished grip explicitly labeled add flat 9th as an intentional color. Recast examples treat B half-diminished as rootless G9/B. (Ch. 6, p. 221)"}]}
-{"new_usage_notes": [{"key": ["maj7#5", "editorial-source-correction"], "narrative": "Editorial correction from the source audit: in the harmonic-major second-inversion charts the grids under Dbmaj7/A and Fmaj7/C# spell A-Db-F-C and C#-F-A-E, supporting Dbmaj7(#5)/A and Fmaj7(#5)/C#. The corresponding melodic-minor Cmaj7/G# grid supports Cmaj7(#5)/G#. Keep these caption fixes separate from the unresolved Abmaj7/E example.", "provenance": "review", "references": [{"source": "Ch. 7 — Leading Tone & How Other Scales Appeared", "citation": "printed pp. 265, 289, 291 (PDF 284, 308, 310), verified grid spot checks"}]}, {"key": ["min-maj7", "editorial-source-correction"], "narrative": "The book's own formula errors: Harmonic minor's VII diminished formula says augmented fifth where the scale, characteristic row and fully diminished chord support a diminished fifth (printed 225 vs 227). Locrian natural 2 and Phrygian(b4) formulas list major seventh where their scales, tetrads and characteristic rows support minor seventh (printed 251/253 and 277/278).", "provenance": "review", "references": [{"source": "Ch. 7 — Leading Tone & How Other Scales Appeared", "citation": "printed pp. 225-227, 251-253, 277-278"}]}, {"key": ["dim7", "editorial-source-correction"], "narrative": "Chronology correction: the book dates Rimsky-Korsakov's naming of the harmonic major scale to the mid-twentieth century, but he died in 1908; a UNT dissertation traces his treatment of the scale to his 19th-century harmony textbook. The audit does not establish who first used the name.", "provenance": "review", "references": [{"source": "Ch. 7 — Leading Tone & How Other Scales Appeared", "citation": "printed pp. 223-224; Britannica; UNT dissertation"}]}, {"key": ["min7b5", "editorial-unresolved"], "narrative": "Unresolved reading, not a correction: the G harmonic-major nearby chart labels its last extended grip B diminished with 11 and b13 with a B bass, while F# diminished is the expected VII tetrad in G harmonic major and is shown on the degree page. The audit records the discrepancy without normalizing it to F#.", "provenance": "review", "references": [{"source": "Ch. 7 — Leading Tone & How Other Scales Appeared", "citation": "printed p. 283 vs p. 299"}]}, {"key": ["sus4", "editorial-unresolved"], "narrative": "Unresolved reading, not a correction: the natural-minor chart lists Gsus(b9) in the same G Mixolydian pitch collection that the earlier chart labels Gsus9; the written ninth is A natural, not A-flat. The audit preserves both labels rather than silently reconciling them.", "provenance": "review", "references": [{"source": "Ch. 5 — Harmonic Fields & Scale Modes", "citation": "printed pp. 182 and 185"}]}]}
+        {
+          "source": "Ch. 7 — Leading Tone & How Other Scales Appeared",
+          "citation": "printed pp. 225-227, 251-253, 277-278"
+        }
+      ]
+    },
+    {
+      "key": [
+        "dim7",
+        "editorial-source-correction"
+      ],
+      "narrative": "Chronology correction: the book dates Rimsky-Korsakov's naming of the harmonic major scale to the mid-twentieth century, but he died in 1908; a UNT dissertation traces his treatment of the scale to his 19th-century harmony textbook. The audit does not establish who first used the name.",
+      "provenance": "review",
+      "references": [
+        {
+          "source": "Ch. 7 — Leading Tone & How Other Scales Appeared",
+          "citation": "printed pp. 223-224; Britannica; UNT dissertation"
+        }
+      ]
+    },
+    {
+      "key": [
+        "min7b5",
+        "editorial-unresolved"
+      ],
+      "narrative": "Unresolved reading, not a correction: the G harmonic-major nearby chart labels its last extended grip B diminished with 11 and b13 with a B bass, while F# diminished is the expected VII tetrad in G harmonic major and is shown on the degree page. The audit records the discrepancy without normalizing it to F#.",
+      "provenance": "review",
+      "references": [
+        {
+          "source": "Ch. 7 — Leading Tone & How Other Scales Appeared",
+          "citation": "printed p. 283 vs p. 299"
+        }
+      ]
+    },
+    {
+      "key": [
+        "sus4",
+        "editorial-unresolved"
+      ],
+      "narrative": "Unresolved reading, not a correction: the natural-minor chart lists Gsus(b9) in the same G Mixolydian pitch collection that the earlier chart labels Gsus9; the written ninth is A natural, not A-flat. The audit preserves both labels rather than silently reconciling them.",
+      "provenance": "review",
+      "references": [
+        {
+          "source": "Ch. 5 — Harmonic Fields & Scale Modes",
+          "citation": "printed pp. 182 and 185"
+        }
+      ]
+    }
+  ]
+}
