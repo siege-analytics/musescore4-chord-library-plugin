@@ -1,0 +1,474 @@
+{
+  "status": "draft proposal only; not a runtime input",
+  "target_path": "plugin/data/masters.json",
+  "target_master_id": "ted-greene",
+  "develop_baseline_commit": "46d0e7604dff64e0dcbbce834ba9b1c5bee5c61d",
+  "target_file_sha256": "cae650c65787c39db1b5c3e563fb691271f8c8b92592dcb412ad20b20a9b9d87",
+  "preconditions": "Check master ID and each old value at the specified pointer; for array removals preserve listed order. Stop if a precondition fails. Retest consumers and regenerated exports before adopting; neither is part of this draft.",
+  "evidence": "greene-master-evidence.json uses deliberately pinned original sidecars. The newer book drafts retain those cited evidence blocks.",
+  "excluded": "Usage notes, style tags, unverified V-group fingerings, performance packets, extracts, live deployment and generated exports. Remaining payloads are not approved by this proposal.",
+  "proposals": [
+    {
+      "path": "/masters/31/biography",
+      "old": "Los Angeles teacher and player whose lessons and the openly-distributed tedgreene.com archive reshaped how guitarists think about four-note voicings, voice-leading, and the relationship between melody and harmony. Authored Chord Chemistry (1971) and Modern Chord Progressions (1973). His V-System — a taxonomy of 14 voicing groups across 43 unique four-note chord qualities — is the canonical Greene framework.",
+      "proposed": "Ted Greene (1946-2005) was a Los Angeles-area guitarist, teacher and author. His books teach how harmony works in context, how to find connected sounds on the guitar and how to hear individual voices. The three reviewed works are Chord Chemistry (first published 1971), Modern Chord Progressions, Vol. I (first published 1976) and Jazz Guitar Single Note Soloing, Vol. 1 (listed as 1978 by his archive). His lesson archive includes the separately documented V-System. Access to those materials does not establish a redistribution license.",
+      "evidence_claim": "profile.biography"
+    },
+    {
+      "path": "/masters/31/principles/0/name",
+      "old": "V-System voicing groups",
+      "proposed": "V-System spacing groups",
+      "evidence_claim": "v-system-voicing-groups"
+    },
+    {
+      "path": "/masters/31/principles/0/summary",
+      "old": "Four-note voicings are classified into 14 groups (V-1 through V-14) ordered from most compact to most spread: V-1 is the closest cluster, V-14 the widest, with V-13/V-14 less spread than V-11/V-12. Any chord quality (43 unique four-note qualities) can be voiced in any V-group; cycling through them gives every distinct way to spell the same chord. The framework is taxonomic, not prescriptive — Greene's pragmatic note: 'use logic to generate possibilities but don't be so strict that you lose [practical results].'",
+      "proposed": "Hober documents 14 spacing groups and a separate count of 43 qualities under specific counting conventions. Compactness is a general trend, not a strict order; V-13 and V-14 are less spread than V-11 and V-12. Do not treat the groups as a complete catalog of playable fingerings or claim one playable instance per quality and group.",
+      "evidence_claim": "v-system-voicing-groups"
+    },
+    {
+      "path": "/masters/31/principles/1/name",
+      "old": "Fixed soprano tour",
+      "proposed": "Fixed-soprano spacing exercise",
+      "evidence_claim": "fixed-soprano-tour"
+    },
+    {
+      "path": "/masters/31/principles/1/summary",
+      "old": "Hold the top voice (soprano) constant on a chosen melody note; cycle through all 14 V-System voicing groups to reveal every way Greene's system harmonizes underneath that note. For chord-melody work this is the engine: the melody fixes the soprano; the V-System provides the harmonic exploration. Hober: 'in a single line of music notation he had concisely described and implied the entire V-System.'",
+      "proposed": "James Hober's name for a lesson example keeping one chord type and soprano fixed while varying spacing. His G7 example holds the flat seventh and uses all 14 groups; he also documents shorter tours. This is an exercise, not a prescription to harmonize every melody note or an engine setting.",
+      "evidence_claim": "fixed-soprano-tour"
+    },
+    {
+      "path": "/masters/31/principles/2/name",
+      "old": "Voice leading through inner motion",
+      "proposed": "Trace independent voices through the change",
+      "evidence_claim": "voice-leading-inner-motion"
+    },
+    {
+      "path": "/masters/31/principles/2/summary",
+      "old": "Melody stays on top while inner voices (alto, tenor) move stepwise between chord changes. The bass anchors, the top voice carries the melody, and the inner voices do the harmonic work — producing the sense of multiple independent lines rather than block chords. The V-System's 'Conversion' method (Welcome chapter index, item 20) is the formal device for moving between V-groups while preserving voice-leading economy.",
+      "proposed": "Hear each sounding voice and trace its line through the change. Inner motion is one option; the upper pitches can stay fixed while lower voices move. In the chord-melody method, keep the tune clearly above the accompaniment.",
+      "evidence_claim": "voice-leading-inner-motion"
+    },
+    {
+      "path": "/masters/31/principles/3/name",
+      "old": "ii7 preferred over IVmaj7 for the IV function",
+      "proposed": "ii7 as a historical IV-function alternative",
+      "evidence_claim": "ii7-over-ivmaj7-substitution"
+    },
+    {
+      "path": "/masters/31/principles/3/summary",
+      "old": "Greene's 1974 manuscript on ii7-V7-I documents the historical/aural preference for ii7 over IVmaj7 in the IV-V-I cadence: IVmaj7's root-to-7 major-7 interval is strident, while ii7's minor-7 interval is mild. The substitution defines the canonical jazz ii7-V7-I cadence; voicings supporting the ii7-V7-I motion (smooth root motion by 5ths, common-tone voice leading) are preferred. Minor variant: iiø7 - V(7) - i.",
+      "proposed": "Modern gives ii7 as an alternative to a IV-family chord and explains a shared pitch set with IV6. The separately dated 1974 handout discusses why ii7 became customary instead of IVmaj7. It treats IVmaj7 as equally pleasing to modern ears, not as Greene's personal ban or a universal evaluator preference.",
+      "evidence_claim": "ii7-over-ivmaj7-substitution"
+    },
+    {
+      "path": "/masters/31/principles/4/name",
+      "old": "Sequential articulation",
+      "proposed": "Simultaneous and indicated later attacks",
+      "evidence_claim": "sequential-articulation"
+    },
+    {
+      "path": "/masters/31/principles/4/summary",
+      "old": "Voicings are played with right-hand fingerstyle or hybrid-pick articulation rather than strummed — bass plucked first, inner voices in sequence, melody on top. The pluck order is part of the music; strumming the same shape produces a different effect. Closely associated with Greene's harp-harmonics technique (also Lenny Breau), which he treasured and lamented as overexposed (1995 letter).",
+      "proposed": "Greene teaches simultaneous fingerstyle as a starting point and allows a thumb strum for some six-note grips. Some diagrams prescribe later attacks, sustaining, stopping or reattacking specific notes. Plucking-hand assignments do not by themselves prescribe attack order, and these lessons do not equate delayed attacks with harp harmonics.",
+      "evidence_claim": "sequential-articulation"
+    },
+    {
+      "path": "/masters/31/principles/5/name",
+      "old": "Homonym & synonym naming: chord identity is context-determined, not shape-fixed",
+      "proposed": "Shared pitches and context-dependent names",
+      "evidence_claim": "homonym-and-synonym-naming-foundation"
+    },
+    {
+      "path": "/masters/31/principles/5/summary",
+      "old": "A single physical voicing has multiple legitimate names depending on harmonic context; mastery requires knowing every useful name for each chord form. *Modern Chord Progressions* Ch3 formalizes this as 'chord homonyms' — the same shape may operate as Em6, C#m7b5, or A9 depending on which note is heard as the root. *Chord Chemistry* Ch8 formalizes the dual concept of 'chord synonyms' — different shapes that function identically and may be substituted for one another. Both books make the failure to know all valid names an explicit source of long-term difficulty. The system extends through tritone substitution (CC Ch11), 'vii° as rootless V7' (CC Ch16), and 'dominant sus as partial or full V7 replacement' (CC Ch11) — all derivatives of the same identity-is-context principle.",
+      "proposed": "Greene's homonyms and synonyms describe different labels for shared pitches, with context determining the useful name. A different shape or an extension used in the same harmonic role is a separate substitution concept, not the Chord Chemistry definition of synonym. Learn useful names, not every conceivable label.",
+      "evidence_claim": "homonym-and-synonym-naming-foundation"
+    },
+    {
+      "path": "/masters/31/principles/6/name",
+      "old": "Ear-veto: theory provides vocabulary; the ear arbitrates every voicing decision",
+      "proposed": "Check musical context by ear",
+      "evidence_claim": "ear-veto-over-theory"
+    },
+    {
+      "path": "/masters/31/principles/6/summary",
+      "old": "Theory supplies the rules of vocabulary, navigation, and substitution; the ear is the final arbiter at every decision point — which register to use, whether to omit a chord tone, when to introduce altered dominants, which voicing of an equivalent chord to choose. *Modern Chord Progressions* applies this throughout: muddy low voicings are filtered by ear quality; register decisions are governed by ear judgment; altered dominants are introduced only after the ear has been prepared with diatonic material. *Chord Chemistry* Ch9 formalizes ear training as categorical triage — any heard chord is first classified as major, minor, or dominant before finer identification. This is a meta-principle: it routes around theory when theory and sound conflict, and it explicitly forbids both pattern-driven choice and mechanical execution of the formula system without listening. Part of the 8-way ear-as-arbiter convergence (see #355).",
+      "proposed": "Use the ear to check written guidelines against context; register, chord top, note duration and playability can change a decision. Chord Chemistry proposes identifying a heard chord by broad family where possible as an ear-training exercise, not a mandatory first step for every voicing.",
+      "evidence_claim": "ear-veto-over-theory"
+    },
+    {
+      "path": "/masters/31/principles/7/name",
+      "old": "Formula over pattern: every chord, voicing, and substitution is derived, not memorized",
+      "proposed": "Relate formulas to learned shapes",
+      "evidence_claim": "formula-over-pattern-reasoning"
+    },
+    {
+      "path": "/masters/31/principles/7/summary",
+      "old": "Chords are derived from formulas (scale-degree combinations relative to the same-root major scale); voicings are derived from voice-leading rules acting on those formulas; substitutions are derived from family relationships and tritone equivalence. Pattern accumulation is explicitly rejected. *Chord Chemistry*'s overview makes this the book's organizing claim: 'students are taught *why* a chord or substitution works before they are expected to play it.' The same-string inversion method (CC Ch4-5) is the formula's voicing engine — it generates exactly N forms for any N-note chord on a fixed string set, mechanically, from the chord's formula. *Modern Chord Progressions* applies the same discipline at the progression level: each harmonic formula (I vi ii V, iii VI ii V, etc.) is reasoned about with Roman-numeral generality across all keys and voicings, never memorized as a single shape.",
+      "proposed": "Use root-relative degree formulas to understand chord content and Roman numerals to track function. Memorize useful shapes and examples as well. The specific same-string exercise cycles three triad or four four-note forms; Greene finds it less suitable for five- and six-note chords.",
+      "evidence_claim": "formula-over-pattern-reasoning"
+    },
+    {
+      "path": "/masters/31/works/0/summary",
+      "old": "The canonical guitar method on chord theory, voicing, and substitution. Twenty chapters arranged in three phases: Chapters 1-8 build the theoretical infrastructure (fingerboard geography, notation, technique, scales/intervals, chord formulas, families, reference charts); Chapters 9-16 move from reference to application (ear training, cycle-of-4ths harmonic motion, voice leading, chord melody, triads, diatonic harmonization); Chapters 17-20 apply the prior systems to modal, blues, and rock idioms. The organizing principle is the chord formula — a scale-degree combination relative to the same-root major scale — from which three foundational chord families (MAJOR, MINOR, DOMINANT 7TH) derive all extensions, alterations, and suspensions. The signature voicing tool is the same-string inversion method, which generates exactly N distinct forms for any N-note chord on a fixed string set. Voice leading is treated as systematic discipline; Chapter 13 names the method 'systematic thinking.'",
+      "proposed": "Twenty main sections move from neck and right-hand guidance through formulas and a large chord reference, then hearing, cycle motion, substitution, independent voice lines, chord melody, triads, scale harmonization, blues, miscellaneous concepts and rock. Diminished and augmented do not fit the three main families cleanly. The inversion exercise and substitution guidelines are practical studies, not universal constructors.",
+      "evidence_claim": "work.chord-chemistry"
+    },
+    {
+      "path": "/masters/31/works/1/summary",
+      "old": "A progressive method moving from physical and notational prerequisites through increasingly complex harmonic formulas to the chromatic and altered-dominant language of jazz and classical voice leading. Chapters 1-3 install the technical and cognitive operating system (right-hand mechanics, diagram-reading, five-position fingerboard geography, chord homonym doctrine); Chapters 4-6 introduce diatonic logic (harmonic formulas, extensions, diatonic chord scales, stepwise voice leading, scalewise root/bass movements); Chapters 7-11 apply those tools to canonical jazz/popular harmonic formulas (I vi ii V, diatonic cycle of 4ths, iii7 VI7 ii7 V7, iii7 vi7 II7 V7, III7 VI7 II7 V7), one formula per chapter. Chapter 12 is a bibliography. The characteristic move is treating ear judgment as the final arbiter at every decision point.",
+      "proposed": "Volume I starts with diagrams, memorization and homonyms, then develops harmonic formulas through diatonic chord scales, bass and root motion, turnarounds, a diatonic fourths cycle and dominant variants. One formula per chapter is not accurate. The bibliography listed on printed p. 106 is missing from the reviewed scan.",
+      "evidence_claim": "work.modern-chord-progressions"
+    },
+    {
+      "path": "/masters/31/works/1/year",
+      "old": 1985,
+      "proposed": 1976,
+      "evidence_claim": "profile.dates-and-editions",
+      "note": "First-publication year. The separate Alfred 1985 edition reference remains valid."
+    },
+    {
+      "path": "/masters/31/works/2/summary",
+      "old": "Greene's single-note soloing primer (originally Dale F. Zdenek, 1978; reissued by Alfred Music). Seven conceptual chapters move from fingerboard fundamentals through chord-scale pairing to articulation and altered-dominant vocabulary. The book is notation-heavy — dense with scale diagrams, exercises, and line studies — with prose concentrated in the introductory and conceptual chapters (3-5 carry the densest pedagogical text). The three derived systems treat chord-scale pairing as the central improvisational architecture, fingerboard position and register as the spatial-coloristic axis, and rhythmic / articulation control as the executable-quality gate. Greene's characteristic moves — visualization-as-prerequisite, prohibition-against-shortcut, tempo-gating-by-execution-quality — appear throughout and produce 8 _pending: kinds that don't map cleanly to the existing engine 12.",
+      "proposed": "Seven numbered chapters trace intervals and chord formulas, major-family soloing, slurring and tempo, dominant seventh, minor seventh, overtone dominant and the three altered types. Keep compact positions, rhythmic control and listening over a progression separate from exact pitches in individual examples. The volume has substantial prose in the major chapter and the openings of multiple later chapters; software pending kinds are not an author claim.",
+      "evidence_claim": "work.single-note-soloing-vol-1"
+    },
+    {
+      "path": "/masters/31/systems/0/summary",
+      "old": "Greene partitions all 4-note voicings into 14 V-groups ordered by compactness (V-1 is the closest cluster; V-14 the widest, though V-13/V-14 are LESS spread than V-11/V-12 — a Greene-specific quirk). Each of the 43 unique 4-note chord qualities has exactly one instance per V-group. The fixed-soprano tour — hold the melody note constant and cycle through all 14 V-groups — is the canonical chord-melody engine for Greene-active sections.",
+      "proposed": "Keep V-System separate from this three-book synthesis. Hober's Conversion moves a chord from one spacing group to another, with procedures such as moving a specific voice by an octave. That is different from a general requirement to preserve voice-leading economy.",
+      "evidence_claim": "master.v-system"
+    },
+    {
+      "path": "/masters/31/systems/1/summary",
+      "old": "For each chord quality in a key, a list of equivalent voicings derived from the chord scale. In C major, the I (Cmaj7) admits voicings drawn from the C-major chord-scale; substitutes include Em7 (iii7) as a I-function chord. The equivalence class is open vocabulary, derived per-chord from the diatonic chord-scale system.",
+      "proposed": "Distinguish a chord built from scale members, a diatonic chord scale made by moving voices, and a different-root chord functioning as a substitute in a particular progression. Shared scale membership alone does not make all diatonic chords interchangeable.",
+      "evidence_claim": "master.chord-scale-equivalence"
+    },
+    {
+      "path": "/masters/31/systems/2/summary",
+      "old": "Named progression patterns from Modern Chord Progressions — distinct from chord-scale equivalence (which is at the level of single chords). Cycles include I-vi-ii-V, iii-vi-ii-V (the ii7-over-IVmaj7 preference), diatonic cycle of 5ths in major and minor keys, all-dominant III7-VI7-II7-V7, mixed-mode cycles, tritone subs.",
+      "proposed": "Modern documents short and extended turnarounds and a major-key diatonic fourths cycle: roots can fall by fifth as well as rise by fourth, but its F-to-B link is not a perfect fourth. It compares VI7, II7 and all-dominant variants. Do not attribute a general minor-key, mixed-mode and tritone lattice to that chapter; Chord Chemistry discusses separate tritone and tonicization examples.",
+      "evidence_claim": "master.diatonic-substitution-lattice"
+    },
+    {
+      "path": "/masters/31/systems/3/summary",
+      "old": "Greene's most distinctive contribution and the most relational of his systems. Melody stays on top; inner voices (alto, tenor) move stepwise between chord changes; bass anchors with chord roots or moves stepwise/by-fifth to produce a true counterpoint line. Unlike Pass's harmonic restraint, Greene's framework prefers to harmonize every melody note.",
+      "proposed": "Voice-leading study and a clear chord-melody soprano are supported. When chord roots and the bass step independently, track them separately. No universal fixed bass, inner-stepwise-only rule, every-note harmonization preference or comparative claim about Joe Pass follows from these books.",
+      "evidence_claim": "master.inner-voice-counterpoint"
+    },
+    {
+      "path": "/masters/31/systems/4/summary",
+      "old": "Non-functional chord movement by intervallic symmetry. Shifting all voices by the named interval moves to a new symmetric voicing — whole-tone planing produces 6-cycle voicings; minor-third 4-cycle; major-third 3-cycle; half-step is fully chromatic.",
+      "proposed": "Chord Chemistry discusses diminished seventh repeating every three frets, augmented repeating every four and some dominant chains at minor-third intervals with a suitable resolution. Its parallel suspended example is a specific color exercise; it does not establish the profile's general four-part nonfunctional planing system.",
+      "evidence_claim": "master.symmetric-movement"
+    },
+    {
+      "path": "/masters/31/systems/1/name",
+      "old": "Chord-Scale Equivalence (Substitution Lattice)",
+      "proposed": "Chord-scale membership and contextual substitution",
+      "evidence_claim": "master.chord-scale-equivalence"
+    },
+    {
+      "path": "/masters/31/systems/2/name",
+      "old": "Diatonic Substitution Lattice (Cycle Patterns)",
+      "proposed": "Diatonic cycles and turnaround variants",
+      "evidence_claim": "master.diatonic-substitution-lattice"
+    },
+    {
+      "path": "/masters/31/systems/3/name",
+      "old": "Inner-Voice Counterpoint (SATB Texture)",
+      "proposed": "Independent voice motion",
+      "evidence_claim": "master.inner-voice-counterpoint"
+    },
+    {
+      "path": "/masters/31/systems/4/name",
+      "old": "Symmetric Movement (Non-Functional Planing)",
+      "proposed": "Symmetry examples and dominant chains",
+      "evidence_claim": "master.symmetric-movement"
+    },
+    {
+      "path": "/masters/31/systems/1/traversal_rules/1",
+      "old": {
+        "id": "R2.2-within-chord-scale-traversal",
+        "name": "Within-chord-scale equivalents share notes (common-tone)",
+        "summary": "Moving between chord-scale equivalents is fluid; equivalents share notes by construction.",
+        "engine_payload": {
+          "kind": "VoiceMotion",
+          "preferred_order": [
+            "common-tone",
+            "stepwise-inner"
+          ]
+        },
+        "references": [
+          {
+            "source": "Greene, Ted. Modern Chord Progressions: Jazz and Classical Voicings for Guitar. Dale Zdenek Publications, 1976.",
+            "citation": "Inherent property of diatonic chord-scale derivation."
+          }
+        ]
+      },
+      "proposed_action": "remove_from_runtime_profile_keep_evidence",
+      "evidence_claim": "master.chord-scale-equivalence",
+      "note": "Shared scale membership does not imply that two chords share a sounding note or require a common-tone motion bias."
+    },
+    {
+      "path": "/masters/31/systems/1/modification_rules/1",
+      "old": {
+        "id": "R2.4-tune-wide-application",
+        "name": "Chord-scale equivalence applies tune-wide",
+        "summary": "Like Pass's R5.3 tune-wide alteration permission, Greene's chord-scale equivalence applies across the whole tune in a key.",
+        "engine_payload": {
+          "kind": "SubstitutionExpand",
+          "applies_to_contexts": [
+            "entire-tune"
+          ]
+        },
+        "references": [
+          {
+            "source": "Greene, Ted. Modern Chord Progressions: Jazz and Classical Voicings for Guitar. Dale Zdenek Publications, 1976.",
+            "citation": "Pervasive application throughout MCP's worked examples."
+          }
+        ]
+      },
+      "proposed_action": "remove_from_runtime_profile_keep_evidence",
+      "evidence_claim": "master.chord-scale-equivalence",
+      "note": "No tune-wide substitution expansion follows from these examples."
+    },
+    {
+      "path": "/masters/31/systems/1/modification_rules/0",
+      "old": {
+        "id": "R2.3-substitute-equivalent-for-written",
+        "name": "Substitute any chord-scale equivalent for the written chord",
+        "summary": "Any chord in a chord-scale equivalence class may substitute for any other. Broader than functional substitution.",
+        "engine_payload": {
+          "kind": "_pending:chord-scale-equivalence",
+          "scope": "per-chord"
+        },
+        "references": [
+          {
+            "source": "Greene, Ted. Modern Chord Progressions: Jazz and Classical Voicings for Guitar. Dale Zdenek Publications, 1976.",
+            "citation": "Distinguishing Greene's framework from functional-harmony substitution."
+          }
+        ]
+      },
+      "proposed_action": "remove_from_runtime_profile_keep_evidence",
+      "evidence_claim": "master.chord-scale-equivalence",
+      "note": "Do not grant any-to-any substitution from scale membership."
+    },
+    {
+      "path": "/masters/31/systems/2/modification_rules/1",
+      "old": {
+        "id": "R3.4-ii7-preferred-over-ivmaj7",
+        "name": "ii7 preferred over IVmaj7 in IV-V-I",
+        "summary": "IVmaj7's root-to-7 major-7 interval is strident; ii7's minor-7 interval is mild. Engine signal: rank ii7 voicings higher than IVmaj7 voicings for the IV function.",
+        "engine_payload": {
+          "kind": "SubstitutionExpand",
+          "preferred_for": "iv-function",
+          "preferred_value": "ii7"
+        },
+        "references": [
+          {
+            "source": "Greene, Ted. Modern Chord Progressions: Jazz and Classical Voicings for Guitar. Dale Zdenek Publications, 1976.",
+            "citation": "Existing PR #237 ii7-over-IVmaj7-substitution principle, sourced from MCP."
+          }
+        ]
+      },
+      "proposed_action": "remove_from_runtime_profile_keep_evidence",
+      "evidence_claim": "ii7-over-ivmaj7-substitution",
+      "note": "Do not rank ii7 above IVmaj7 from the historical observation or the shared pitch set with IV6."
+    },
+    {
+      "path": "/masters/31/systems/3/traversal_rules/3",
+      "old": {
+        "id": "R4.4-sequential-articulation",
+        "name": "Sequential articulation: bass plucked first, inner voices in sequence, melody on top",
+        "summary": "Technique rule — affects voicing texture without changing voicing shape.",
+        "engine_payload": {
+          "kind": "_pending:right-hand-technique-tag",
+          "sequence": "bass-then-inner-then-melody"
+        },
+        "references": [
+          {
+            "source": "Greene, Ted. Modern Chord Progressions: Jazz and Classical Voicings for Guitar. Dale Zdenek Publications, 1976.",
+            "citation": "Existing PR #237 sequential-articulation principle + Greene's 1995 letter to Bruce."
+          }
+        ]
+      },
+      "proposed_action": "remove_from_runtime_profile_keep_evidence",
+      "evidence_claim": "sequential-articulation",
+      "note": "No universal bass-first attack order. Keep later attacks and holds tied to individual diagrams."
+    },
+    {
+      "path": "/masters/31/systems/3/modification_rules/1",
+      "old": {
+        "id": "R4.6-high-harmonization-appetite",
+        "name": "High NCT-harmonization appetite (harmonize aggressively)",
+        "summary": "Greene's framework prefers to harmonize every melody note (or nearly every). Inverse of Pass's R4.2.",
+        "engine_payload": {
+          "kind": "NCTHarmonization",
+          "appetite": 0.85
+        },
+        "references": [
+          {
+            "source": "Greene, Ted. Chord Chemistry. Dale Zdenek Publications, 1971.",
+            "citation": "Pervasive across Greene's pedagogy."
+          }
+        ]
+      },
+      "proposed_action": "remove_from_runtime_profile_keep_evidence",
+      "evidence_claim": "master.inner-voice-counterpoint",
+      "note": "The lessons give examples with unharmonized melody notes; no near-universal harmonization mandate is established."
+    },
+    {
+      "path": "/masters/31/systems/3/modification_rules/0",
+      "old": {
+        "id": "R4.5-conversion-preserving-independence",
+        "name": "Conversion between voicings preserves voice independence",
+        "summary": "Greene's Conversion method (V-system R1.2) serves this rule — voicings should be reachable without breaking the multi-voice texture.",
+        "engine_payload": {
+          "kind": "_pending:inner-voice-counterpoint",
+          "preserve_independence": true
+        },
+        "references": [
+          {
+            "source": "Greene, Ted. Chord Chemistry. Dale Zdenek Publications, 1971.",
+            "citation": "Combined with V-system's Conversion table."
+          }
+        ]
+      },
+      "proposed_action": "remove_from_runtime_profile_keep_evidence",
+      "evidence_claim": "master.v-system",
+      "note": "Conversion describes spacing changes, not general independent-voice or voice-leading guarantees."
+    },
+    {
+      "path": "/masters/31/systems/3/preferences/0",
+      "old": {
+        "id": "P4-high-harmonization-appetite",
+        "name": "High NCT-harmonization appetite",
+        "summary": "Greene harmonizes almost every melody note — the opposite extreme from Pass.",
+        "engine_payload": {
+          "kind": "NCTHarmonization",
+          "appetite": 0.85
+        },
+        "references": [
+          {
+            "source": "Greene, Ted. Chord Chemistry. Dale Zdenek Publications, 1971.",
+            "citation": "Defining preference contrast with Pass."
+          }
+        ]
+      },
+      "proposed_action": "remove_from_runtime_profile_keep_evidence",
+      "evidence_claim": "master.inner-voice-counterpoint",
+      "note": "The asserted near-universal appetite and its numeric weight have no verified source basis."
+    },
+    {
+      "path": "/masters/31/systems/4/modification_rules/1",
+      "old": {
+        "id": "R5.3-symmetric-melody-harmonization",
+        "name": "Use symmetric planing to harmonize chromatic melody lines",
+        "summary": "When melody moves by a symmetric interval, planing the voicing by that interval is a natural harmonization.",
+        "engine_payload": {
+          "kind": "SymmetryMovement",
+          "drives": "melody-following"
+        },
+        "references": [
+          {
+            "source": "Greene, Ted. Modern Chord Progressions: Jazz and Classical Voicings for Guitar. Dale Zdenek Publications, 1976.",
+            "citation": "Corpus material on planing as harmonization technique."
+          }
+        ]
+      },
+      "proposed_action": "remove_from_runtime_profile_keep_evidence",
+      "evidence_claim": "master.symmetric-movement",
+      "note": "No general chromatic-melody planing rule follows from this source."
+    },
+    {
+      "path": "/masters/31/systems/4/modification_rules/0",
+      "old": {
+        "id": "R5.2-symmetric-related-substitution",
+        "name": "Substitute symmetric-related voicing for written voicing",
+        "summary": "Within a symmetric movement class, any of the symmetric-related voicings can substitute.",
+        "engine_payload": {
+          "kind": "SubstitutionExpand",
+          "via": "symmetric-class"
+        },
+        "references": [
+          {
+            "source": "Greene, Ted. Modern Chord Progressions: Jazz and Classical Voicings for Guitar. Dale Zdenek Publications, 1976.",
+            "citation": "Chapter 6 worked examples."
+          }
+        ]
+      },
+      "proposed_action": "remove_from_runtime_profile_keep_evidence",
+      "evidence_claim": "master.symmetric-movement",
+      "note": "Pitch-set recurrence does not by itself authorize replacing the written chord."
+    },
+    {
+      "path": "/masters/31/systems/4/members",
+      "old": [
+        {
+          "id": "whole-tone-planing",
+          "name": "Whole-tone planing (6-cycle)"
+        },
+        {
+          "id": "minor-third-planing",
+          "name": "Minor-third planing (4-cycle)"
+        },
+        {
+          "id": "major-third-planing",
+          "name": "Major-third planing (3-cycle)"
+        },
+        {
+          "id": "half-step-planing",
+          "name": "Half-step planing (chromatic)"
+        }
+      ],
+      "proposed": [
+        {
+          "id": "dim7-minor-third-recurrence",
+          "name": "Diminished seventh: three-fret recurrence"
+        },
+        {
+          "id": "aug-major-third-recurrence",
+          "name": "Augmented: four-fret recurrence"
+        }
+      ],
+      "evidence_claim": "master.symmetric-movement"
+    },
+    {
+      "path": "/masters/31/systems/4/traversal_rules/0",
+      "old": {
+        "id": "R5.1-plane-the-chord-shape",
+        "name": "Plane the chord shape by symmetric interval",
+        "summary": "Move all voices by the symmetric interval to produce the next voicing.",
+        "engine_payload": {
+          "kind": "SymmetryMovement",
+          "cycle_length_per_interval": {
+            "whole-tone": 6,
+            "minor-third": 4,
+            "major-third": 3,
+            "half-step": 12
+          }
+        },
+        "references": [
+          {
+            "source": "Greene, Ted. Modern Chord Progressions: Jazz and Classical Voicings for Guitar. Dale Zdenek Publications, 1976.",
+            "citation": "Chapter 6 'Moving Voices'."
+          }
+        ]
+      },
+      "proposed": {
+        "id": "R5.1-plane-the-chord-shape",
+        "name": "Document quality-specific pitch recurrence",
+        "summary": "Diminished seventh repeats after three frets; augmented repeats after four. Neither establishes arbitrary nonfunctional shape motion.",
+        "engine_payload": {
+          "kind": "_pending:quality-specific-recurrence"
+        }
+      },
+      "evidence_claim": "master.symmetric-movement",
+      "note": "Keep the stable rule ID for review; replace the generic action with a pending placeholder, not a new executable operation."
+    }
+  ]
+}
