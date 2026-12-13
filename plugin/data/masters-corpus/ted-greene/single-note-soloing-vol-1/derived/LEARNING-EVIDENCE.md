@@ -25,7 +25,7 @@ Page numbers in this section are printed folios.
 | The Type 3 substitution reads `D49`; a p. 131 arrow substitutes the sharp ninth for a natural ninth. | The former is `DΔ9`, an accompaniment option for D six-nine (p. 105). The latter marks G-flat, the flat ninth over F, as an alternate or addition to the sharp ninth in the arpeggio material (p. 131). Neither is a general voicing rule. |
 | Every run should be repeated an octave higher, and Area 5A follows Area 5. | Same-position octave directions attach to selected phrases (e.g., pp. 119–121, 124–125, 130). Area 4A has no Type 3 (p. 118). Later studies are Areas 6, 7 and 7A, followed by higher-register arpeggios (pp. 123–134). |
 
-The checked-in rule records mix printed and physical coordinates. In the 46-row check, 28 cite the matching printed page, nine match only the physical leaf, and nine match neither. Twenty-three chapter numbers differ from the source and one item is in front matter rather than Chapter I. These notes correct the editorial account; they do not change or approve the legacy rules.
+The checked-in rule records mix printed and physical coordinates. In the 46-row check, 28 cite the matching printed page, nine match only the physical leaf, and nine match neither. Twenty-three chapter numbers differ from the source and one item is in front matter rather than Chapter I. The original review counted these mismatches against the legacy file. The draft rule revision below corrects the stored locators and removes unsupported general-purpose actions from the executable list.
 
 ## Provisional master themes
 
@@ -34,6 +34,16 @@ The checked-in rule records mix printed and physical coordinates. In the 46-row 
 3. Change attack and rhythmic feel without losing the principal note or the pulse.
 4. Keep the progression steady when comparing new colors, then try the same idea in another key.
 
-Existing corpus chapters, summaries, derived rules and app behavior are unchanged. This sidecar contains no scan, copied prose, diagram transcription, notation, tablature or private voicing data.
+The draft changes the rule source record only; existing chapters, summaries, runtime code, published bundles and app behavior are unchanged. This sidecar contains no scan, copied prose, diagram transcription, notation, tablature or private voicing data.
 
 Related: #527, #638, #639.
+
+## Draft rule changes
+
+The rule file now uses one-based physical PDF pages in `source_page` and separately records printed folios, chapter labels and block IDs. Of 46 legacy records, 18 retain their existing decision fields; 28 become source-linked `source_review_notes` outside `engine_rules`. This preserves the lesson without presenting a local exercise, optional practice instruction or historical description as an executable constraint. No new runtime predicates or action fields were invented.
+
+- Printed p. 59: third/eleventh placement is a listening guide, not a rule requiring either pitch. Runs with both or neither may work over either dominant group.
+- Printed pp. 105, 111 and 131: use D major ninth as a local alternative for D6/9; treat the fingertip reminder as local; treat the flat ninth as a replacement for or addition to the sharp ninth in the marked arpeggio. These three examples are not generic voicing rules.
+- Printed p. 94: membership requires at least one named alteration, not all four; specific scale types still have distinct compatibility.
+
+JSON Schema and source-block checks verify the file structure, relative locators and partition. A content review is still distinct from consumer tests or deployment. Do not infer that a retained decision field has been tested in the app.
