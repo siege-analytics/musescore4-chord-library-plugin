@@ -1,0 +1,508 @@
+{
+  "baseline": {
+    "commit": "46d0e7604dff64e0dcbbce834ba9b1c5bee5c61d",
+    "registry": "plugin/data/masters.json",
+    "registry_sha256": "cae650c65787c39db1b5c3e563fb691271f8c8b92592dcb412ad20b20a9b9d87",
+    "master": "benson",
+    "work": "method-vol-2-advanced-harmony"
+  },
+  "review_only": true,
+  "applied_to_live": false,
+  "rule_changes": [
+    {
+      "system": "benson:method-vol-2-advanced-harmony:harmonic-region-substitution",
+      "kind": "modification_rules",
+      "rule": "lydian-dominant-tension-rule",
+      "before": "Any dominant 7th that is not the V degree or a tritone substitution is treated as lydian dominant and tensioned with 9, 13, or #11.",
+      "after": "The opening lesson offers 9, 13 and #11 as the default color for a dominant outside the V or tritone-substitute role; it explicitly allows exceptions, especially in modal harmony. Distinguish this palette from the later quartal-application rule.",
+      "source": {
+        "chapter": 1,
+        "printed": [
+          2
+        ],
+        "pdf": [
+          21
+        ]
+      }
+    },
+    {
+      "system": "benson:method-vol-2-advanced-harmony:harmonic-region-substitution",
+      "kind": "modification_rules",
+      "rule": "tritone-sub-voicing-adjustment",
+      "before": "When a tritone substitute does not sound well with its original tension, both the tritone chord's extension and the preceding II chord's voicing must be adjusted together.",
+      "after": "If the mechanical tritone substitute clashes, review its extension and nearby voice leading. In the worked major example the preceding ii is revoiced as well; the minor example retains its preceding half-diminished grip.",
+      "source": {
+        "chapter": 1,
+        "printed": [
+          13,
+          14,
+          17
+        ],
+        "pdf": [
+          32,
+          33,
+          36
+        ]
+      }
+    },
+    {
+      "system": "benson:method-vol-2-advanced-harmony:harmonic-region-substitution",
+      "kind": "modification_rules",
+      "rule": "melodic-minor-v-degree-prohibition",
+      "before": "The V degree of a melodic minor scale may not substitute for the dominant chord in a cadence when it shares the same root as the tonic, as this obliterates the cadential function.",
+      "after": "The V of the minor-subdominant melodic-minor family is not always a usable substitute. The C-major example avoids replacing G7 with C7 from F melodic minor because C7 shares the tonic root and removes the intended approach.",
+      "source": {
+        "chapter": 2,
+        "printed": [
+          40
+        ],
+        "pdf": [
+          59
+        ]
+      }
+    },
+    {
+      "system": "benson:method-vol-2-advanced-harmony:harmonic-region-substitution",
+      "kind": "modification_rules",
+      "rule": "parallel-mode-exercise-major-anchor",
+      "before": "In parallel-mode exercises, the first chord of any sequence must always be drawn from the major key; subsequent chords may be borrowed from the parallel minor.",
+      "after": "In the opening parallel-major/minor exercise, keep the first chord in major and draw later chords from the parallel minor. This is an exercise constraint, not a general rule for modal interchange; the advanced exercise varies it.",
+      "source": {
+        "chapter": 1,
+        "printed": [
+          29,
+          30,
+          31,
+          33,
+          34
+        ],
+        "pdf": [
+          48,
+          49,
+          50,
+          52,
+          53
+        ]
+      }
+    },
+    {
+      "system": "benson:method-vol-2-advanced-harmony:harmonic-region-substitution",
+      "kind": "traversal_rules",
+      "rule": "modal-interchange-column-traversal",
+      "before": "Each scale degree permits substitution only from specific columns of the modal interchange table, defining the allowed traversal paths between parallel-mode chords.",
+      "after": "The theoretical table groups columns I, III and VI for tonic-degree substitutions and II, IV, V and VII for the other degree examples. It illustrates possibilities with major and minor guides; placement and melody still matter.",
+      "source": {
+        "chapter": 1,
+        "printed": [
+          28,
+          29,
+          30,
+          31
+        ],
+        "pdf": [
+          47,
+          48,
+          49,
+          50
+        ]
+      }
+    },
+    {
+      "system": "benson:method-vol-2-advanced-harmony:harmonic-region-substitution",
+      "kind": "traversal_rules",
+      "rule": "diminished-minor-third-traversal",
+      "before": "Any diminished chord may be replaced by the diminished chord a minor third higher (or lower), cycling through four equivalent options.",
+      "after": "A fully diminished seventh pitch set has four minor-third rotations. This symmetry does not extend to half-diminished chords, to diminished triads as full pitch sets, or to grips with extra tones.",
+      "source": {
+        "chapter": 1,
+        "printed": [
+          19
+        ],
+        "pdf": [
+          38
+        ]
+      }
+    },
+    {
+      "system": "benson:method-vol-2-advanced-harmony:harmonic-region-substitution",
+      "kind": "traversal_rules",
+      "rule": "vii7-leading-tone-substitution",
+      "before": "The VII7 chord may substitute for V7 because all its notes are half-steps away from the notes of the tonic chord, creating strong voice-leading tension and resolution.",
+      "after": "The B7-to-C6 example substitutes VII7 for V7 by close voice leading: B to C, F# to G and D# to E are semitone motions, while A is held. Do not describe every voice as moving.",
+      "source": {
+        "chapter": 1,
+        "printed": [
+          20
+        ],
+        "pdf": [
+          39
+        ]
+      }
+    },
+    {
+      "system": "benson:method-vol-2-advanced-harmony:harmonic-region-substitution",
+      "kind": "traversal_rules",
+      "rule": "all-dominant-turnaround-traversal",
+      "before": "In a turnaround sequence, every chord is made dominant with varying voicings, each resolving to the next dominant until the final resolution to tonic.",
+      "after": "A chain of dominants leading back to tonic is an optional turnaround treatment, illustrated in the C- and G-major casebooks. It does not replace the regular turnaround forms in either key or define all blues turns.",
+      "source": {
+        "chapter": 3,
+        "printed": [
+          63,
+          69,
+          83
+        ],
+        "pdf": [
+          82,
+          88,
+          102
+        ]
+      }
+    },
+    {
+      "system": "benson:method-vol-2-advanced-harmony:harmonic-region-substitution",
+      "kind": "traversal_rules",
+      "rule": "dual-root-position-learning",
+      "before": "Every voicing concept and cadence pattern must be internalized in both 5th-string and 6th-string root positions for complete fretboard coverage.",
+      "after": "Practice cadences and related shapes from both fifth- and sixth-string reference roots; the C/G and Cm/Gm sets illustrate different string positions. Do not require a duplicate grip on both string sets for every example.",
+      "source": {
+        "chapter": 1,
+        "printed": [
+          11,
+          12
+        ],
+        "pdf": [
+          30,
+          31
+        ]
+      }
+    },
+    {
+      "system": "benson:method-vol-2-advanced-harmony:quartal-voicing",
+      "kind": "modification_rules",
+      "rule": "non-family-chord-voice-leading-override",
+      "before": "A chord from outside the established voicing family may replace an expected chord when voice-leading logic produces a better result, as an explicit exception to family coherence.",
+      "after": "A specific F melodic minor example accepts an outside-family grip because it connects well. Treat it as an example of a local voice-leading choice, not an unrestricted engine override.",
+      "source": {
+        "chapter": 6,
+        "printed": [
+          277
+        ],
+        "pdf": [
+          296
+        ]
+      }
+    }
+  ],
+  "usage_note_changes": [
+    {
+      "key": [
+        "dom7",
+        "all-dominant-turnaround"
+      ],
+      "before": {
+        "narrative": "In a turnaround progression in Brazilian or blues contexts, every chord 'become[s] dominant with different voicings. Each dominant chord is leading to the next chord until it finally leads to the tonic key (I)' (Ch. 4, p. 83). This all-dominant technique is a structural rule for a specific genre context, not a general substitution. Each dominant chord uses varied voicings to maintain forward motion.",
+        "references": [
+          {
+            "source": "method-vol-2-advanced-harmony",
+            "citation": "Ch. 3, p. 69; Ch. 4, p. 83"
+          }
+        ]
+      },
+      "after": {
+        "narrative": "The book illustrates an optional chain of successive dominant colors in two major turnaround catalogs. It describes a stylistic device, not a requirement for Brazilian music or blues.",
+        "references": [
+          {
+            "source": "method-vol-2-advanced-harmony",
+            "citation": "Ch. 3, printed 69, 83; PDF 88, 102"
+          }
+        ]
+      },
+      "source": {
+        "chapter": 3,
+        "printed": [
+          69,
+          83
+        ],
+        "pdf": [
+          88,
+          102
+        ]
+      }
+    },
+    {
+      "key": [
+        "dom7b9",
+        "fake-diminished-substitute"
+      ],
+      "before": {
+        "narrative": "A dom7(b9) chord with its root removed is the structural basis of the Fake Diminished category: 'This type of diminished chord can be analyzed as an inverted dominant 7th (b9) chord' (Ch. 2, p. 19). The root note is omitted because 'there is no need for it,' and the remaining notes form a diminished chord that substitutes directly for V7. All four inversions are available due to diminished symmetry.",
+        "references": [
+          {
+            "source": "method-vol-2-advanced-harmony",
+            "citation": "Ch. 2, p. 19"
+          }
+        ]
+      },
+      "after": {
+        "narrative": "The four illustrated fully diminished seventh grips rotate the rootless pitch set of the donor dominant-flat-nine. They are not inversions of a complete five-note dominant-flat-nine spelling.",
+        "references": [
+          {
+            "source": "method-vol-2-advanced-harmony",
+            "citation": "Ch. 1, printed 19; PDF 38"
+          }
+        ]
+      },
+      "source": {
+        "chapter": 1,
+        "printed": [
+          19
+        ],
+        "pdf": [
+          38
+        ]
+      }
+    },
+    {
+      "key": [
+        "dom7",
+        "tritone-substitution"
+      ],
+      "before": {
+        "narrative": "A dominant 7th may be replaced by the dominant 7th a tritone away: 'if the chord is G7, the replacement will be Db7. The reason we can do this exchange is that both have the same tritone' (Ch. 1, p. 13). When the substitute does not sound well, both the substitute's tension and the preceding II chord's voicing must be adjusted together (Ch. 1, p. 14).",
+        "references": [
+          {
+            "source": "method-vol-2-advanced-harmony",
+            "citation": "Ch. 1, pp. 13–14"
+          }
+        ]
+      },
+      "after": {
+        "narrative": "G7 and Db7 share guide tones. In the worked major cadence a replacement extension and ii voicing are adjusted together; the minor example shows a substitution that leaves adjacent chords in place.",
+        "references": [
+          {
+            "source": "method-vol-2-advanced-harmony",
+            "citation": "Ch. 1, printed 13, 14, 17; PDF 32, 33, 36"
+          }
+        ]
+      },
+      "source": {
+        "chapter": 1,
+        "printed": [
+          13,
+          14,
+          17
+        ],
+        "pdf": [
+          32,
+          33,
+          36
+        ]
+      }
+    },
+    {
+      "key": [
+        "dom7",
+        "dominant-v-minor-mixolydian-prohibition"
+      ],
+      "before": {
+        "narrative": "Mixolydian quartal voicings may not be used on the V chord of a minor cadence: 'we can use all the possibilities we have learned for dominant 7th chords, except with the mixolydian chord voicings, which can only be used when they are leading to major chords' (Ch. 7, p. 279). This restriction distinguishes minor-cadence V7 treatment from its major-cadence counterpart.",
+        "references": [
+          {
+            "source": "method-vol-2-advanced-harmony",
+            "citation": "Ch. 7, p. 279"
+          }
+        ]
+      },
+      "after": {
+        "narrative": "In the minor-cadence quartal lesson, the authors reserve their Mixolydian-derived V voicings for major resolutions. This is guidance about that voicing recipe, not a universal theory rule.",
+        "references": [
+          {
+            "source": "method-vol-2-advanced-harmony",
+            "citation": "Ch. 6, printed 279; PDF 298"
+          }
+        ]
+      },
+      "source": {
+        "chapter": 6,
+        "printed": [
+          279
+        ],
+        "pdf": [
+          298
+        ]
+      }
+    },
+    {
+      "key": [
+        "dom7",
+        "dominant-v-mixolydian-major-only"
+      ],
+      "before": {
+        "narrative": "Mixolydian quartal voicings on the V chord are permitted only when resolving to a major tonic: 'mixolydian chord voicings can only be used when they are leading to major chords' (Ch. 7, p. 279). This is the affirmative counterpart to the minor-cadence prohibition and defines the precise context in which unaltered mixolydian color is safe to deploy.",
+        "references": [
+          {
+            "source": "method-vol-2-advanced-harmony",
+            "citation": "Ch. 7, p. 279"
+          }
+        ]
+      },
+      "after": {
+        "narrative": "For the book’s quartal cadence recipe the Mixolydian-derived V voicings are paired with major resolutions, in contrast with the minor example.",
+        "references": [
+          {
+            "source": "method-vol-2-advanced-harmony",
+            "citation": "Ch. 6, printed 279; PDF 298"
+          }
+        ]
+      },
+      "source": {
+        "chapter": 6,
+        "printed": [
+          279
+        ],
+        "pdf": [
+          298
+        ]
+      }
+    },
+    {
+      "key": [
+        "dom7#11",
+        "lydian-dominant-unresolved-only"
+      ],
+      "before": {
+        "narrative": "Lydian dominant (dom7#11 / mixolydian #4) voicings 'can only be used over dominant 7th chords that are not leading to any other chord. The only exception is when we have a sequence of many dominant 7th chords one after another' (Ch. 7, p. 279). This restricts lydian dominant to terminal or chained dominant contexts and prohibits it on resolving V7 chords.",
+        "references": [
+          {
+            "source": "method-vol-2-advanced-harmony",
+            "citation": "Ch. 7, p. 279"
+          }
+        ]
+      },
+      "after": {
+        "narrative": "The minor-cadence quartal lesson distinguishes the unresolved Lydian dominant application from the stated exception for a series of successive dominants. It is not a blanket ban on #11 chord tones.",
+        "references": [
+          {
+            "source": "method-vol-2-advanced-harmony",
+            "citation": "Ch. 6, printed 279; PDF 298"
+          }
+        ]
+      },
+      "source": {
+        "chapter": 6,
+        "printed": [
+          279
+        ],
+        "pdf": [
+          298
+        ]
+      }
+    },
+    {
+      "key": [
+        "dom7#11",
+        "lydian-dominant-on-resolving-v-prohibition"
+      ],
+      "before": {
+        "narrative": "Lydian dominant (mixolydian #4) voicings must not be used on a dominant 7th chord that is resolving to another chord, as this creates an incorrect application: 'A dominant chord that is used incorrectly most of the time is the lydian dominant (also called mixolydian #4). It can only be used over dominant 7th chords that are not leading to any other chord' (Ch. 7, p. 279).",
+        "references": [
+          {
+            "source": "method-vol-2-advanced-harmony",
+            "citation": "Ch. 7, p. 279"
+          }
+        ]
+      },
+      "after": {
+        "narrative": "For the Lydian-dominant quartal treatment, the authors normally avoid a resolving dominant but explicitly allow a chain of successive dominants. A printed #11 on a tritone substitute does not by itself assert this whole scale treatment.",
+        "references": [
+          {
+            "source": "method-vol-2-advanced-harmony",
+            "citation": "Ch. 6, printed 279; PDF 298"
+          }
+        ]
+      },
+      "source": {
+        "chapter": 6,
+        "printed": [
+          279
+        ],
+        "pdf": [
+          298
+        ]
+      }
+    },
+    {
+      "key": [
+        "min7b5",
+        "subdominant-ii-quartal-voicing"
+      ],
+      "before": {
+        "narrative": "Over a D half-diminished chord, three quartal chord families are available: 'Two of them are derived from two different major scales: Eb major and Db major, and the last one is derived from a melodic minor scale: F melodic minor' (Ch. 7, p. 275). The Db major family requires a harmonic reframing of Dø as D7(#9) via blues/tritone substitution logic before its mixolydian quartal voicings apply.",
+        "references": [
+          {
+            "source": "method-vol-2-advanced-harmony",
+            "citation": "Ch. 7, p. 275"
+          }
+        ]
+      },
+      "after": {
+        "narrative": "D half-diminished takes an Eb-major (Locrian) color or F-melodic-minor (Locrian natural 2) color. In the separately transformed example, D7(#9) is replaced by Ab7(13), whose Mixolydian relation to Db major supplies the new quartal family. The latter is not asserted as a direct D-half-diminished scale.",
+        "references": [
+          {
+            "source": "method-vol-2-advanced-harmony",
+            "citation": "Ch. 6, printed 275, 276, 277; PDF 294, 295, 296"
+          }
+        ]
+      },
+      "source": {
+        "chapter": 6,
+        "printed": [
+          275,
+          276,
+          277
+        ],
+        "pdf": [
+          294,
+          295,
+          296
+        ]
+      }
+    },
+    {
+      "key": [
+        "min7b5",
+        "subdominant-ii-lower-note-caution"
+      ],
+      "before": {
+        "narrative": "When applying quartal voicings over a half-diminished chord, 'be careful of the lower notes. They can make the chord sound undesirable' (Ch. 7, p. 275). When lower notes cause muddiness, the remedy is to 'take out the lower note and play a 3 note quartal voicing' (Ch. 7, p. 276).",
+        "references": [
+          {
+            "source": "method-vol-2-advanced-harmony",
+            "citation": "Ch. 7, pp. 275–276"
+          }
+        ]
+      },
+      "after": {
+        "narrative": "In the D-half-diminished quartal examples, lower notes can muddy some grips. In those cases the reader can test dropping the lowest note to get a three-note voicing.",
+        "references": [
+          {
+            "source": "method-vol-2-advanced-harmony",
+            "citation": "Ch. 6, printed 275, 276; PDF 294, 295"
+          }
+        ]
+      },
+      "source": {
+        "chapter": 6,
+        "printed": [
+          275,
+          276
+        ],
+        "pdf": [
+          294,
+          295
+        ]
+      }
+    }
+  ]
+}
