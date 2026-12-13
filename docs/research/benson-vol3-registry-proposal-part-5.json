@@ -1,0 +1,21 @@
+{
+  "review_only": true,
+  "applied_to_live": false,
+  "baseline": {
+    "commit": "46d0e7604dff64e0dcbbce834ba9b1c5bee5c61d",
+    "registry": "plugin/data/masters.json",
+    "registry_sha256": "cae650c65787c39db1b5c3e563fb691271f8c8b92592dcb412ad20b20a9b9d87",
+    "master": "benson",
+    "work": "method-vol-3-technique-arpeggios"
+  },
+  "engine_scope": "Leaves engine payloads unchanged. Candidate text must not be interpreted as runtime validation or executable constraints.",
+  "part": 5,
+  "operations": [
+    {"target": {"level": "usage-note", "key": ["dom7", "rest-stroke-clarity"], "field": "narrative"}, "before": "Over dominant 7th blues patterns, rest stroke picking technique is prescribed for equality and clarity of melodic articulation: \"This picking technique is one of the most important because it gives equality and clarity\" (Ch. 2, p. 14). The 6-note blues pattern exercise specifically requires rest stroke: \"It is a great exercise to practice the rest stroke picking technique...everytime you use a down stroke it should rest on the next string\" (Ch. 4, p. 131).", "after": "The rest-stroke drill demonstrates bringing the downstroke to rest on the next string and combining this articulation with sweeps. It does not prescribe rest stroke for all dominant or blues patterns.", "source": [{"chapter": 1, "printed": [15, 16], "pdf": [34, 35]}]},
+    {"target": {"level": "usage-note", "key": ["dom7", "rest-stroke-clarity"], "field": "references"}, "before": [{"source": "Ch. 2, p. 14", "citation": "This picking technique is one of the most important because it gives equality and clarity"}, {"source": "Ch. 4, p. 131", "citation": "everytime you use a down stroke it should rest on the next string"}], "after": [{"source": "method-vol-3-technique-arpeggios", "citation": "Ch. 1, printed 15, 16; PDF 34, 35"}], "source": [{"chapter": 1, "printed": [15, 16], "pdf": [34, 35]}]},
+    {"target": {"level": "usage-note", "key": ["dom7", "inverted-hammer-on-upstroke-replace"], "field": "narrative"}, "before": "In dominant 7th arpeggio passages, the inverted hammer-on replaces upstrokes as a functional substitution technique: \"Inverted hammer on is a technique very similar to the pull off. However, instead of pulling [off]...it replaces upstrokes\" (Ch. 2, p. 24). This enables sweep-based arpeggio execution that maintains hand coordination.", "after": "The Chapter 1 articulation examples show an inverted hammer-on taking the place of some upstrokes. This is a physical device, not specific to a dominant chord quality.", "source": [{"chapter": 1, "printed": [24], "pdf": [43]}]},
+    {"target": {"level": "usage-note", "key": ["dom7", "inverted-hammer-on-upstroke-replace"], "field": "references"}, "before": [{"source": "Ch. 2, p. 24", "citation": "Inverted hammer on is a technique very similar to the pull off. However, instead of pulling...it replaces upstrokes"}], "after": [{"source": "method-vol-3-technique-arpeggios", "citation": "Ch. 1, printed 24; PDF 43"}], "source": [{"chapter": 1, "printed": [24], "pdf": [43]}]},
+    {"target": {"level": "usage-note", "key": ["maj7", "sweep-picking-medium-fast-tempo"], "field": "narrative"}, "before": "Sweep picking technique for maj7 arpeggio passages is suited to medium or fast tempos where the melody calls for sweeping direction across strings: \"Normally this type of technique is used for medium or fast tempos, when the melody is [suited to sweeping]\" (Ch. 2, p. 6). Practice must follow exact notated fingering and picking to develop hand coordination.", "after": "The sweep exercise favors medium and fast ascending lines with specific descending variants. This practice instruction does not depend on a major seventh chord.", "source": [{"chapter": 1, "printed": [7, 8], "pdf": [26, 27]}]},
+    {"target": {"level": "usage-note", "key": ["maj7", "sweep-picking-medium-fast-tempo"], "field": "references"}, "before": [{"source": "Ch. 2, p. 6", "citation": "Normally this type of technique is used for medium or fast tempos, when the melody is"}], "after": [{"source": "method-vol-3-technique-arpeggios", "citation": "Ch. 1, printed 7, 8; PDF 26, 27"}], "source": [{"chapter": 1, "printed": [7, 8], "pdf": [26, 27]}]}
+  ]
+}
