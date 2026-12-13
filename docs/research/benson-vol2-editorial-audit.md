@@ -31,7 +31,7 @@ The audit maps all seven chapters, printed 1–302/PDF 20–321. The checkpoint 
 ## Files
 
 - [benson-vol2-chapter-map.json](benson-vol2-chapter-map.json): verified contents and dual locators.
-- [benson-vol2-paragraph-page-checkpoint.json](benson-vol2-paragraph-page-checkpoint.json): page-level coverage and block observations; structural-only rows are intentional.
+- Page-level checkpoint: [1–54](benson-vol2-checkpoint-part-1.json), [55–108](benson-vol2-checkpoint-part-2.json), [109–162](benson-vol2-checkpoint-part-3.json), [163–216](benson-vol2-checkpoint-part-4.json), [217–270](benson-vol2-checkpoint-part-5.json), [271–322](benson-vol2-checkpoint-part-6.json). Join the six `pages` arrays in order to recover the full checkpoint; structural-only rows are intentional.
 - The proposed book and chapter summaries below are review copies. This sidecar deliberately does not overlap with the live summary file changed in draft #649.
 - [benson-vol2-registry-proposal.json](benson-vol2-registry-proposal.json): 10 rule-summary and 9 usage-note replacements sourced to the book and pinned to the develop snapshot. Exact before-state matching and inverse replay passed locally. This file does not apply the replacements; the registry and app are unchanged.
 
