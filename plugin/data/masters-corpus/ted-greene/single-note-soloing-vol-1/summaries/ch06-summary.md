@@ -2,14 +2,17 @@
 run_id: 2026-05-28T15-05-20-greene-single-note-soloing-vol-1
 stage: s3
 source_pdf: Greene, Ted - Jazz Guitar Single Note Soloing, Vol 1 (1992).pdf
-source_pages: 106-120
-model: claude-haiku
-extracted_at: 2026-05-29T06:39:55+00:00
+legacy_extraction_model: claude-haiku
+legacy_extracted_at: 2026-05-29T06:39:55+00:00
+source_pages: 85-96
+printed_pages: 82-93
 schema_version: 0.1
 ---
 
-# Chapter 6 — THE OVERTONE DOMINANT SCALE: Nature's Overtone Series; Group-3 Dominants; Chord Forms; Overtone Dominant Arpeggios and Runs; Combining Scales in One Position
+# Chapter 6: The Overtone Dominant Scale
 
-_Distillation; backed by `chapters/ch06.md`._
+Printed pp. 82-93 (PDF pp. 85-96).
 
-Chapter 6 is dominated by notated exercises (arpeggios, scalar runs, and chord forms across the altered dominant Types 1, 2, and 3 in fingerboard Areas 2-4) with brief marginal prose directives rather than expository passages. The load-bearing prose consists of standing practice rules: a substitution allowance (A7+ for A7#9+, D49 for D6/9) that applies across all subsequent Type 3 pages, instructions to finger Em9 runs in the 5th position as well, a note that arpeggio tones can move to the 5th and 4th strings, and a left-hand technique reminder against tip-of-finger placement. Greene's characteristic move visible in the chapter is the bracketed, hand-annotated style of pedagogy — terse rules attached to specific exercises rather than discursive explanation — which assumes the framework established in earlier chapters and trusts the student to apply it. No new theoretical terminology is introduced; the chapter is the practical realization of the Overtone Dominant / Group-3 framework defined earlier.
+Greene raises the fourth of the dominant seventh scale and relates that color to the overtone series. He describes a third group of dominant chords, with some ordinary dominants shared by Group 1. In the upper extensions, the ninth, sharp eleventh and thirteenth form a major triad a whole step above the root, which Greene offers as an optional way to hear the sound. He carries forward the work on arpeggios, positions and phrasing, and asks readers to work out sustained-note choices by ear rather than supplying another table.
+
+Evidence: `p085.b02`, `p085.b08`, `p085.b10`, `p086.b01`, `p086.b03`, `p086.b04`, `p086.b05`, `p086.b08`. See [chapter IDs overtone and block locators](../derived/learning-evidence.json).
