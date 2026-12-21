@@ -1,0 +1,28 @@
+# Benson and Farrell, Volume 4: editorial audit
+
+The audited copy of *The George Benson Method, Volume 4* credits George Benson and Peter Farrell and carries a 2019 Jupiter Musical Group copyright (PDF leaf 15). This identifies the edition, not necessarily the first publication. The contents are on PDF leaves 17–18 and the symbol legend on leaf 19. Printed pp. 1–352 correspond to PDF leaves 20–371; leaf 372 is the back cover. Page numbers below refer to printed pages unless noted otherwise.
+
+## Proposed book summary
+
+The volume begins with where a line wants to land and how to approach that pitch: by scale steps, chromatic steps or an enclosure from both sides. Next, it builds lines for Dorian and Mixolydian settings from familiar chord shapes, connects those shapes across the fretboard and breaks up their rhythmic regularity. The final chapter puts harmonic-minor material in a dominant-to-tonic setting. Diminished and augmented cells, chromatic approaches and altered chord fragments expand the available lines. In all three chapters, a pattern may need a different accent, entry or landing when the harmony changes.
+
+## Proposed chapter summaries
+
+| Chapter | Printed | PDF | Replacement summary |
+| --- | ---: | ---: | --- |
+| 1. Target Tones & Approach Tones | 1–143 | 20–162 | Distinguish a target from the notes that lead into it. Compare single and extended scale approaches, chromatic paths, and enclosures that combine material above and below a pitch. The catalogs let a player compare landing tones and chord backgrounds; the conditional and rejected examples illustrate a specific harmonic or melodic effect rather than a universal list of forbidden pitches. |
+| 2. Dorian & Mixolydian Single Line Ideas | 144–234 | 163–253 | Reuse and adapt Cmaj7 and Fmaj7 vocabulary in D Dorian, then rework endings for the dominant. The optional raised seventh can point toward D. Learn the five guide zones in each key, connect nearby shapes, and use rhythmic variation and chromatic pickups to turn chord fragments into phrases. Recheck the accents and destination when applying the same pitch collection to a different chord. |
+| 3. Harmonic Minor Single Line Ideas | 235–352 | 254–371 | Apply harmonic-minor material to a dominant without assuming it also defines the tonic quality. Learn the Cm(maj7) and E-flat augmented-major-seventh guide shapes, then study diminished-seventh and augmented-triad rotations and chromatic approaches in both directions. Use chord-family fragments, selected altered substitutions and inversions as melodic resources within a line that lands on the actual destination chord. |
+
+## Corrections that change how the material is read
+
+- **Target versus approach (pp. 1, 21–24 and 144–146).** The enclosures can use a four-note chromatic component even though it is not a separate top-level chromatic subtype. The C7 examples caution against the sound of an emphasized major seventh in those settings, not every use as a passing pitch. The plain-G7 rewrite changes the C landing to B; C can be a chord tone over Gsus. Do not use one example as a pitch blacklist.
+- **Source headings and chord labels (pp. 238–245, 309 and 336).** The p. 245 transition refers back to A minor, but the preceding material already sets out C harmonic minor and its E-flat relative. The chart on p. 309 labels A-flat major seventh V; the source's explanation and p. 336 identify it as VI, or flat VI when measured from the parallel major scale. The E-flat guide is an augmented major-seventh chord, not major seventh sharp eleven. The D half-diminished passing chord is degree two, not seven. The proposed text corrects those descriptions without renaming the corresponding lookup keys.
+- **Different kinds of symmetry (pp. 246 and 281).** The four fully diminished-seventh rotations share B–D–F–A-flat and can describe a rootless G7 flat nine. The three augmented-triad rotations share E-flat/D-sharp–G–B. These are pitch-set equivalences, not a claim that the rotations have the same contour or function in every phrase.
+- **Directions and playing choices (pp. 260–261, 271–273 and 285).** The diminished chapter does not require ascending chromatics. The p. 273 phrase combines both directions. The p. 261 warning about A natural appears in the dominant exercise and allows careful Dorian use on the Cm7 destination. The lateral shapes on p. 285 support alternate picking; the lesson also permits sweep alternatives.
+
+## Evidence and review scope
+
+The [chapter map](benson-vol4-chapter-map.json) records both coordinate systems. The page inventory runs through [part 1](benson-vol4-checkpoint-part-1.json), [part 2](benson-vol4-checkpoint-part-2.json), [part 3](benson-vol4-checkpoint-part-3.json), [part 4](benson-vol4-checkpoint-part-4.json), [part 5](benson-vol4-checkpoint-part-5.json) and [part 6](benson-vol4-checkpoint-part-6.json). It distinguishes 39 instructional text leaves, 31 dividers, 282 example inventories and 20 cover/front/back leaves. Twenty selected leaves received visual checks. The inventory is not a full note, tab, diagram or fingering transcription and does not verify audio or playability.
+
+The registry proposal is split into [part 1](benson-vol4-registry-proposal-part-1.json), [part 2](benson-vol4-registry-proposal-part-2.json) and [part 3](benson-vol4-registry-proposal-part-3.json). All 55 editorial edits use exact before/after fields, a pinned baseline and source locators; they replay and reverse against that baseline. This review does not change the live registry, identifiers, engine payloads, or existing source-locator draft. It does not test app behavior.
