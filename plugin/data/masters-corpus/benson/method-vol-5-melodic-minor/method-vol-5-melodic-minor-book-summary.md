@@ -1,42 +1,44 @@
 ---
 run_id: 2026-05-28T15-05-20-benson-vol-5-melodic-minor
-stage: s3
-source_pdf: Benson, George - The George Benson Method, Vol 5 (Melodic Minor World, Bebop Scales, Symmetric Ideas & Concepts).pdf
-model: claude-sonnet
-extracted_at: 2026-06-02T04:59:26+00:00
+stage: editorial-audit
 schema_version: 0.1
 ---
 
-# Book-level distillation — method-vol-5-melodic-minor
+# The George Benson Method, Vol. 5
 
-_Aggregated from per-chapter summaries under `summaries/`._
+*Melodic Minor World, Bebop Scales & Symmetric Ideas and Concepts*, by George Benson and Peter Farrell. Copyright 2019, Jupiter Musical Group Ltd. This edition has 434 PDF leaves: 20 before printed p. 1, printed pp. 1–413, and a back cover. References below distinguish printed and PDF numbering.
 
-The book — spanning thirteen chapters organized around a concept called "Giant Lines" — is almost entirely a notation-based method volume. Eleven of its thirteen chapters (1–4, 6, 8–13) contain no load-bearing prose whatsoever: they deliver their teaching exclusively through written-out exercises and fretboard diagrams, without a single verbatim instructional passage. The book's pedagogy is therefore not explained in words throughout most of its pages; it is demonstrated through accumulated notated examples that the student is expected to internalize by playing through them. Only Chapters 5 and 7 contain substantive prose, and those two chapters carry the entire explicit theoretical and methodological weight of the volume.
+The volume starts with melodic minor as a way to build single lines, then compares scales that depend on harmonic movement with scales used over a single chord. It moves on to bebop scales for lines and block chords, and concludes with diminished and whole-tone material. These are the four chapters on the source contents leaves (PDF pp. 18–19):
 
-**The Central System: Melodic Minor as Universal Improvisation Tool**
+| Chapter | Printed pages | PDF pages |
+| --- | --- | --- |
+| 1. Melodic Minor Single Lines | 1–117 | 21–137 |
+| 2. The Nature of the Scales | 118–130 | 138–150 |
+| 3. The Bebop Scales & Block Chords | 131–160 | 151–180 |
+| 4. Symmetrical Scales and Chords | 161–413 | 181–433 |
 
-The book's foundational theoretical claim, introduced in Chapter 5 and deepened in Chapter 7, is that the melodic minor scale is the master's preferred improvisation resource because it contains **no avoid notes**. This property — unique among scale families in the book's framing — means that any note in the melodic minor scale can be sounded over its associated chord without creating a clash, yielding what Chapter 5 calls "unlimited harmonic possibilities." This is not presented as one option among many but as a defining advantage that justifies organizing the entire volume's melodic vocabulary around melodic minor derivations.
+## 1. Melodic minor single lines
 
-**Fretboard Visualization: Five Vertical Zones and Two Guide Chords**
+The opening examples pick a parent melodic minor scale by identifying the target chord within its chord family. This is a way to hear and locate those examples, not a prescription to use melodic minor over every chord. The book uses five vertical fretboard zones with Cmaj7(#5) and Am(maj7) as guiding shapes; the sequence does not strictly alternate. The same pair helps locate the family's tetrads (printed pp. 1–2, 4, 13; PDF pp. 21–22, 24, 33).
 
-Chapter 5 establishes the master's characteristic spatial system for organizing the melodic minor scale across the guitar neck: **five vertical zones**, each anchored by one of two alternating **guide chords** — Cmaj7(#5) and Am(maj7). These guide chords are derived from familiar constructions: the Ionian mode modified by raising the fifth (yielding Cmaj7(#5)) and the Aeolian mode modified to produce Am(maj7). This dual-anchor system gives the player two overlapping visual frameworks for locating melodic minor patterns anywhere on the fretboard. Chapter 7 extends this with a critical constraint: **extended scale options require at least two guide chords** for proper visualization — a player working with a richer melodic minor palette cannot rely on a single anchor.
+The authors treat melodic minor as having no avoid notes in the family relationships being taught. They still caution that a voicing can admit more than one harmonic reading. For example, D7(#11) can be heard as the fourth-degree chord of A melodic minor or as a dominant diminished voicing. Consider the harmonic setting before choosing a scale, and know the available tensions without having to put all of them in the voicing (printed p. 8; PDF p. 28).
 
-**Scale-to-Chord Mapping: The Identification Procedure**
+Augmented arpeggios enter at printed p. 48 (PDF p. 68): the authors relate the inversions of the augmented triad to familiar guide shapes, then build ascending and descending lines. A later lesson uses guide chord pairs to locate altered dominants resolving to minor and major chords. Paired shapes are aids for finding material on the fretboard. The minimum of two applies to the extended examples that connect zones, not to every melodic-minor application (printed pp. 7, 62–63, 110; PDF pp. 27, 82–83, 130).
 
-Chapter 5 teaches an explicit procedure for determining which melodic minor scale to deploy over any given chord: locate that chord as a specific **degree** within the melodic minor scale family, then use the parent scale associated with that degree position. The chapter demonstrates this with three worked examples — Gsus(b9), C#7alt, and C+maj7 — each showing how the target chord maps to a degree of a particular melodic minor scale, and how that scale then becomes the improvisation source. This degree-mapping method is the book's closest equivalent to a step-by-step algorithm.
+## 2. The nature of the scales
 
-**Terminology and Chord-Family Taxonomy**
+The authors introduce key improvisation as using one parent scale across related changes, then separate active scales, which depend on motion and have notes to handle with care, from static scales, which can color one chord at a time. Melodic minor appears alongside other static choices rather than as the only scale family without avoid notes. Worked examples put the distinction into practice (printed pp. 118–125; PDF pp. 138–145).
 
-Chapter 7 introduces the **melodic minor chord family**: the seven diatonic chords generated from A melodic minor, each associated with a distinct scale color and arpeggio set. A critical ruling within this taxonomy concerns **D7(#11)**, which is identified as having a **dual identity** — it functions simultaneously as a melodic minor IV chord and as a dominant diminished voicing — and this dual identity constrains which scales are usable over it, making it a special-case chord that cannot be treated with the standard degree-mapping procedure alone. Chapter 5 also names the **Lydian(#5)/melodic minor pairing** as a characteristic harmonic coupling, and introduces the term **flux and reflux** (carried in the chapter titles of 5 and 7) to describe the melodic tension-and-release motion that extended melodic minor lines create over a static dominant chord like D7(9).
+## 3. Bebop scales and block chords
 
-**Voicing Knowledge vs. Voicing Practice**
+The chapter teaches major, minor and dominant bebop scales. It explains how the added chromatic pitches can bring a sense of movement to a single harmony, then applies the material in melodic lines and block-chord settings (printed pp. 131, 133, 144, 148, 155–156; PDF pp. 151, 153, 164, 168, 175–176).
 
-Chapter 7 establishes an explicit epistemological rule about chord tensions: **not all tensions must be sounded, but all must be known**. A player who does not know the full tension vocabulary of a chord risks making harmonization and improvisation errors, even if they never voice every available tension. This rule draws a firm line between theoretical knowledge (required, total) and performance practice (selective, contextual), and positions comprehensive chord-family understanding as a prerequisite for competent improvisation rather than an optional advanced topic.
+## 4. Symmetrical scales and chords
 
-**Meta-Rule: Ear Over Notation**
+The last chapter introduces equal divisions of the octave as a way to generate repeating interval patterns. It develops dominant diminished and whole-tone approaches through voicings, block chords over a cadence's dominant, and patterns organized around different guide points (printed pp. 161, 166, 173, 187, 193, 313, 319, 324; PDF pp. 181, 186, 193, 207, 213, 333, 339, 344).
 
-Chapter 5 closes with a meta-pedagogical instruction that recontextualizes the notation-heavy format of the entire volume: patterns should be **learned and applied by ear rather than strictly by their notated time signatures**. This rule signals that the written exercises are transcriptions of an aural vocabulary, not prescriptive rhythmic formulas. The student is expected to extract the pitch-and-interval content from the notation and then re-deploy it rhythmically according to what the musical moment demands — a distinction between the notated artifact and the living improvisational practice it represents.
+## Editorial provenance
 
-**Overall Arc**
+The earlier summary followed a 13-entry Giant Lines map inherited from Vol. 6. Do not use its chapter numbers, its count of prose-bearing chapters, or its Giant Lines framing to describe Vol. 5. Advice on the use of time signatures is on the numbered book's preceding symbols-and-examples leaf (PDF p. 20), not in a Giant Lines chapter. The advice is to treat those groupings as an aid to organizing the examples and use musical judgment about how to apply them.
 
-The book moves from static applications of Giant Lines (Chapters 2–4, situating the lines over fixed chord contexts) through a theoretically grounded explanation of the melodic minor system (Chapters 5 and 7, the only chapters with prose) and into more active, transitional, and chord-type-specific applications (Chapters 6, 8–13). The dominant chord D7(9) and its variant D7(#9) serve as the primary laboratory for the extended melodic minor lines, with minor 7th and major 7th contexts introduced later (Chapters 10–11). Because nearly all chapters after the prose sections consist solely of notation, the book implicitly argues that the system taught verbally in Chapters 5 and 7 is sufficient conceptual foundation — everything else is accumulated pattern exposure through playing.
+See [the separate page and source-block reading notes in PR #636](https://github.com/siege-analytics/musescore4-chord-library-plugin/pull/636). This correction replaces the legacy book summary, not the pipeline's archived map, chapter output, master profile, usage notes or system rules. Those references need separate review before reuse. The older OCR investigation [#385](https://github.com/siege-analytics/musescore4-chord-library-plugin/issues/385) is not closed by this correction.
