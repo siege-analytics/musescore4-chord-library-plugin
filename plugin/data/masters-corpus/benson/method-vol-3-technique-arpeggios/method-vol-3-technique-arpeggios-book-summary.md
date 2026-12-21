@@ -11,9 +11,26 @@ schema_version: 0.1
 
 _Aggregated from per-chapter summaries under `summaries/`._
 
+## Source-checked chapter map
+
+The title and credits on PDF p. 15 name George Benson and Peter Farrell. The 2019 edition has 351 PDF leaves. PDF pp. 1–19 are unnumbered front matter and reference material; PDF p. 351 is the back cover. The printed contents are on PDF pp. 17–18.
+
+| Chapter | Printed pages | PDF pages |
+| --- | ---: | ---: |
+| 1. George Benson’s Picking Technique | 1–24 | 20–43 |
+| 2. Simple Chord Arpeggios | 25–107 | 44–126 |
+| 3. Pentatonic Scale | 108–139 | 127–158 |
+| 4. Blues: A First Step Toward Improvisation | 140–182 | 159–201 |
+| 5. Improving Your Blues Ideas | 183–243 | 202–262 |
+| 6. Natural Major Scale Application | 244–268 | 263–287 |
+| 7. The Secret of the Two Chords | 269–331 | 288–350 |
+
+This map records both sets of page numbers from the source. It does not rewrite the archived extraction map or validate all legacy citations. Outside the explicit corrections below, the distillation remains an earlier synthesis, not a new paragraph-by-paragraph review.
+
+
 ## Overall Arc and Pedagogical Structure
 
-This method book teaches George Benson's complete improvisational system across seven chapters that progress from foundational mechanics to harmonic superimposition. The arc moves deliberately from the physical (picking and hand coordination in Chapter 1) through scale and chord organization (Chapters 2-4) into lick vocabulary and blues application (Chapters 5-6) and finally into advanced harmonic language (Chapter 7). Throughout, the book insists that technique and musicality are inseparable: fingering and picking choices are never arbitrary but are always in service of hand coordination and musical internalization. The pedagogy is explicitly sequential and cross-referential — Chapter 7 states outright that parallel study of volumes 1-2 is required for rhythmic vocabulary essential to tasteful variation — positioning the book as one installment in a larger integrated curriculum.
+This volume by George Benson and Peter Farrell develops technique and improvisation across seven chapters that progress from foundational mechanics to harmonic superimposition. The arc moves deliberately from the physical (picking and hand coordination in Chapter 1) through scale and chord organization (Chapters 2-4) into lick vocabulary and blues application (Chapters 5-6) and finally into advanced harmonic language (Chapter 7). Throughout, the book insists that technique and musicality are inseparable: fingering and picking choices are never arbitrary but are always in service of hand coordination and musical internalization. The pedagogy is explicitly sequential and cross-referential — Chapter 7 states outright that parallel study of volumes 1-2 is required for rhythmic vocabulary essential to tasteful variation — positioning the book as one installment in a larger integrated curriculum.
 
 ## Foundational Mechanics: The Two-Hand Coordination Principle
 
@@ -21,7 +38,7 @@ Chapter 1 establishes the book's governing physical law: neither hand can succee
 
 ## Structural Organization of the Fretboard: Zones, Shapes, and Transposition
 
-The book's signature navigational framework is the **five-zone vertical system**, introduced for pentatonic scales in Chapter 3 and formalized for the natural major and minor scales in Chapter 6. Zones are anchored visually by chord shapes — Cmaj7 and Am7 serve as fretboard landmarks — embodying the master's stated principle: "we visualize vertically but play horizontally." Chapter 3 establishes the rule that zones must be skipped to preserve hand synchronization, requires the non-standard 4-1-4-1 finger alternation for zone transitions, and flags the zone-connection picking problem at 1st and 6th string changes as a specific technical hazard. Chapter 2 applies a parallel two-group structural logic to chord arpeggios, organizing all triad and tetrad fingering options by whether the root sits on the 5th or 6th string (three shapes per group), and introduces the transposition principle that the first finger can replace open strings when shifting keys. Across both chapters, the *guide-root* and *guide-chord* concepts serve as navigational anchors enabling fretboard adaptation rather than fixed-position reliance.
+The book's signature navigational framework is the **five-zone vertical system**, introduced for pentatonic scales in Chapter 3 and formalized for the natural major and minor scales in Chapter 6. Zones are anchored visually by chord shapes — Cmaj7 and Am7 serve as fretboard landmarks — embodying the master's stated principle: "we visualize vertically but play horizontally." Chapter 3 skips the second zone in one low-to-high connection to preserve hand coordination. The next page provides two solutions that pass through the second zone. Choose the transition for the line and picking motion rather than treating the skip or a particular fingering as universal (printed pp. 114–115; PDF pp. 133–134). Chapter 2 applies a parallel two-group structural logic to chord arpeggios, organizing all triad and tetrad fingering options by whether the root sits on the 5th or 6th string (three shapes per group), and introduces the transposition principle that the first finger can replace open strings when shifting keys. Across both chapters, the *guide-root* and *guide-chord* concepts serve as navigational anchors enabling fretboard adaptation rather than fixed-position reliance.
 
 ## Scale Systems, Relative Relationships, and Avoid Notes
 
@@ -33,4 +50,4 @@ Chapters 5 and 7 articulate the book's explicit methodology for building improvi
 
 ## Characteristic Systems and Rules
 
-Across all seven chapters, several recurring prescriptions constitute the book's explicit rule set. (1) Consistent fingering must be established before speed is pursued; exaggerate during early drill. (2) Pick every note before introducing legato. (3) Skip zones to maintain hand connection; use 4-1-4-1 fingering for zone transitions. (4) Note order in melodic patterns is fixed; rhythm alone may vary. (5) Mixed scales must follow chord-by-chord harmony, not summarize all changes. (6) Avoid the perfect 4th over Imaj7 and the flat 6th over VIm7 as default positions, with situational exceptions. (7) Memorize substitutions and licks before their theoretical explanation. (8) Sing every lick before playing it. (9) Use *rhythmic displacement* — offsetting intervallic patterns with rhythmic motifs — to prevent mechanical predictability in arpeggio-based lines (Chapter 7). (10) Improvisation must combine multiple melodic ideas rather than relying on any single technique or scale. Chapter 4 names the failure mode explicitly: overreliance on a single blues scale produces *lazy* improvisation. The book's master principle, restated across chapters, is that great improvisation is a language built from internalized sound, body memory, harmonic concept extraction, and deliberate multi-idea combination — not pattern execution.
+Across all seven chapters, several recurring prescriptions constitute the book's explicit rule set. (1) Consistent fingering must be established before speed is pursued; exaggerate during early drill. (2) Pick every note before introducing legato. (3) Choose zone connections that maintain hand coordination; the book gives both a skip and adjacent-zone examples. (4) Note order in melodic patterns is fixed; rhythm alone may vary. (5) Mixed scales must follow chord-by-chord harmony, not summarize all changes. (6) Avoid the perfect 4th over Imaj7 and the flat 6th over VIm7 as default positions, with situational exceptions. (7) Memorize substitutions and licks before their theoretical explanation. (8) Sing every lick before playing it. (9) Use *rhythmic displacement* — offsetting intervallic patterns with rhythmic motifs — to prevent mechanical predictability in arpeggio-based lines (Chapter 7). (10) Improvisation must combine multiple melodic ideas rather than relying on any single technique or scale. Chapter 4 names the failure mode explicitly: overreliance on a single blues scale produces *lazy* improvisation. The book's master principle, restated across chapters, is that great improvisation is a language built from internalized sound, body memory, harmonic concept extraction, and deliberate multi-idea combination — not pattern execution.
