@@ -13,7 +13,8 @@ var INTERVAL_LABELS = {
     6: "b5", 7: "5", 8: "#5", 9: "6", 10: "b7", 11: "7"
 }
 
-// Chord quality definitions: id → { intervals: [semitones], display: string, minNotes: int }
+// Chord quality definitions: id → { intervals, rootlessRequired?, display, minNotes }.
+// rootlessRequired lists the defining degrees when a non-root bass is allowed.
 var CHORD_QUALITIES = {
     // Triads
     "maj":        { intervals: [0, 4, 7], display: "maj", minNotes: 3 },
@@ -50,7 +51,7 @@ var CHORD_QUALITIES = {
     // standard minNotes mechanism.
     "dom7alt":    { intervals: [0, 1, 4, 8, 10], display: "7alt", minNotes: 4 },
     // Extended dominants with altered tensions (#180)
-    "13b9":         { intervals: [0, 1, 4, 9, 10], display: "13b9", minNotes: 4 },
+    "13b9":         { intervals: [0, 1, 4, 9, 10], rootlessRequired: [1, 4, 9, 10], display: "13b9", minNotes: 4 },
     "13sharp9":     { intervals: [0, 3, 4, 9, 10], display: "13#9", minNotes: 4 },
     "13sus4":       { intervals: [0, 5, 9, 10], display: "13sus4", minNotes: 4 },
     "7b5b9":        { intervals: [0, 1, 4, 6, 10], display: "7b5b9", minNotes: 4 },
@@ -91,18 +92,32 @@ var DEFAULT_CONSTRAINTS = {
     maxMutedStrings: 3,
 }
 
+// Extra standard chord readings for exact-reference comparison. A profile
+// defines allowed degrees and required degrees, never a string/fret shape.
+// Existing default generator behavior remains untouched unless opted in.
+var REFERENCE_PROFILES = {
+    "add9": { intervals: [0,2,4,7], required: [0,2,4,7], display: "add9", minNotes: 4 },
+    "maj6": { intervals: [0,4,7,9], required: [0,4,9], display: "6", minNotes: 3 },
+    "dom9": { intervals: [0,2,4,7,10], required: [0,2,4,10], display: "9", minNotes: 4 },
+    "dom11": { intervals: [0,2,4,5,7,10], required: [0,2,5,10], display: "11", minNotes: 4 },
+    "dom13": { intervals: [0,2,4,7,9,10], required: [0,4,9,10], display: "13", minNotes: 4 },
+    "maj9": { intervals: [0,2,4,7,11], required: [0,2,4,11], display: "maj9", minNotes: 4 },
+    "min9": { intervals: [0,2,3,7,10], required: [2,3,10], display: "m9", minNotes: 4 },
+    "min11": { intervals: [0,2,3,5,7,10], required: [2,3,5,10], display: "m11", minNotes: 4 },
+}
+
 // Calculate voicings for a single chord quality and root, given tuning + constraints.
-// Returns array of voicing objects in plugin-compatible format (root C normalized).
+// Returns an array of voicing objects in plugin-compatible format, with their actual root.
 //
 // @param tuningMidi      — object mapping string number → MIDI value (e.g. {"1": 57, "2": 52, ...})
 // @param qualityId       — chord quality ID (e.g. "dom7", "maj7")
-// @param constraints     — override object (merged with DEFAULT_CONSTRAINTS)
+// @param constraints     — overrides; requestedRoot optionally restricts to one pitch class
 // @returns array of voicing objects
 function calculateForQuality(tuningMidi, qualityId, constraints) {
-    var quality = CHORD_QUALITIES[qualityId] || QUARTAL_QUALITIES[qualityId]
-    if (!quality) return []
-
     var cfg = Object.assign({}, DEFAULT_CONSTRAINTS, constraints || {})
+    var reference = cfg.requestedRoot != null && cfg.referenceProfiles
+    var quality = (reference && REFERENCE_PROFILES[qualityId]) || CHORD_QUALITIES[qualityId] || QUARTAL_QUALITIES[qualityId]
+    if (!quality) return []
 
     var strings = []
     var tuningStringKeys = Object.keys(tuningMidi)
@@ -116,14 +131,20 @@ function calculateForQuality(tuningMidi, qualityId, constraints) {
 
     // Calculate for all 12 roots — open strings are root-specific
     // and can't be transposed. Each voicing stores its actual root.
-    var rootsToCalc = cfg.allowOpenStrings ? [0,1,2,3,4,5,6,7,8,9,10,11] : [0]
+    var rootAliases = { "C#": "Db", "D#": "Eb", "F#": "Gb", "G#": "Ab", "A#": "Bb",
+                        "Cb": "B", "Fb": "E", "B#": "C", "E#": "F" }
+    var requestedPc = CHROMATIC.indexOf(rootAliases[cfg.requestedRoot] || cfg.requestedRoot)
+    if (cfg.requestedRoot != null && requestedPc < 0) return []
+    var rootsToCalc = cfg.requestedRoot != null ? [requestedPc] :
+        (cfg.allowOpenStrings ? [0,1,2,3,4,5,6,7,8,9,10,11] : [0])
 
   for (var rci = 0; rci < rootsToCalc.length; rci++) {
     var rootPc = rootsToCalc[rci]
-    var requiredIntervals = quality.intervals
+    var allowRootless = !cfg.requireRootInBass && !!quality.rootlessRequired
+    var requiredIntervals = allowRootless ? quality.rootlessRequired : (quality.required || quality.intervals)
     var targetPcs = {}
-    for (var ri = 0; ri < requiredIntervals.length; ri++) {
-        targetPcs[(rootPc + requiredIntervals[ri]) % 12] = true
+    for (var ri = 0; ri < quality.intervals.length; ri++) {
+        targetPcs[(rootPc + quality.intervals[ri]) % 12] = true
     }
 
     // Find which fret positions on each string produce target pitch classes
@@ -158,30 +179,31 @@ function calculateForQuality(tuningMidi, qualityId, constraints) {
         var bs = stringsLowToHigh[bi]
         var bOpts = stringOptions[bs]
         for (var bo = 0; bo < bOpts.length; bo++) {
-            if (bOpts[bo][0] >= 0 && bOpts[bo][1] === rootPc) {
-                bassCandidates.push([bs, bOpts[bo][0]])
+            if (bOpts[bo][0] >= 0 && (allowRootless || bOpts[bo][1] === rootPc)) {
+                bassCandidates.push([bs, bOpts[bo][0], bOpts[bo][1]])
             }
         }
         bassStringsSearched++
     }
 
     if (!cfg.requireRootInBass) {
-        // If root in bass not required, allow any string as bass
-        // (for slash chords, inversions)
-        if (bassCandidates.length === 0) {
+        // Explicit-root queries must enumerate real inversions, not only fall
+        // back to them when every possible root bass is absent.
+        if (cfg.requestedRoot != null || bassCandidates.length === 0) {
+            bassCandidates = []
             for (var bi2 = 0; bi2 < stringsLowToHigh.length; bi2++) {
                 var bs2 = stringsLowToHigh[bi2]
                 var bOpts2 = stringOptions[bs2]
                 for (var bo2 = 0; bo2 < bOpts2.length; bo2++) {
                     if (bOpts2[bo2][0] >= 0) {
-                        bassCandidates.push([bs2, bOpts2[bo2][0]])
+                        bassCandidates.push([bs2, bOpts2[bo2][0], bOpts2[bo2][1]])
                     }
                 }
             }
         }
     }
 
-    if (bassCandidates.length === 0) return []
+    if (bassCandidates.length === 0) continue
 
     for (var bci = 0; bci < bassCandidates.length; bci++) {
         var bassString = bassCandidates[bci][0]
@@ -230,11 +252,12 @@ function calculateForQuality(tuningMidi, qualityId, constraints) {
         }
 
         // Enumerate combinations (itertools.product equivalent)
-        var combos = enumerateCombos(filteredOptions)
+        var combos = enumerateCombos(filteredOptions, cfg.requestedRoot != null ? 125000 : 5000)
+        if (cfg.requestedRoot != null && combos.length === 125000) throw Error("Exact-root combination limit reached")
 
         for (var ci = 0; ci < combos.length; ci++) {
             var combo = combos[ci]
-            var allNotes = [[bassString, bassFret, rootPc]]
+            var allNotes = [[bassString, bassFret, bassCandidates[bci][2]]]
             var fretted = bassFret > 0 ? [bassFret] : []
 
             for (var ni = 0; ni < combo.length; ni++) {
@@ -334,7 +357,10 @@ function calculateForQuality(tuningMidi, qualityId, constraints) {
                 var vFret = allNotes[vi][1]
                 var vPc = allNotes[vi][2]
                 notes.push(CHROMATIC[(tuningMidi[String(vStr)] + vFret) % 12])
-                intervals.push(INTERVAL_LABELS[(vPc - rootPc + 12) % 12] || "?")
+                var intervalPc = (vPc - rootPc + 12) % 12
+                intervals.push(qualityId === "13b9" && intervalPc === 9 ? "13" :
+                    (cfg.requestedRoot != null && qualityId === "dim7" && intervalPc === 9 ? "bb7" :
+                    (INTERVAL_LABELS[intervalPc] || "?")))
                 if (vFret === 0) opens.push(vStr)
                 else if (vFret > 0) dots.push({ string: vStr, fret: vFret - fn + 1 })
             }
@@ -349,7 +375,8 @@ function calculateForQuality(tuningMidi, qualityId, constraints) {
 
             // Fingering feasibility: check that 4 fingers (+ optional thumb)
             // can cover all fretted notes, accounting for barres.
-            if (dots.length > 0 && !_isFingeringFeasible(dots, fn, numStrings, mutes)) continue
+            var fingeringFeasible = !dots.length || _isFingeringFeasible(dots, fn, numStrings, mutes)
+            if (!fingeringFeasible && !(reference && cfg.allowGeometryOnly)) continue
 
             // Top note interval for naming
             var topInterval = intervals.length > 0 ? intervals[intervals.length - 1] : "?"
@@ -403,7 +430,7 @@ function calculateForQuality(tuningMidi, qualityId, constraints) {
             for (var ci2 = 0; ci2 < contexts.length; ci2++) {
             var ctx = contexts[ci2]
 
-            var rootName = CHROMATIC[rootPc]
+            var rootName = cfg.requestedRoot != null ? cfg.requestedRoot : CHROMATIC[rootPc]
             var voicing = {
                 id: "calc-" + qualityId + "-" + rootName + "-f" + fn + "-" + numStrings + "str-" + ctx + "-" + dedupKey.replace(/[,:]/g, ""),
                 name: rootName + quality.display + " — Fret " + fn + " — " + cat.charAt(0).toUpperCase() + cat.slice(1) + " (" + topInterval + " on top)",
@@ -419,7 +446,7 @@ function calculateForQuality(tuningMidi, qualityId, constraints) {
                 open: opens,
                 notes: notes,
                 intervals: intervals,
-                tags: ["calculated"],
+                tags: fingeringFeasible ? ["calculated"] : ["calculated", "needs-human-fingering-check"],
                 _score: score
             }
             bestVoicings[dedupKey + "|" + ctx] = voicing
@@ -712,10 +739,10 @@ function _isFingeringFeasible(dots, fretNumber, numStrings, mutes) {
 }
 
 // Cartesian product of filtered options (replaces itertools.product)
-function enumerateCombos(filteredOptions) {
+function enumerateCombos(filteredOptions, maxCombos) {
     if (filteredOptions.length === 0) return [[]]
     var results = []
-    var maxCombos = 5000  // safety limit
+    maxCombos = maxCombos || 5000  // safety limit
 
     function recurse(depth, current) {
         if (results.length >= maxCombos) return

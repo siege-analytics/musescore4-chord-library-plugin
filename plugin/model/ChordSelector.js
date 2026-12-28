@@ -14,6 +14,8 @@ var qualityMap = {
     "6": "maj6", "m6": "min6", "-6": "min6",
     "9": "dom9", "maj9": "maj9", "m9": "min9",
     "13": "dom13",
+    "13b9": "13b9", "13(b9)": "13b9",
+    "13#9": "13sharp9", "13(#9)": "13sharp9",
     "7b9": "dom7b9", "7#5": "dom7sharp5", "7b5": "dom7flat5",
     "7alt": "dom7alt", "alt": "dom7alt",
     "sus4": "sus4", "sus2": "sus2",
@@ -303,6 +305,11 @@ function _scoreCandidate(v, targetRoot, quality, melodyTarget, bassTarget, ref, 
     return score
 }
 
+// Do not silently substitute another quality for an altered thirteenth.
+function requiresExactQuality(quality) {
+    return quality === "13b9" || quality === "13sharp9"
+}
+
 // Find the best matching voicing for a chord.
 //
 // @param voicingsData — array of voicing objects
@@ -332,7 +339,7 @@ function findBestVoicing(voicingsData, targetRoot, quality, opts) {
         if (v.chord_quality === quality) {
             if (opts.filterCategory && v.category !== opts.filterCategory) continue
             candidates.push(v)
-        } else if (v.category === "quartal") {
+        } else if (v.category === "quartal" && !requiresExactQuality(quality)) {
             quartalCandidates.push(v)
         }
     }
@@ -349,7 +356,7 @@ function findBestVoicing(voicingsData, targetRoot, quality, opts) {
         candidates.push(quartalCandidates[q])
     }
     if (candidates.length === 0) {
-        if (quality !== "dom7") return findBestVoicing(voicingsData, targetRoot, "dom7", opts)
+        if (quality !== "dom7" && !requiresExactQuality(quality)) return findBestVoicing(voicingsData, targetRoot, "dom7", opts)
         return null
     }
 
@@ -389,7 +396,7 @@ function findAllVoicings(voicingsData, targetRoot, quality, opts) {
         var v = voicingsData[i]
         if ((v.strings || 6) > maxStrings) continue
         if (v.root !== "C" && v.root !== targetRoot) continue
-        if (v.chord_quality === quality || v.category === "quartal") {
+        if (v.chord_quality === quality || (v.category === "quartal" && !requiresExactQuality(quality))) {
             if (opts.filterCategory && v.category !== opts.filterCategory && v.chord_quality === quality) continue
             // Deduplicate by shape
             var dk = ""
@@ -404,7 +411,7 @@ function findAllVoicings(voicingsData, targetRoot, quality, opts) {
     if (candidates.length === 0 && opts.filterCategory) {
         for (var j = 0; j < voicingsData.length; j++) {
             var v2 = voicingsData[j]
-            if (v2.chord_quality !== quality && v2.category !== "quartal") continue
+            if (v2.chord_quality !== quality && (v2.category !== "quartal" || requiresExactQuality(quality))) continue
             if (v2.root !== "C" && v2.root !== targetRoot) continue
             if ((v2.strings || 6) > maxStrings) continue
             candidates.push(v2)
