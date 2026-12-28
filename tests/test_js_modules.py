@@ -2584,6 +2584,64 @@ class TestVoicingCalculatorJS:
             assert(typeof calculateForQuality === "function", "calculateForQuality exists");
         """)
 
+    def test_requested_root_13b9_enumerates_rootless_grips(self):
+        assert_js("VoicingCalculator.js", """
+            var tuning = {6:40,5:45,4:50,3:55,2:59,1:64};
+            var b = {requestedRoot: "B", requireRootInBass:false};
+            var shapes = ["-1,-1,1,2,1,4", "-1,-1,7,5,4,4", "-1,3,1,2,-1,4"];
+            function slots(v) {
+                var out = [-1,-1,-1,-1,-1,-1];
+                v.dots.forEach(d => out[6-d.string] = v.fret_number + d.fret - 1);
+                v.open.forEach(s => out[6-s] = 0);
+                return out.join(",");
+            }
+            var results = calculateForQuality(tuning, "13b9", b);
+            assert(results.length > 6, "generic enumeration, not three special shapes");
+            assert(results.every(v => v.root === "B" && v.chord_quality === "13b9"
+                && ["b9","3","b7","13"].every(degree => v.intervals.includes(degree))),
+                "all candidates retain the requested harmony and all four defining degrees");
+            shapes.forEach(s => {
+                var v = results.find(v => slots(v) === s);
+                assert(!!v, "found " + s);
+                assertEqual(v.intervals[v.intervals.length - 1], "13", "thirteenth on top");
+                assert(v.name.startsWith("B13b9") && v.name.includes("13 on top"), "exact name");
+                assert(!v.notes.includes("B") && !v.notes.includes("Gb"), "root and fifth omitted");
+            });
+            var rooted = calculateForQuality(tuning,"13b9",{requestedRoot:"B"});
+            assert(rooted.length > 0 && rooted.every(v => v.notes[0] === "B"), "root in bass preserved");
+            assert(!rooted.some(v => shapes.includes(slots(v))), "no rootless shapes in root-bass mode");
+            ["dom13","dom7b9","13sharp9","dom7"].forEach(q => {
+                var other = calculateForQuality(tuning,q,b);
+                assert(other.length > 0 && !other.some(v => shapes.includes(slots(v))), q + " is distinct");
+            });
+            var c = calculateForQuality(tuning,"13b9",{requestedRoot:"C",requireRootInBass:false,allowOpenStrings:false});
+            assert(c.length > 0 && c.every(v => v.root === "C"), "same formula in another root");
+            assert(!c.some(v => shapes.includes(slots(v))), "no wrong-root match");
+            assertEqual(calculateForQuality(tuning,"13b9",{requestedRoot:"H"}).length,0,"invalid root rejected");
+        """)
+
+    @pytest.mark.parametrize("module, parser", [("IRealParser.js", "parseChord"), ("ChordSelector.js", "parseChordSymbol")])
+    def test_altered_thirteenths_parse_in_plugin(self, module, parser):
+        assert_js(module, f"""
+            var expected = {{"B13b9":"13b9", "B13(b9)":"13b9", "Bb13b9":"13b9",
+                "B13":"dom13", "B7b9":"dom7b9", "B13#9":"13sharp9", "B13(#9)":"13sharp9", "B7":"dom7"}};
+            Object.keys(expected).forEach(symbol => assertEqual({parser}(symbol).quality, expected[symbol], symbol));
+            assertEqual({parser}("B13b9").root,"B","B root");
+        """)
+
+    def test_altered_thirteenth_selection_never_silently_substitutes(self):
+        assert_js("ChordSelector.js", """
+            var rows = [{root:"B",chord_quality:"dom7",category:"shell"},
+                {root:"B",chord_quality:"13sharp9",category:"altered"},
+                {root:"C",chord_quality:"quartal",category:"quartal"},
+                {root:"D",chord_quality:"13b9",category:"altered"}];
+            assertEqual(findBestVoicing(rows,"B","13b9",{}),null,"no substitute");
+            assertEqual(findAllVoicings(rows,"B","13b9",{}).length,0,"no alternative substitute");
+            var exact={root:"B",chord_quality:"13b9",category:"altered"};
+            rows.push(exact);
+            assert(findBestVoicing(rows,"B","13b9",{}) === exact,"exact pick");
+        """)
+
     def test_calculator_covers_every_quality_in_voicings_json(self):
         # #180: CHORD_QUALITIES must define every chord_quality value that
         # appears in the curated voicings.json (excluding the chord-agnostic
@@ -2870,3 +2928,52 @@ class TestExplanationFormatter:
             check(-1, "Avoid (-1)");
             check(-2, "Strong avoidance (-2)");
         """)
+
+
+# ---------------------------------------------------------------------------
+# Lesson voicings (references/lesson-voicings-ted-greene.json)
+# ---------------------------------------------------------------------------
+
+class TestLessonVoicings:
+    """Every published lesson shape must come out of the calculator."""
+
+    def test_every_lesson_shape_is_generated_exactly(self):
+        assert_js(["VoicingCalculator.js"], """
+            var tuning = JSON.parse(readFileSync("plugin/tunings/standard.json")).strings;
+            var data = JSON.parse(readFileSync("references/lesson-voicings-ted-greene.json"));
+            function slots(v) {
+                var f = [-1,-1,-1,-1,-1,-1];
+                v.dots.forEach(function(d) { f[6-d.string] = v.fret_number + d.fret - 1; });
+                v.open.forEach(function(s) { f[6-s] = 0; });
+                return f.join(",");
+            }
+            var cache = {}, missing = [];
+            data.voicings.forEach(function(row) {
+                var key = row.root + "|" + row.chord_quality;
+                if (!cache[key]) {
+                    cache[key] = {};
+                    calculateForQuality(tuning, row.chord_quality, {requestedRoot: row.root,
+                        requireRootInBass: false, maxFret: 15, maxStretch: 5,
+                        referenceProfiles: true, allowGeometryOnly: true})
+                    .forEach(function(c) { cache[key][slots(c)] = true; });
+                }
+                if (!cache[key][slots(row)]) missing.push(row.id);
+                if (!data.sources[row.source]) missing.push("no source: " + row.id);
+            });
+            assertEqual(missing.join(" "), "", "lesson shapes not generated");
+            assertEqual(data.voicings.length, 227, "row count");
+        """)
+
+    def test_build_script_keeps_every_base_row(self, tmp_path):
+        out = tmp_path / "catalog.json"
+        base_path = os.path.join(REPO_ROOT, "plugin", "data", "voicings.json")
+        subprocess.run(["node", os.path.join(REPO_ROOT, "scripts", "build_lesson_catalog.js"),
+                        base_path, str(out), "test-lessons"], check=True, capture_output=True)
+        with open(base_path, encoding="utf-8") as f:
+            base = json.load(f)
+        built = json.loads(out.read_text(encoding="utf-8"))
+        assert built["voicings"][:len(base["voicings"])] == base["voicings"]
+        assert built["manifest"]["total_voicings"] == len(base["voicings"]) + 227
+        jsonschema = pytest.importorskip("jsonschema")
+        with open(os.path.join(REPO_ROOT, "schema", "voicings.schema.json"), encoding="utf-8") as f:
+            jsonschema.validate(built, json.load(f))
