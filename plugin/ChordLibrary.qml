@@ -2068,7 +2068,7 @@ MuseScore {
     // Build a cache key from current calculator constraints.
     // If user changes any constraint, cached voicings are invalidated.
     function _tuningCacheKey() {
-        return "v2|" + calcMaxFret + "|" + calcMaxStretch + "|"
+        return "v3|" + calcMaxFret + "|" + calcMaxStretch + "|"
             + (calcAllowOpen ? 1 : 0) + "|" + (calcRootInBass ? 1 : 0) + "|"
             + calcMinNotes + "|" + calcMaxMuted + "|" + calcMaxPerQuality
     }
