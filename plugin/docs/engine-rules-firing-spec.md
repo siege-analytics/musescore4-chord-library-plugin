@@ -100,7 +100,7 @@ min, min6, min69, min7, min9, min11, min13, minMaj7, min7b5
 
 **Specific qualities under DOMINANT family**:
 ```
-dom7, dom9, dom11, dom13,
+dom7, dom9, dom11, dom13, 13b9, 13sharp9, 7sharp5b9,
 dom7b5, dom7#5, dom7b9, dom7#9, dom7#11,
 dom7sus4,
 alt7
@@ -198,9 +198,12 @@ Extract from `target_chord_canonical` to the most-specific canonical token. Engi
 | `C9` | `dom9` |
 | `C11`, `C7sus4(11)` | `dom11` |
 | `C13` | `dom13` |
+| `C13b9`, `C13(b9)` | `13b9` |
+| `C13#9`, `C13(#9)` | `13sharp9` |
 | `C7b5` | `dom7b5` |
 | `C7#5`, `C7+5` | `dom7#5` |
 | `C7b9`, `C7(b9)` | `dom7b9` |
+| `C7b9#5`, `C7#5b9`, `C7+b9`, `C7b9+` | `7sharp5b9` |
 | `C7#9` | `dom7#9` |
 | `C7#11` | `dom7#11` |
 | `C7sus4`, `C7sus` | `dom7sus4` |
