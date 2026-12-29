@@ -1,0 +1,42 @@
+name: Library Release
+
+# plugin#659 stage 3: publish the voicing library Ellington pins.
+# The library- prefix keeps these apart from engine-rules-v* releases, which
+# the hourly production sync picks up on its own.
+on:
+  push:
+    tags:
+      - 'library-v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build and publish the voicing library
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Build library
+        run: |
+          mkdir -p dist
+          node scripts/build_lesson_catalog.js plugin/data/voicings.json dist/voicings-library.json \
+            "${GITHUB_REF_NAME#library-v}" "$GITHUB_SHA" "$(git show -s --format=%cI HEAD)"
+          (cd dist && sha256sum voicings-library.json > voicings-library.json.sha256)
+
+      - name: Create GitHub Release with the library
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" \
+            --title "Voicing library ${GITHUB_REF_NAME#library-v}" \
+            --notes "Full voicing catalog with lesson voicings. Load with: manage.py sync_voicings --release $GITHUB_REF_NAME" \
+            --latest=false \
+            dist/voicings-library.json dist/voicings-library.json.sha256
