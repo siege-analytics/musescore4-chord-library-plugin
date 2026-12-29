@@ -37,7 +37,7 @@ QUALITIES = {
     "maj6":       {"intervals": [0, 4, 7, 9],  "names": ["1", "3", "5", "6"]},
     "min6":       {"intervals": [0, 3, 7, 9],  "names": ["1", "b3", "5", "6"]},
     "min-maj7":   {"intervals": [0, 3, 7, 11], "names": ["1", "b3", "5", "7"]},
-    "aug7":       {"intervals": [0, 4, 8, 11], "names": ["1", "3", "#5", "7"]},
+    "aug7":       {"intervals": [0, 4, 8, 10], "names": ["1", "3", "#5", "b7"]},
     "sus4":       {"intervals": [0, 5, 7, 10], "names": ["1", "4", "5", "b7"]},
     "sus2":       {"intervals": [0, 2, 7, 10], "names": ["1", "2", "5", "b7"]},
     "maj9":       {"intervals": [0, 4, 7, 11, 2], "names": ["1", "3", "5", "7", "9"]},
@@ -276,6 +276,8 @@ def build_voicing(quality_name, quality_def, strings, caged_name, voice_order,
     quality_display = {
         "dom7": "C7", "maj7": "Cmaj7", "min7": "Cm7", "min7b5": "Cm7b5",
         "dim7": "Cdim7", "dom7sharp5": "C7#5", "dom7b9": "C7b9",
+        "dom7b13": "C7b13", "dom7sharp11": "C7#11", "aug7": "C7#5",
+        "sus4": "C7sus4", "sus2": "C7sus2",
     }
     display = quality_display.get(quality_name, "C" + quality_name)
 
