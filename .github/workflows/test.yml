@@ -59,3 +59,24 @@ jobs:
       - name: Run schema validation
         if: always()
         run: python scripts/validate.py --verbose
+
+      # plugin#659 stage 2: the full catalog (base plus lesson rows) with a
+      # filled manifest, built once and kept with the run.
+      - name: Build voicing library
+        if: runner.os == 'Linux'
+        env:
+          COMMIT_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          base=$(node -p "require('./plugin/data/voicings.json').manifest.bundle_version")
+          mkdir -p dist
+          node scripts/build_lesson_catalog.js plugin/data/voicings.json dist/voicings-library.json \
+            "$base+lessons" "$COMMIT_SHA" "$(git show -s --format=%cI HEAD)"
+          (cd dist && sha256sum voicings-library.json > voicings-library.json.sha256)
+
+      - name: Upload voicing library
+        if: runner.os == 'Linux'
+        uses: actions/upload-artifact@v4
+        with:
+          name: voicings-library
+          path: dist/
+          if-no-files-found: error
