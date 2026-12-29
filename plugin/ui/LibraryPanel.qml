@@ -831,7 +831,7 @@ Item {
 
                 ComboBox {
                     id: saveCategoryCombo
-                    model: ["shell","drop2","drop3","extended","altered","quartal"]
+                    model: ["shell","drop2","drop3","drop23","drop24","extended","altered","quartal"]
                     implicitWidth: 90
                 }
             }
