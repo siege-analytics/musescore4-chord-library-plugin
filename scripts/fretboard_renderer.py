@@ -252,7 +252,7 @@ def render_fretboard_svg(
     # Voicing type / category label below
     category = voicing.get("category", "")
     if show_title and category:
-        cat_label = category.replace("drop2", "Drop 2").replace("drop3", "Drop 3").title()
+        cat_label = category.replace("drop23", "Drop 2&3").replace("drop24", "Drop 2&4").replace("drop2", "Drop 2").replace("drop3", "Drop 3").title()
         dwg.add(dwg.text(
             cat_label,
             insert=(total_width / 2, grid_top + grid_height + 15),
