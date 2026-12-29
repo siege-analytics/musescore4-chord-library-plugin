@@ -66,8 +66,8 @@ var CHORD_QUALITIES = {
     "maj7sharp11":  { intervals: [0, 4, 6, 11], display: "maj7#11", minNotes: 4 },
     "maj7sharp5":   { intervals: [0, 4, 8, 11], display: "maj7#5", minNotes: 4 },
     // Augmented variants (#180)
-    "aug7":         { intervals: [0, 4, 8, 10], display: "aug7", minNotes: 4 },
-    "augMaj7":      { intervals: [0, 4, 8, 11], display: "+maj7", minNotes: 4 },
+    "aug7":         { intervals: [0, 4, 8, 10], display: "7#5", minNotes: 4 },
+    "augMaj7":      { intervals: [0, 4, 8, 11], display: "maj7#5", minNotes: 4 },
     // Minor extensions (#180)
     "min11":        { intervals: [0, 3, 5, 10], display: "m11", minNotes: 4 },
     "min-maj9":     { intervals: [0, 2, 3, 11], display: "m(maj9)", minNotes: 4 },

@@ -1775,7 +1775,8 @@ MuseScore {
             "dom7":"C7","maj7":"Cmaj7","min7":"Cm7","min7b5":"Cm7b5","dim7":"Cdim7",
             "maj6":"C6","min6":"Cm6","dom7b9":"C7b9","dom7sharp5":"C7#5",
             "dom7alt":"C7alt","dom9":"C9","dom13":"C13","sus4":"Csus4","sus2":"Csus2",
-            "aug7":"Caug7","min-maj7":"CmMaj7","augMaj7":"CaugMaj7"
+            "aug7":"C7#5","min-maj7":"CmMaj7","augMaj7":"Cmaj7#5",
+            "dom7b13":"C7b13","dom7sharp11":"C7#11","dom7sharp9":"C7#9","dom7flat5":"C7b5"
         }
         var prefix = chordPrefix[quality] || ("C" + quality)
 
