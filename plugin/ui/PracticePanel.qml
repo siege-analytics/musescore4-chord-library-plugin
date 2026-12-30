@@ -1,6 +1,7 @@
 import QtQuick 2.15
 import QtQuick.Controls 2.15
 import QtQuick.Layouts 1.15
+import "../model/ChordSymbolStyle.js" as ChordSymbols
 
 // PracticePanel.qml — Practice (Flash Cards) tab UI (Tab 4) for the Chord Library plugin.
 // Extracted from ChordLibrary.qml (A3, #96).
@@ -116,7 +117,7 @@ Flickable {
                 // "Find the Shape" mode: show chord name, hide fretboard
                 Label {
                     visible: practice.mode === "shape"
-                    text: practice.voicing ? practice.voicing.name || "" : ""
+                    text: practice.voicing ? ChordSymbols.formatName(practice.voicing.name, practicePanel.theme ? practicePanel.theme.chordStyle : "standard") : ""
                     font.pixelSize: 16
                     font.bold: true
                     Layout.alignment: Qt.AlignHCenter
@@ -217,7 +218,7 @@ Flickable {
                 // Answer (chord name + details)
                 Label {
                     visible: practice.showAnswer && practice.mode === "name"
-                    text: practice.voicing ? practice.voicing.name || "" : ""
+                    text: practice.voicing ? ChordSymbols.formatName(practice.voicing.name, practicePanel.theme ? practicePanel.theme.chordStyle : "standard") : ""
                     font.pixelSize: 14
                     font.bold: true
                     Layout.alignment: Qt.AlignHCenter
