@@ -43,6 +43,8 @@ MuseScore {
     // Centralized theme palette — all UI colors derive from OS light/dark mode
     QtObject {
         id: theme
+        // #539 - lives here because every panel already receives `theme`.
+        property string chordStyle: "standard"
         readonly property bool isDark: {
             // Check windowText brightness — in dark mode, text is light
             // More reliable than window background in MuseScore's plugin sandbox
@@ -1532,6 +1534,7 @@ MuseScore {
             if (typeof s.enableExplanationText === "boolean") {
                 enableExplanationText = s.enableExplanationText
             }
+            theme.chordStyle = s.chordSymbolStyle
             refreshFilteredTunings()
             console.log("Settings loaded: placement=" + diagramPlacement + ", tuning=" + selectedTuning + ", context=" + filterContext + ", profile=" + (s.activeProfile || "default"))
         } catch (e) {
@@ -1560,6 +1563,7 @@ MuseScore {
             userVoicingOverrides: userVoicingOverrides,  // #210 Stage 2
             activeMasterId: activeMasterId,              // #222 Track 3
             enableExplanationText: enableExplanationText, // #586
+            chordSymbolStyle: theme.chordStyle,          // #539
         }
         settingsFile.write(DataCache.serializeSettings(s))
         console.log("Settings saved")
@@ -3249,6 +3253,10 @@ MuseScore {
             tuning: tuningState
             tuningListModel: tuningList.slice()
             theme: theme
+            onSymbolStylePicked: function(style) {
+                theme.chordStyle = style
+                chordLibrary.saveSettings()
+            }
             diagramPlacement: chordLibrary.diagramPlacement
             // #586 v1b — explanation surface toggle
             enableExplanationText: chordLibrary.enableExplanationText
