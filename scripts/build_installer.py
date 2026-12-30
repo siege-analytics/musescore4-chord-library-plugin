@@ -13,6 +13,7 @@ Usage:
 
 import argparse
 import os
+import re
 import shutil
 import stat
 import subprocess
@@ -22,29 +23,44 @@ from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 PLUGIN_DIR = REPO_ROOT / "plugin"
-VERSION = "1.2.0"
 PLUGIN_NAME = "chordlibrary"
 
-# Files to include in the distribution
-PLUGIN_FILES = [
-    "plugin/ChordLibrary.qml",
-    "plugin/model/LibraryModel.qml",
-    "plugin/model/Transposer.js",
-    "plugin/model/ChordSymbolStyle.js",
-    "plugin/model/VoicingInserter.qml",
-    "plugin/ui/FilterBar.qml",
-    "plugin/ui/PanelView.qml",
-    "plugin/ui/SearchBar.qml",
-    "plugin/ui/VoicingCard.qml",
-    "plugin/ui/VoicingGrid.qml",
-    "config/contexts.json",
-    "config/tunings/standard.json",
-    "config/tunings/7string-low-b.json",
-    "config/tunings/dadgad.json",
-    "config/tunings/all-fourths.json",
-    "scripts/ms-clipboard.swift",
-    "scripts/generate_mscz.py",
-]
+
+def _plugin_version() -> str:
+    qml = (PLUGIN_DIR / "ChordLibrary.qml").read_text(encoding="utf-8")
+    found = re.search(r'^\s*version:\s*"([^"]+)"', qml, re.M)
+    return found.group(1) if found else "0.0.0"
+
+
+VERSION = _plugin_version()
+
+# Source material and notes the plugin never reads at runtime.
+_NOT_SHIPPED = (
+    "data/masters-corpus/",
+    "data/voicings-tag-proposal.json",
+    "docs/",
+)
+
+
+def distribution_files() -> list:
+    """Repo-relative paths that go into a package.
+
+    The whole plugin folder (as deploy.sh copies it) plus the helper scripts
+    the plugin launches. Read from disk, so a new file cannot be left out.
+    """
+    files = []
+    for path in sorted(PLUGIN_DIR.rglob("*")):
+        if not path.is_file() or "__pycache__" in path.parts:
+            continue
+        rel = path.relative_to(PLUGIN_DIR).as_posix()
+        if path.name.startswith(".") or rel.startswith(_NOT_SHIPPED):
+            continue
+        files.append("plugin/" + rel)
+    for pattern in ("*.py", "*.swift"):
+        files += ["scripts/" + p.name for p in sorted((REPO_ROOT / "scripts").glob(pattern))
+                  if p.name != "build_installer.py"]
+    return files
+
 
 MAC_INSTALL_SCRIPT = r'''#!/bin/bash
 # Siege Analytics Chord Library Installer for macOS
@@ -109,28 +125,12 @@ fi
 # Copy plugin files
 echo "Installing plugin files..."
 mkdir -p "$TARGET"
-mkdir -p "$TARGET/model"
-mkdir -p "$TARGET/ui"
-
-cp "$SOURCE_DIR/ChordLibrary.qml" "$TARGET/chordlibrary.qml"
-cp "$SOURCE_DIR/model/"* "$TARGET/model/"
-cp "$SOURCE_DIR/ui/"* "$TARGET/ui/"
-
-# Copy tuning configs
-mkdir -p "$TARGET/tunings"
-if [ -d "$SCRIPT_DIR/config/tunings" ]; then
-    cp "$SCRIPT_DIR/config/tunings/"*.json "$TARGET/tunings/"
-fi
-if [ -f "$SCRIPT_DIR/config/contexts.json" ]; then
-    mkdir -p "$DEST_DIR/../config"
-    cp "$SCRIPT_DIR/config/contexts.json" "$DEST_DIR/../config/"
-fi
+cp -R "$SOURCE_DIR/." "$TARGET/"
+mv "$TARGET/ChordLibrary.qml" "$TARGET/chordlibrary.qml"
 
 # Copy helper scripts
 mkdir -p "$TARGET/scripts"
-if [ -f "$SCRIPT_DIR/scripts/generate_mscz.py" ]; then
-    cp "$SCRIPT_DIR/scripts/generate_mscz.py" "$TARGET/scripts/"
-fi
+cp "$SCRIPT_DIR/scripts/"*.py "$TARGET/scripts/"
 
 # Compile ms-clipboard (Swift CLI for clipboard paste)
 if [ -f "$SCRIPT_DIR/scripts/ms-clipboard.swift" ]; then
@@ -300,12 +300,10 @@ if exist "%TARGET%" (
 REM Copy plugin files
 echo Installing plugin files...
 mkdir "%TARGET%" 2>nul
-mkdir "%TARGET%\model" 2>nul
-mkdir "%TARGET%\ui" 2>nul
-
-copy "%SOURCE_DIR%\ChordLibrary.qml" "%TARGET%\chordlibrary.qml" >nul
-copy "%SOURCE_DIR%\model\*" "%TARGET%\model\" >nul
-copy "%SOURCE_DIR%\ui\*" "%TARGET%\ui\" >nul
+xcopy "%SOURCE_DIR%" "%TARGET%" /E /I /Y >nul
+ren "%TARGET%\ChordLibrary.qml" chordlibrary.qml
+mkdir "%TARGET%\scripts" 2>nul
+copy "%SCRIPT_DIR%scripts\*.py" "%TARGET%\scripts\" >nul
 
 echo.
 echo Installation complete!
@@ -369,7 +367,7 @@ def build_zip(platform: str, output_dir: Path) -> Path:
 
     with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as zf:
         # Add plugin files
-        for rel_path in PLUGIN_FILES:
+        for rel_path in distribution_files():
             src = REPO_ROOT / rel_path
             if src.exists():
                 zf.write(src, f"{zip_name}/{rel_path}")
@@ -445,20 +443,15 @@ def build_mac_pkg(output_dir: Path) -> Path | None:
     # pkgbuild --install-location puts files relative to user home
     plugin_dest = staging / "Documents" / "MuseScore4" / "Plugins" / PLUGIN_NAME
     plugin_dest.mkdir(parents=True)
-    (plugin_dest / "model").mkdir()
-    (plugin_dest / "ui").mkdir()
 
     # Copy files
-    shutil.copy2(
-        REPO_ROOT / "plugin" / "ChordLibrary.qml",
-        plugin_dest / "chordlibrary.qml",
-    )
-    for f in (REPO_ROOT / "plugin" / "model").iterdir():
-        if f.is_file():
-            shutil.copy2(f, plugin_dest / "model" / f.name)
-    for f in (REPO_ROOT / "plugin" / "ui").iterdir():
-        if f.is_file():
-            shutil.copy2(f, plugin_dest / "ui" / f.name)
+    for rel_path in distribution_files():
+        top, rel = rel_path.split("/", 1)
+        if rel == "ChordLibrary.qml":
+            rel = "chordlibrary.qml"
+        target = plugin_dest / rel if top == "plugin" else plugin_dest / top / rel
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(REPO_ROOT / rel_path, target)
 
     # Build .pkg
     try:
