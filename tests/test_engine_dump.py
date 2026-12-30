@@ -330,3 +330,12 @@ class TestOutputDestination:
         assert result.returncode == 0
         data = json.loads(result.stdout)
         assert "ranked_voicings" in data
+
+
+def test_style_filter_matches_no_untagged_voicing() -> None:
+    # #408: no voicing carries a voicingStyle tag yet, so any tag yields nothing.
+    out = run_shim(
+        "--chord", "Cmaj7", "--tuning", "standard", "--no-master", "--style", "bebop",
+    )
+    assert out["request"]["style_filter"] == "bebop"
+    assert out["ranked_voicings"] == []
