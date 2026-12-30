@@ -252,7 +252,8 @@ Engine implementations MAY add more categorical values; the canonical set above 
 A lead sheet gives a key, a chord and the next chord. When `progression.position` is absent, engines MUST infer as below, and MUST leave the facet `null` rather than guess. `null` means rules that require a context do not fire.
 
 ```
-if key is not "<root>" (major) or "<root>m" (minor), or chord has no root: null
+# key: a root alone or with "maj"/"major" is major; with "m", "-", "mi", "min" or "minor" it is minor
+if key is neither, or chord has no root: null
 degree = (chord_root - key_root) mod 12          # semitones; a slash bass is ignored
 
 if chord_quality is in the dom7 family:
