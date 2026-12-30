@@ -38,7 +38,7 @@ ColumnLayout {
 
         ComboBox {
             id: categoryFilter
-            model: ["All Types", "shell", "drop2", "drop3", "extended", "altered", "quartal"]
+            model: ["All Types", "shell", "drop2", "drop3", "drop23", "drop24", "extended", "altered", "quartal"]
             Layout.fillWidth: true
             onCurrentTextChanged: {
                 categoryChanged(currentText === "All Types" ? "" : currentText)

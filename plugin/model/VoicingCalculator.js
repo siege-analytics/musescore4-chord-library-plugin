@@ -113,6 +113,33 @@ var REFERENCE_PROFILES = {
 // @param qualityId       — chord quality ID (e.g. "dom7", "maj7")
 // @param constraints     — overrides; requestedRoot optionally restricts to one pitch class
 // @returns array of voicing objects
+// Which drop voicing a four-note chord is, from its spacing alone.
+// Close position is rebuilt under the top voice; the voices (numbered from the
+// top) that had to move an octave up to get there are the dropped ones.
+// Ted Greene's V-System names: close V-1, drop 2 V-2, drop 2&3 V-3,
+// drop 3 V-4, drop 2&4 V-5.
+// Returns null unless there are four different pitch classes in one of those.
+var DROP_PATTERNS = { "000": "close", "100": "drop2", "010": "drop3", "110": "drop23", "101": "drop24" }
+var CATEGORY_LABELS = { "drop2": "Drop 2", "drop3": "Drop 3", "drop23": "Drop 2&3", "drop24": "Drop 2&4" }
+
+function classifyDrop(midiNotes) {
+    if (midiNotes.length !== 4) return null
+    var sorted = midiNotes.slice().sort(function(a, b) { return a - b })
+    var top = sorted[3]
+    var seen = {}
+    var voices = []
+    for (var i = 0; i < 4; i++) {
+        if (seen[sorted[i] % 12]) return null
+        seen[sorted[i] % 12] = true
+        if (i === 3) break
+        var below = top - sorted[i]
+        voices.push({ close: top - (below % 12), octaves: Math.floor(below / 12) })
+    }
+    voices.sort(function(a, b) { return b.close - a.close })
+    var key = "" + voices[0].octaves + voices[1].octaves + voices[2].octaves
+    return DROP_PATTERNS[key] || null
+}
+
 function calculateForQuality(tuningMidi, qualityId, constraints) {
     var cfg = Object.assign({}, DEFAULT_CONSTRAINTS, constraints || {})
     var reference = cfg.requestedRoot != null && cfg.referenceProfiles
@@ -408,7 +435,10 @@ function calculateForQuality(tuningMidi, qualityId, constraints) {
                 // Drop 3: widest gap is between voices 3 and 4 (from top) → gaps[1] is largest (when sorted bottom-up, gaps[0])
                 var maxGap = Math.max.apply(null, gaps)
                 var maxGapIdx = gaps.indexOf(maxGap)
-                if (maxGap >= 7 && maxGapIdx === gaps.length - 2) {
+                var dropKind = classifyDrop(midiNotes)
+                if (dropKind) {
+                    cat = dropKind
+                } else if (maxGap >= 7 && maxGapIdx === gaps.length - 2) {
                     cat = "drop2"
                 } else if (maxGap >= 7 && maxGapIdx <= gaps.length - 3) {
                     cat = "drop3"
@@ -433,7 +463,7 @@ function calculateForQuality(tuningMidi, qualityId, constraints) {
             var rootName = cfg.requestedRoot != null ? cfg.requestedRoot : CHROMATIC[rootPc]
             var voicing = {
                 id: "calc-" + qualityId + "-" + rootName + "-f" + fn + "-" + numStrings + "str-" + ctx + "-" + dedupKey.replace(/[,:]/g, ""),
-                name: rootName + quality.display + " — Fret " + fn + " — " + cat.charAt(0).toUpperCase() + cat.slice(1) + " (" + topInterval + " on top)",
+                name: rootName + quality.display + " — Fret " + fn + " — " + (CATEGORY_LABELS[cat] || cat.charAt(0).toUpperCase() + cat.slice(1)) + " (" + topInterval + " on top)",
                 chord_quality: qualityId,
                 root: rootName,
                 category: cat,
