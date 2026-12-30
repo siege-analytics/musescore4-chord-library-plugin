@@ -247,6 +247,33 @@ Heuristic categorical:
 
 Engine implementations MAY add more categorical values; the canonical set above is the minimum.
 
+#### §3.1 Inferring `harmonic.context` without `progression.position`
+
+A lead sheet gives a key, a chord and the next chord. When `progression.position` is absent, engines MUST infer as below, and MUST leave the facet `null` rather than guess. `null` means rules that require a context do not fire.
+
+```
+if key is not "<root>" (major) or "<root>m" (minor), or chord has no root: null
+degree = (chord_root - key_root) mod 12          # semitones; a slash bass is ignored
+
+if chord_quality is in the dom7 family:
+    resolves_down_fifth = next chord exists and (next_root - chord_root) mod 12 == 5
+    resolves_down_half  = next chord exists and (chord_root - next_root) mod 12 == 1
+    if degree == 7 or resolves_down_fifth:       # V, or V of something
+        return "tension" if chord_quality is altered else "dominant_function"
+    if resolves_down_half: return "dominant_function"   # tritone substitute
+    return null
+
+major key:  0 and maj family -> tonic          9 and min family -> tonic
+            2 and min family -> subdominant    5 and maj family -> subdominant
+minor key:  0 and min family -> tonic          5 and min family -> subdominant
+            2 and min7b5     -> subdominant
+otherwise: null
+```
+
+"min family" here excludes `min7b5`. Altered means `alt7`, `dom7b5`, `dom7#5`, `dom7b9`, `dom7#9`, `7sharp5b9`, `13b9` or `13sharp9`.
+
+Not inferred yet: the iii / III chord and `passing`. Parity cases: `plugin/docs/fixtures/harmonic-context-v1.json`.
+
 ## §4 — `preference` — signed Likert scale
 
 Per #549 sign-off: `preference` is a **signed 5-point Likert** (−2 to +2), symmetric across zero.
@@ -430,6 +457,9 @@ class SliceObservation:
     alignment_confidence: float                     # from upstream audio-alignment stage (0..1)
     pitch_extraction_confidence: float              # from upstream pitch-extraction stage (0..1)
     observation_confidence: float                   # composite — typically alignment × pitch_extraction
+    scale_drift_per_frame_semitones: list[float]    # per-frame drift; empty when only the scalar is available
+    chord_tones_measured: bool = True               # False: the chord-tone fields are unfilled (see §10.4.1)
+    scale_drift_measured: bool = True               # False: the drift fields are unfilled (see §10.4.1)
 ```
 
 ### §10.3 — `RuleVerdict` shape
