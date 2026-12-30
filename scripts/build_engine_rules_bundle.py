@@ -48,7 +48,7 @@ def discover_engine_rule_files() -> list[Path]:
 
 def validate_file(path: Path) -> dict:
     """Load + validate a single engine-rules.json file. Returns parsed JSON."""
-    data = json.loads(path.read_text())
+    data = json.loads(path.read_text(encoding="utf-8"))
 
     for field in REQUIRED_TOP_LEVEL_FIELDS:
         if field not in data:
@@ -131,7 +131,7 @@ def validate_manifest_against_schema(manifest: dict) -> None:
             file=sys.stderr,
         )
         return
-    schema = json.loads(SCHEMA_PATH.read_text())
+    schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
     jsonschema.validate(instance=manifest, schema=schema)
 
 
@@ -167,7 +167,7 @@ def write_fixture_tarball(
 
     pass_dest = fixture_dir / "masters/joe-pass/guitar-chords/derived/engine-rules.json"
     pass_dest.parent.mkdir(parents=True)
-    pass_dest.write_text(json.dumps(parsed[pass_files[0]], indent=2) + "\n")
+    pass_dest.write_text(json.dumps(parsed[pass_files[0]], indent=2) + "\n", encoding="utf-8")
 
     # #568 — Expanded sample_slices covering firing-spec v0.2 matching surface:
     # §2.2 family-hierarchical (family-parent → specific-quality), specific-token
@@ -566,7 +566,7 @@ def main() -> int:
     manifest = build_manifest(files, parsed, args.bundle_version)
     validate_manifest_against_schema(manifest)
     manifest_path = args.out_dir / "manifest.json"
-    manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
+    manifest_path.write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
     print(
         f"wrote {manifest_path} ({manifest['total_rules']} rules across {len(manifest['masters'])} masters)"
     )
