@@ -353,6 +353,7 @@ MuseScore {
     // Filter state
     property string filterContext: ""
     property string filterCategory: ""
+    property string filterNotes: ""  // #541: sounded-note count
     property string filterQuality: ""
     property string filterScale: ""
     property var _scaleNameList: ["All Scales"]
@@ -2270,6 +2271,7 @@ MuseScore {
             filterContext: filterContext,
             filterCategory: filterCategory,
             filterQuality: filterQuality,
+            filterNotes: filterNotes,
             filterScale: filterScale,
             voicingFitsScaleFn: function(v, scaleName) {
                 // Get the scale intervals by name, check if voicing fits
@@ -3772,6 +3774,7 @@ MuseScore {
             }
             onCategoryFilterChanged: function(text) { chordLibrary.filterCategory = text; chordLibrary.applyFilters() }
             onQualityFilterChanged: function(text) { chordLibrary.filterQuality = text; chordLibrary.applyFilters() }
+            onNotesFilterChanged: function(count) { chordLibrary.filterNotes = count; chordLibrary.applyFilters() }
             onTuningSelected: function(slug) {
                 chordLibrary.selectedTuning = slug
                 chordLibrary.loadTuningStringCount()
