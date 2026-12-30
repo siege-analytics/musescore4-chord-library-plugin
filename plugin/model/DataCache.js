@@ -44,7 +44,8 @@ function parseSettings(rawJson) {
         // in Walkthrough + Library card. Default true honors the
         // "lessons in everything" framing; the settings-panel toggle (v1b
         // follow-up) lets expert users disable.
-        enableExplanationText: true
+        enableExplanationText: true,
+        chordSymbolStyle: "standard"
     }
     if (!rawJson || rawJson.length === 0) return defaults
     try {
@@ -62,7 +63,8 @@ function parseSettings(rawJson) {
             calcMinNotes: s.calcMinNotes !== undefined ? s.calcMinNotes : defaults.calcMinNotes,
             calcMaxMuted: s.calcMaxMuted !== undefined ? s.calcMaxMuted : defaults.calcMaxMuted,
             calcMaxPerQuality: s.calcMaxPerQuality !== undefined ? s.calcMaxPerQuality : defaults.calcMaxPerQuality,
-            enableExplanationText: s.enableExplanationText !== undefined ? s.enableExplanationText : defaults.enableExplanationText
+            enableExplanationText: s.enableExplanationText !== undefined ? s.enableExplanationText : defaults.enableExplanationText,
+            chordSymbolStyle: s.chordSymbolStyle || defaults.chordSymbolStyle
         }
     } catch (e) {
         return defaults
