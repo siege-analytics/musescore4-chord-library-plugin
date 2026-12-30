@@ -1,6 +1,6 @@
 name: Library Release
 
-# plugin#659 stage 3: publish the voicing library Ellington pins.
+# plugin#659: publish the library Ellington pins.
 # The library- prefix keeps these apart from engine-rules-v* releases, which
 # the hourly production sync picks up on its own.
 on:
@@ -24,19 +24,26 @@ jobs:
         with:
           node-version: "20"
 
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install jsonschema for manifest validation
+        run: pip install jsonschema
+
       - name: Build library
         run: |
-          mkdir -p dist
-          node scripts/build_lesson_catalog.js plugin/data/voicings.json dist/voicings-library.json \
-            "${GITHUB_REF_NAME#library-v}" "$GITHUB_SHA" "$(git show -s --format=%cI HEAD)"
-          (cd dist && sha256sum voicings-library.json > voicings-library.json.sha256)
+          python3 scripts/build_library_release.py \
+            --version "${GITHUB_REF_NAME#library-v}" --out-dir dist/
 
       - name: Create GitHub Release with the library
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           gh release create "$GITHUB_REF_NAME" \
-            --title "Voicing library ${GITHUB_REF_NAME#library-v}" \
-            --notes "Full voicing catalog with lesson voicings. Load with: manage.py sync_voicings --release $GITHUB_REF_NAME" \
+            --title "Library ${GITHUB_REF_NAME#library-v}" \
+            --notes "Voicings, styles, idioms, masters and engine rules from one commit. Load with: manage.py sync_library --release $GITHUB_REF_NAME" \
             --latest=false \
-            dist/voicings-library.json dist/voicings-library.json.sha256
+            dist/library-manifest.json dist/voicings-library.json dist/voicings-library.json.sha256 \
+            dist/catalogs.tar.gz dist/engine-rules-bundle.tar.gz dist/manifest.json
