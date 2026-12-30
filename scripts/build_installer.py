@@ -30,6 +30,7 @@ PLUGIN_FILES = [
     "plugin/ChordLibrary.qml",
     "plugin/model/LibraryModel.qml",
     "plugin/model/Transposer.js",
+    "plugin/model/ChordSymbolStyle.js",
     "plugin/model/VoicingInserter.qml",
     "plugin/ui/FilterBar.qml",
     "plugin/ui/PanelView.qml",
