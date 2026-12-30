@@ -2980,7 +2980,7 @@ class TestLessonVoicings:
                 if (!data.sources[row.source]) missing.push("no source: " + row.id);
             });
             assertEqual(missing.join(" "), "", "lesson shapes not generated");
-            assertEqual(data.voicings.length, 227, "row count");
+            assertEqual(data.voicings.length, 255, "row count");
         """)
 
     def test_build_script_keeps_every_base_row(self, tmp_path):
@@ -2992,7 +2992,7 @@ class TestLessonVoicings:
             base = json.load(f)
         built = json.loads(out.read_text(encoding="utf-8"))
         assert built["voicings"][:len(base["voicings"])] == base["voicings"]
-        assert built["manifest"]["total_voicings"] == len(base["voicings"]) + 227
+        assert built["manifest"]["total_voicings"] == len(base["voicings"]) + 255
         jsonschema = pytest.importorskip("jsonschema")
         with open(os.path.join(REPO_ROOT, "schema", "voicings.schema.json"), encoding="utf-8") as f:
             jsonschema.validate(built, json.load(f))
