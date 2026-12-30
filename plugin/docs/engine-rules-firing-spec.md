@@ -465,6 +465,24 @@ Two non-binary verdicts:
 - **`neutral`** — the rule fires (its `when` matches the slice) but its `then` action is not evaluable in the current consumer version. Most v0.1 verdicts will be `neutral` since spec §5 treats `then` as passthrough; concrete `then` action evaluation lands in v0.3. The `evidence` carries a `DeferredEvidence` variant explaining why.
 - **`indeterminate`** — `observation_confidence` is below the consumer's threshold (e.g. very low alignment + low pitch confidence). The rule may be perfectly evaluable but the audio doesn't support a confident call. Distinct from `neutral` because `indeterminate` is an audio-quality problem, not a rule-evaluability problem.
 
+#### §10.4.1 — How polarity applies to each evidence variant
+
+"Did the player do it" is not a single predicate that polarity flips. Every evidence variant declares one of three classes, and a new variant declares its class when it is added to §10.5.
+
+| Evidence variant | Predicate | Class | `positive` rule | `avoid` rule |
+|---|---|---|---|---|
+| `chord_tone_membership` | at least 3 in 4 chord tones played, and no off-chord tone | polarity-relative | met: `satisfies`; not met: `violates` | met: `violates`; not met: `satisfies` |
+| `scale_drift` | maximum drift within the rule's threshold (default 0.5 semitones) | polarity-invariant | met: `satisfies`; not met: `violates` | same as `positive` |
+| `deferred` | none | polarity-irrelevant | `neutral` | `neutral` |
+
+- **Polarity-relative:** polarity inverts the verdict.
+- **Polarity-invariant:** the observation alone decides. "Stay on the scale" (`positive`) and "don't drift off the scale" (`avoid`) both want low drift.
+- **Polarity-irrelevant:** always `neutral`.
+
+**Unmeasured is not observed.** A consumer that did not measure chord tones or drift for a slice MUST return `deferred`. A zero that stands for "not measured" is neither "played none of the chord" nor "stayed on the scale".
+
+Reference implementation: `apps/audio/comparator.py` in ellington-web (#256, #258).
+
 ### §10.5 — `Evidence` discriminated union
 
 `Evidence` is a discriminated union keyed by `type`. Locked variants:
