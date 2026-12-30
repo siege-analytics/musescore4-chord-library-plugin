@@ -21,12 +21,29 @@ function rebuildFilterLists(voicingsData) {
     }
 }
 
+// Number of sounded notes: strings with a dot, plus open strings.
+function noteCount(v) {
+    var sounded = {}
+    var dots = v.dots || []
+    for (var i = 0; i < dots.length; i++) sounded[dots[i].string] = true
+    var open = v.open || []
+    for (var j = 0; j < open.length; j++) sounded[open[j]] = true
+    return Object.keys(sounded).length
+}
+
+function matchesNotes(v, filterNotes) {
+    if (!filterNotes) return true
+    var n = noteCount(v)
+    return filterNotes === "5+" ? n >= 5 : n === Number(filterNotes)
+}
+
 // Apply filters to voicing data and return the filtered array.
 //
 // @param voicingsData — full voicing array
 // @param opts         — {
 //   filterContext, filterCategory, filterQuality, searchText,
 //   filterScale, voicingFitsScaleFn(voicing, scaleName),
+//   filterNotes ("3", "4" or "5+" sounded notes; "" for any),
 //   maxStrings, contextStringCounts,
 //   sortByProximity, lastInsertedVoicing, distanceFn(a, b)
 // }
@@ -66,6 +83,7 @@ function applyFilters(voicingsData, opts) {
         if (opts.filterCategory && v.category !== opts.filterCategory) continue
         if (opts.filterQuality && v.chord_quality !== opts.filterQuality
             && v.chord_quality !== "quartal") continue
+        if (!matchesNotes(v, opts.filterNotes)) continue
         var voicingStrings = v.strings || 6
         if (voicingStrings > maxStrings) continue
         if (opts.searchText) {
