@@ -84,6 +84,7 @@ Item {
     signal contextFilterChanged(string code)
     signal categoryFilterChanged(string text)
     signal qualityFilterChanged(string text)
+    signal notesFilterChanged(string count)
     signal tuningSelected(string slug)
     signal voiceHereRequested()
     signal batchInsertRequested()
@@ -200,6 +201,13 @@ Item {
                 onActivated: {
                     libraryPanel.qualityFilterChanged(currentText === "All Qualities" ? "" : currentText)
                 }
+            }
+
+            ComboBox {
+                id: notesFilterCombo  // #541
+                model: ["Any notes", "3 notes", "4 notes", "5+ notes"]
+                Layout.fillWidth: true
+                onActivated: libraryPanel.notesFilterChanged(["", "3", "4", "5+"][currentIndex])
             }
 
             ComboBox {

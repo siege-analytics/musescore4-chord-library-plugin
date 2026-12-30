@@ -558,6 +558,25 @@ class TestFilterEngine:
             });
         """)
 
+    def test_filter_by_note_count(self):
+        # #541: sounded notes are dotted strings plus open strings.
+        assert_js("FilterEngine.js", """
+            var shape = function(name, frets, open) {
+                return {name: name, chord_quality: "maj7", category: "drop2", strings: 6,
+                        fret_number: frets.length, open: open,
+                        dots: frets.map(function(s) { return {string: s, fret: 1}; })};
+            };
+            var voicings = [shape("three", [4, 3], [5]), shape("four", [5, 4, 3, 2], []),
+                            shape("five", [5, 4, 3, 2, 1], []), shape("six", [6, 5, 4, 3, 2], [1])];
+            var names = function(n) {
+                return applyFilters(voicings, {filterNotes: n}).map(function(v) { return v.name; }).join();
+            };
+            assertEqual(names("3"), "three");
+            assertEqual(names("4"), "four");
+            assertEqual(names("5+"), "five,six");
+            assertEqual(names(""), "three,four,five,six");
+        """)
+
     def test_filter_by_context_cm6(self):
         assert_js("FilterEngine.js", self._setup() + """
             var opts = {filterContext: "CM6", maxStrings: 7,

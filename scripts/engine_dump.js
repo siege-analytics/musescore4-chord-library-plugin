@@ -18,6 +18,7 @@
 //       --tuning EADGBE \
 //       --master joe-pass \
 //       [--category drop2] \
+//       [--style TAG] \
 //       [--n-strings 6] \
 //       [--position-preference low] \
 //       [--no-master] \
@@ -85,6 +86,7 @@ function printUsageAndExit(code) {
         '  --master ID           master id from masters.json\n' +
         '  --no-master           score without master boost\n' +
         '  --category ID         optional voicing.category filter\n' +
+        '  --style TAG           optional voicing.voicingStyle[] tag pre-filter\n' +
         '                        (drop2 / shell / quartal / extended / altered / drop3)\n' +
         '  --n-strings N         default 6\n' +
         '  --position-preference low|mid|high   informational; not used in scoring today\n' +
@@ -102,6 +104,7 @@ function parseArgs(argv) {
         master: null,
         noMaster: false,
         category: null,
+        style: null,
         nStrings: 6,
         positionPreference: null,
         mastersPath: DEFAULT_MASTERS,
@@ -125,6 +128,8 @@ function parseArgs(argv) {
             case '--category':
             case '--category-filter':
                 out.category = next; i++; break;
+            case '--style':
+                out.style = next; i++; break;
             case '--n-strings':
                 out.nStrings = parseInt(next, 10); i++; break;
             case '--position-preference':
@@ -298,7 +303,10 @@ function main() {
     const optsBase       = Object.assign({}, baseOpts, { masterVoicingStyleTags: [] });
 
     // Pipe everything into the sandbox so the JS engine code can act on it.
-    sandbox._voicings = voicings;
+    // #408: narrow the candidates by style tag before the engine sees them.
+    sandbox._voicings = args.style
+        ? voicings.filter((v) => (v.voicingStyle || []).indexOf(args.style) >= 0)
+        : voicings;
     sandbox._targetRoot = parsed.root;
     sandbox._quality = parsed.quality;
     sandbox._optsWith = optsWithMaster;
@@ -342,6 +350,7 @@ function main() {
             tuning: args.tuning,
             master_id: args.noMaster ? null : args.master,
             category_filter: args.category || null,
+            style_filter: args.style || null,
             context: {
                 n_strings: args.nStrings,
                 position_preference: args.positionPreference,
