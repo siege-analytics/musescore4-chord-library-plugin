@@ -22,6 +22,7 @@ Item {
     // --- Input properties (state groups) ---
     property var tuning     // { selectedTuning, tuningLabels, tuningList }
     property var theme      // colors
+    signal symbolStylePicked(string style)
 
     // --- Input properties (scalar) ---
     property string diagramPlacement: "above"
@@ -225,6 +226,16 @@ Item {
                             var p = currentIndex === 1 ? "below" : "above"
                             settingsPanel.placementChanged(p)
                         }
+                    }
+
+                    // #539 - how chord symbols are written on screen
+                    Label { text: "Chord symbols" }
+                    ComboBox {
+                        readonly property var styleIds: ["standard", "sher", "compact"]
+                        model: ["Library names (Cm7b5, Cmaj7)", "Real Book (Cmi7(b5), CMA7)", "Symbols (C\u00f87, C\u22067)"]
+                        Layout.fillWidth: true
+                        currentIndex: Math.max(0, styleIds.indexOf(settingsPanel.theme ? settingsPanel.theme.chordStyle : "standard"))
+                        onActivated: settingsPanel.symbolStylePicked(styleIds[currentIndex])
                     }
 
                     Label {

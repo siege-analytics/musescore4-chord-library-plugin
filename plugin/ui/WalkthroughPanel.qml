@@ -1,6 +1,7 @@
 import QtQuick 2.15
 import QtQuick.Controls 2.15
 import QtQuick.Layouts 1.15
+import "../model/ChordSymbolStyle.js" as ChordSymbols
 import "../model/MelodyEngine.js" as MelodyEngine
 import "../model/Transposer.js" as Transposer
 import "../model/ReharmonizationEngine.js" as Reharm
@@ -492,7 +493,7 @@ ColumnLayout {
 
             Label {
                 visible: currentItem !== null
-                text: currentItem ? Transposer.transposeName(currentItem.voicing.name || currentItem.text, currentItem.voicing.root || "C", currentItem.root) : ""
+                text: currentItem ? ChordSymbols.formatName(Transposer.transposeName(currentItem.voicing.name || currentItem.text, currentItem.voicing.root || "C", currentItem.root), walkthroughPanel.theme ? walkthroughPanel.theme.chordStyle : "standard") : ""
                 font.pixelSize: 14
                 font.bold: true
                 wrapMode: Text.Wrap

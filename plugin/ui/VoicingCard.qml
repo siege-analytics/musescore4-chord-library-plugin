@@ -1,6 +1,7 @@
 import QtQuick 2.15
 import QtQuick.Controls 2.15
 import QtQuick.Layouts 1.15
+import "../model/ChordSymbolStyle.js" as ChordSymbols
 import "../model/ExplanationFormatter.js" as ExplanationFormatter
 
 Rectangle {
@@ -123,7 +124,7 @@ Rectangle {
             spacing: 2
 
             Label {
-                text: voicing.name || ""
+                text: ChordSymbols.formatName(voicing.name, theme ? theme.chordStyle : "standard")
                 font.pixelSize: 12
                 font.bold: true
                 elide: Text.ElideRight
